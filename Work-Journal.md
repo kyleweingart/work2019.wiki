@@ -5,4 +5,4 @@
 
 **January 4, 2019**
 
-1. Set up this work journal repo and wiki - locally stored under /Docments/2019. 
+1. Set up this work journal repo and wiki - locally stored under /Documents/2019. 
