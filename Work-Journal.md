@@ -6,3 +6,5 @@
 **January 4, 2019**
 
 1. Set up this work journal repo and wiki - locally stored under /Documents/2019. 
+2. Researched how the popup window for the storm track works.  Discovered that the code for this is located in the advisoryDetailRenderer.js in the StormTrack folder.  Also the storm controller calls the renderer on line 2281.  
+3. Used vanilla javascript to add evaczone popup div element to the DOM and populate id and class.  Popup currently has clicked coordinates as text and is a work in progress. Initially the popup was not setting the position where the click was happening (it was loading on outer edge of parent element) but after moving the appendChild logic from the click event to the loading section it worked. 
