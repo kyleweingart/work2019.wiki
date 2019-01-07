@@ -8,3 +8,7 @@
 1. Set up this work journal repo and wiki - locally stored under /Documents/2019. 
 2. Researched how the popup window for the storm track works.  Discovered that the code for this is located in the advisoryDetailRenderer.js in the StormTrack folder.  Also the storm controller calls the renderer on line 2281.  
 3. Used vanilla javascript to add evaczone popup div element to the DOM and populate id and class.  Popup currently has clicked coordinates as text and is a work in progress. Initially the popup was not setting the position where the click was happening (it was loading on outer edge of parent element) but after moving the appendChild logic from the click event to the loading section it worked. 
+
+**January 7, 2019**
+
+1. Finished adding the evaczone label popup using vanilla JS.  This required looking at evac zone data layer for each state/county and pulling the evac zone data.  Due to the different data models used by each county the location of the data was always slightly different.  It might be worthwhile in the future to create a comprehensive evac zone data model that all states/county are encouraged to implement to decrease the amount of code overhead.  Also, while doing QC the states LA, MD, MS, NH, and New Jersey have some specific issues that may need some database edits or additional attention.  
