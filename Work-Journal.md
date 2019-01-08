@@ -11,7 +11,7 @@
 
 **January 7, 2019**
 
-1. Finished adding the evaczone label popup using vanilla JS.  This required looking at evac zone data layer for each state/county and pulling the evac zone data.  Due to the different data models used by each county the location of the data was always slightly different.  It might be worthwhile in the future to create a comprehensive evac zone data model that all states/county are encouraged to implement to decrease the amount of code overhead.  Also, while doing QC the states LA, MD, MS, NH, and New Jersey have some specific issues that may need some database edits or additional attention.  
+1. Finished adding the evaczone label popup using vanilla JS (it might be a good learning exercise to refactor this code using the ExtJS when time allows).  This required looking at evac zone data layer for each state/county and pulling the evac zone data.  Due to the different data models used by each county the location of the data was always slightly different.  It might be worthwhile in the future to create a comprehensive evac zone data model that all states/county are encouraged to implement to decrease the amount of code overhead.  Also, while doing QC the states LA, MD, MS, NH, and New Jersey have some specific issues that may need some database edits or additional attention.  
 
 **January 8, 2019**
 
