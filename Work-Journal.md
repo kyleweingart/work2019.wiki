@@ -27,4 +27,5 @@
  
    to create the approriate label text. Going forward it might be necessary to update the data model with an evac zone field and pull the text directly from that. This could be done to the shapefile before running the evac zone scripts (recommended) or added as an additional step in the scripts themselves.  
 2. Created pull request to implement changes into master.  Deleted some leftover branches I forgot to delete before Christmas vacation. 
+3. Created new branch to test if changing arrow functions back to es5 functions will fix IE browser issues with the ArrivalTimeGraphic tool.  Researched how to install IE on MacOSx to test the code.  Seems like running a windows VM might be necessary. 
  
