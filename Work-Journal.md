@@ -12,3 +12,18 @@
 **January 7, 2019**
 
 1. Finished adding the evaczone label popup using vanilla JS.  This required looking at evac zone data layer for each state/county and pulling the evac zone data.  Due to the different data models used by each county the location of the data was always slightly different.  It might be worthwhile in the future to create a comprehensive evac zone data model that all states/county are encouraged to implement to decrease the amount of code overhead.  Also, while doing QC the states LA, MD, MS, NH, and New Jersey have some specific issues that may need some database edits or additional attention.  
+
+**January 8, 2019**
+
+1. Fixed the evac zone label popup logic for LA(see above).  Attempted a few different fixes but settled on one that uses:
+    > `else if (features[0].id_.substring(0, 2) === 'la') {
+                  if (features[0].id_.substring(3, 12) === 'phase_iii') {
+                    evaczone = 'Phase III';
+                  } else if (features[0].id_.substring(3, 11) === 'phase_ii') {
+                    evaczone = 'Phase II';
+                  } else if (features[0].id_.substring(3, 10) === 'phase_i') {
+                    evaczone = 'Phase I';
+                  } `
+ 
+   to create the approriate label text. Going forward it might be necessary to update the data model with an evac zone field and pull the text directly from that. This could be done to the shapefile before running the evac zone scripts (recommended) or added as an additional step in the scripts themselves.  
+ 
