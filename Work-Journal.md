@@ -33,5 +33,5 @@
 
 1. Changed order of buttons on Toolbar.js and added to yesterdays pull request along with arrow function changes.  Seems these changes helped application load properly in IE 11.  
 2. Started researching best way to add county labels/USACE Districts/states inclueding PR, etc to HVX in the resources tab. 
-3. Found several services from TIGER and USGS that can potentially be used directly in HVX to label counties and draw states.  Started working with these services locally to test them out and see what best solution might be. 
+3. Found several services from TIGER and USGS that can potentially be used directly in HVX to label counties and draw states.  Started working with these services locally (OpenLayers examples) to test them out and see what best solution might be. 
  
