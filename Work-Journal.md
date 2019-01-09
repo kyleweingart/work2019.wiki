@@ -28,4 +28,10 @@
    to create the approriate label text. Going forward it might be necessary to update the data model with an evac zone field and pull the text directly from that. This could be done to the shapefile before running the evac zone scripts (recommended) or added as an additional step in the scripts themselves.  
 2. Created pull request to implement changes into master.  Deleted some leftover branches I forgot to delete before Christmas vacation. 
 3. Created new branch to test if changing arrow functions back to es5 functions will fix IE browser issues with the ArrivalTimeGraphic tool.  Researched how to install IE on MacOSx to test the code.  Seems like running a windows VM might be necessary. 
+
+**January 9, 2019**
+
+1. Changed order of buttons on Toolbar.js and added to yesterdays pull request along with arrow function changes.  Seems these changes helped application load properly in IE 11.  
+2. Started researching best way to add county labels/USACE Districts/states inclueding PR, etc to HVX in the resources tab. 
+3. Found several services from TIGER and USGS that can potentially be used directly in HVX to label counties and draw states.  Started working with these services locally to test them out and see what best solution might be. 
  
