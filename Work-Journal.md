@@ -35,3 +35,7 @@
 2. Started researching best way to add county labels/USACE Districts/states inclueding PR, etc to HVX in the resources tab. 
 3. Found several services from TIGER and USGS that can potentially be used directly in HVX to label counties and draw states.  Started working with these services locally (OpenLayers examples) to test them out and see what best solution might be. 
  
+**January 10, 2019**
+
+1. Worked with the USGS county and state WFS service.  Got service to load locally - working on style function to control display and text labels at different resolutions.  Trying to work out the best method for only displaying one label for each county when it is a multipolygon.  Found several examples using a geometry function in stack overflow.  Labels are displaying but very crowded on the coast in areas with lots of coastal islands, etc. 
+
