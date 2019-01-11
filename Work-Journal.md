@@ -39,3 +39,7 @@
 
 1. Worked with the USGS county and state WFS service.  Got service to load locally - working on style function to control display and text labels at different resolutions.  Trying to work out the best method for only displaying one label for each county when it is a multipolygon.  Found several examples using a geometry function in stack overflow.  Labels are displaying but very crowded on the coast in areas with lots of coastal islands, etc. 
 
+**January 10, 2019**
+
+1. Was successful in getting 1 label to display for multipolygon counties using the geometry function with a few small tweaks.  This is all documented in the (OpenLayers examples) project. 
+2. Started working with the Tiger ArcGIS Rest MapServices.  Working on getting the county layer and county label layer to get added to the default map.  Looking at the ESRI API and Open Layers but have not yet figured it out.  Need to search the web for more examples. 
