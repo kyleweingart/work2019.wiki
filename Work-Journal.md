@@ -43,3 +43,8 @@
 
 1. Was successful in getting 1 label to display for multipolygon counties using the geometry function with a few small tweaks.  This is all documented in the (OpenLayers examples) project. 
 2. Started working with the Tiger ArcGIS Rest MapServices.  Working on getting the county layer and county label layer to get added to the default map.  Looking at the ESRI API and Open Layers but have not yet figured it out.  Need to search the web for more examples. 
+
+**January 14, 2019**
+
+1. Figured out how to get the county and county label layer to display using the 'Layers':'show:84,87,89' parameter option with the ArcGIS Rest Map Service.  Tested the performance of the Image vs Tile options. 
+2. Moved USACE district data into PostGIS using shp2pgsql and reprojected and registered with Geoserver in Sitevision and AWS. 
