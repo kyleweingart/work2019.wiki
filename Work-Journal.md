@@ -47,4 +47,5 @@
 **January 14, 2019**
 
 1. Figured out how to get the county and county label layer to display using the 'Layers':'show:84,87,89' parameter option with the ArcGIS Rest Map Service.  Tested the performance of the Image vs Tile options. 
-2. Moved USACE district data into PostGIS using shp2pgsql and reprojected and registered with Geoserver in Sitevision and AWS. 
+2. Added State / County Layer to Resources tab in HVX and integrated code to add / remove layer. 
+3. Moved USACE district data into PostGIS using shp2pgsql and reprojected and registered with Geoserver in Sitevision and AWS. 
