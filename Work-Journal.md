@@ -49,3 +49,7 @@
 1. Figured out how to get the county and county label layer to display using the 'Layers':'show:84,87,89' parameter option with the ArcGIS Rest Map Service.  Tested the performance of the Image vs Tile options. 
 2. Added State / County Layer to Resources tab in HVX and integrated code to add / remove layer. 
 3. Moved USACE district data into PostGIS using shp2pgsql and reprojected and registered with Geoserver in Sitevision and AWS. 
+
+**January 15, 2019**
+1. Added USACE layer to HVX with open layers
+2. Spent the majority of the day working on the labelling SLD for the USACE layer.  SLDs are a bit complex but there is a lot of interesting things you can do with labels using functions, etc. that i was not aware of before.  Working on having a few different label rules for different resolutions to optimize the look. 
