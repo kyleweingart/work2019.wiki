@@ -53,3 +53,10 @@
 **January 15, 2019**
 1. Added USACE layer to HVX with open layers
 2. Spent the majority of the day working on the labelling SLD for the USACE layer.  SLDs are a bit complex but there is a lot of interesting things you can do with labels using functions, etc. that i was not aware of before.  Working on having a few different label rules for different resolutions to optimize the look. 
+
+
+**January 16, 2019**
+1. Updated HVX toolbar buttons - tooltips, images, etc. 
+2. Figured out how to add ImageWMS from Geoserver with no errors - this corrected a lot of the issues i was having with multiple labels and made creating different text label rules for different resolutions in the SLD unnecessary.
+3. Added USACE contact list to the Resources tab.  Moved the list to AWS server using SCP. I documented how I did it in the HowtoGuides. 
+4. Started creating a group layer in Geoserver for states and counties.  Performance of the current service (Tiger) is drawing too slow and I'd also like some more bespoke cartography. 
