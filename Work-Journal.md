@@ -60,3 +60,7 @@
 2. Figured out how to add ImageWMS from Geoserver with no errors - this corrected a lot of the issues i was having with multiple labels and made creating different text label rules for different resolutions in the SLD unnecessary.
 3. Added USACE contact list to the Resources tab.  Moved the list to AWS server using SCP. I documented how I did it in the HowtoGuides. 
 4. Started creating a group layer in Geoserver for states and counties.  Performance of the current service (Tiger) is drawing too slow and I'd also like some more bespoke cartography. 
+
+**January 17, 2019**
+1. Finished creating the layer group for states and counties in Geoserver.  Ended up creating a style group in order to do this. It took me a while to figure out the optimal scales for each layer using the <MaxScaleDenominator> SLD tag.  After quite a bit of trial and error I settled on the best scales for each layer.  I then pushed all the changes up to the AWS instance of Geoserver. 
+2. Cleaned up my desktop - moved bookmarks around, saved websites I've been referencing a lot in the last few weeks, etc. 
