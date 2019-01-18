@@ -64,3 +64,6 @@
 **January 17, 2019**
 1. Finished creating the layer group for states and counties in Geoserver.  Ended up creating a style group in order to do this. It took me a while to figure out the optimal scales for each layer using the <MaxScaleDenominator> SLD tag.  After quite a bit of trial and error I settled on the best scales for each layer.  I then pushed all the changes up to the AWS instance of Geoserver. 
 2. Cleaned up my desktop - moved bookmarks around, saved websites I've been referencing a lot in the last few weeks, etc. 
+
+**January 18, 2019**
+1. Created layer in HVX reprensenting different forecast regions using Open Layers to draw lines.  Goal is to improve the basemap and render these regions on the client side instead of their current geoserver config.  I spent a bit of time struggling with the International Date Line but after transforming the lat long coordinates into Web Mercator everything ended up working well. Next week need to tackle labels for these new line features. 
