@@ -67,3 +67,6 @@
 
 **January 18, 2019**
 1. Created layer in HVX reprensenting different forecast regions using Open Layers to draw lines.  Goal is to improve the basemap and render these regions on the client side instead of their current geoserver config.  I spent a bit of time struggling with the International Date Line but after transforming the lat long coordinates into Web Mercator everything ended up working well. Next week need to tackle labels for these new line features. 
+
+**January 21, 2019**
+1. Refactored line features to be an array of objects to minimize the amount of code and make things more elegent.  After working with the line text style in order to label the lines I could not easily figure out how to move the label to the top of the line.  There were possibilities to get the first coordinate of the line and potentially use that to label the text, but I decided to create a new label point layer which will give me more control over exactly where the labels are placed. Spent last part of the day styling the labels and moving them around to find best placement. 
