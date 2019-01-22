@@ -70,3 +70,8 @@
 
 **January 21, 2019**
 1. Refactored line features to be an array of objects to minimize the amount of code and make things more elegent.  After working with the line text style in order to label the lines I could not easily figure out how to move the label to the top of the line.  There were possibilities to get the first coordinate of the line and potentially use that to label the text, but I decided to create a new label point layer which will give me more control over exactly where the labels are placed. Spent last part of the day styling the labels and moving them around to find best placement. 
+
+**January 22, 2019**
+1. Figured out how to get the first coordinate and last coordinate of the line and use that coordinate for input on where to place the text - necessary to add a geometry attribute to the style function in order to do this.  Spent majority of the day making the labels dynamic so that when you pan around the screen and zoom the labels are still visible. In order to do this I had to get the top view extent and compare it with the top line coordinate.  If the extent was greater than the line coordinate you create the style geometry with the line coordinate x.  If less you create the geometry with the extent coordinate x.  
+
+    >`webclient/modules/datatree/src/main/js/hvx/modules/datatree/ToolsController.js`
