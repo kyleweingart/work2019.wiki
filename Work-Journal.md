@@ -75,3 +75,6 @@
 1. Figured out how to get the first coordinate and last coordinate of the line and use that coordinate for input on where to place the text - necessary to add a geometry attribute to the style function in order to do this.  Spent majority of the day making the labels dynamic so that when you pan around the screen and zoom the labels are still visible. In order to do this I had to get the top view extent and compare it with the top line coordinate.  If the extent was greater than the line coordinate you create the style geometry with the line coordinate x.  If less you create the geometry with the extent coordinate x.  
 
     >`webclient/modules/datatree/src/main/js/hvx/modules/datatree/ToolsController.js`
+
+**January 23, 2019**
+1. Spent the day putting the finishing touched on the new forecast regions.  Pushed all code changes from my local project into the HVX project.  Fixed the issue with the overlapping labels by creating a getText function that uses resolution to determine which labels show at which resolutions and adding an additional line feature. Also figured out how to dynamically make the labels on the bottom of the region lines disappear at different places at different resolutions using an equation.  
