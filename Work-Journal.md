@@ -78,3 +78,7 @@
 
 **January 23, 2019**
 1. Spent the day putting the finishing touched on the new forecast regions.  Pushed all code changes from my local project into the HVX project.  Fixed the issue with the overlapping labels by creating a getText function that uses resolution to determine which labels show at which resolutions and adding an additional line feature. Also figured out how to dynamically make the labels on the bottom of the region lines disappear at different places at different resolutions using an equation.  
+
+**January 24, 2019**
+
+1. Spent time looking at the ol.graticule.  Found ways to add different labels, etc. on the google but it seems a lot of the API is missing documentation.  There is still an issue with getting the graticule to wrap/repeat over the entire map.  Due to these issues I decided to cook up my own graticule layer using ol.layer.vector and style functions.  A lot of this work will be somewhat similar to what I've been doing with the forecast regions.  
