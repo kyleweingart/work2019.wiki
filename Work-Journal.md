@@ -82,3 +82,13 @@
 **January 24, 2019**
 
 1. Spent time looking at the ol.graticule.  Found ways to add different labels, etc. on the google but it seems a lot of the API is missing documentation.  There is still an issue with getting the graticule to wrap/repeat over the entire map.  Due to these issues I decided to cook up my own graticule layer using ol.layer.vector and style functions.  A lot of this work will be somewhat similar to what I've been doing with the forecast regions.  
+
+**January 25, 2019**
+1. Spent time working on my graticule layer.  Added different resolutions and labels. Refactored all the code to use a style array that is declared outside the stylefunction.  Working on getting the latitude labels to work correctly- there is an issue when crossing over the international date line. 
+2. Had a meeting with Boundless to discuss the storm surge explorer.  It seems there approach will be to mosaic all the GeoTiffs together for each basin according to the parameters - then doing overlays with all these different geotiffs. 
+
+**January 28, 2019**
+1. Finished the graticule layer.  Migrated all the code to the HVX instance.  Labels worked in HVX but there is a small bug with the stroke when zoomed in to large scale 1 degree -  stroke changes from dotted lines to full lines.  
+2. Added new ArcGIS Rest Services to the Mom Explorer.  New SLOSH MOM services for Hawaii, PR, and Hispaniola. 
+
+    >`webclient/modules/sloshexplorer/src/main/js/hvx/modules/sloshexplorer/MomExplrController.js`
