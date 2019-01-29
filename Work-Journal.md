@@ -92,3 +92,9 @@
 2. Added new ArcGIS Rest Services to the Mom Explorer.  New SLOSH MOM services for Hawaii, PR, and Hispaniola. 
 
     >`webclient/modules/sloshexplorer/src/main/js/hvx/modules/sloshexplorer/MomExplrController.js`
+
+**January 29, 2019**
+1. QC work for new Slosh mom services.  Created pull request to push changes to prd. 
+2. Researched GISP certification and what it requires.  Seems there is a test required and a review of your professional work.  Next test is offered June 2019. 
+3. Started doing an EXT js tutorial but it did not really help much.  I'd like to restart the Learning ExtJS book. 
+4. Reviewed a few chapters in the GeoServer Guide.  
