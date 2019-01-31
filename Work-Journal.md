@@ -98,3 +98,14 @@
 2. Researched GISP certification and what it requires.  Seems there is a test required and a review of your professional work.  Next test is offered June 2019. 
 3. Started doing an EXT js tutorial but it did not really help much.  I'd like to restart the Learning ExtJS book. 
 4. Reviewed a few chapters in the GeoServer Guide.  
+
+**January 30, 2019**
+
+1. Reviewed GeoServer Guide.  Ch 4-7. Adding Data. Accessing Layers. Styling. Creating Simple Maps. 
+2. Looked at Surge Explorer code.  Trying to understand logic for user parameters and requestin g WMS for MEOW. 
+
+**January 31, 2019**
+
+1. Reviewed GeoServer Ch 8 Performance and Caching. 
+2. Reviewed and tested the gdal_warp tool in QGIS and command line to create a stacked imageMosaic. Using the separate parameter creates unique bands in the final stacked image mosaic.  These bands are named 1, 2, 3, etc by default but the names can be changed in the aux.xml file using the `<Description>NAME</Description>` tag.  Also created an imageMosaic store in Geoserver and added my mosaiced Tiff datasets.  
+
