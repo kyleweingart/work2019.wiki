@@ -3,3 +3,8 @@
 1. Reviewed Geoserver guide Ch 8- Performance and Caching. It might be necessary to review this chapter and make some changes in how we cache our data in AWS in the future.  There are options for metatile size - which may help labeling, disk quota, etc. 
 2. Spent time trying to understand why the Tile Layer option in the Geoserver admin gui was throwing errors.  Getting error that states that layer config does not exist in goeserver for some layers.  Might need to delete the config files in geowebcache for layers that do not exist in geoserver.  This is somewhat documented in the 'How to Guides'
 3. Worked on the Surge Warning tool.  Added a new button and controller to the toolbar.  Running into some CORS issues when trying to make the KML request to NHC.  We need to grab the data from NHC and put it on our own server. 
+
+**Feb 4, 2019**
+
+1. Installed Google Chrome Extension to bypass CORS for dev purposes. 
+2. Worked more on the Surge Warning tool.  Working on a hover tool - which might be unnecessary.  when using the (extract styles: true) option - I'm still trying to figure out how to read the features and add a title value.  
