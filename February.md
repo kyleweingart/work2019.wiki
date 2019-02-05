@@ -7,4 +7,10 @@
 **Feb 4, 2019**
 
 1. Installed Google Chrome Extension to bypass CORS for dev purposes. 
-2. Worked more on the Surge Warning tool.  Working on a hover tool - which might be unnecessary.  when using the (extract styles: true) option - I'm still trying to figure out how to read the features and add a title value.  
+2. Worked more on the Surge Warning tool.  Working on a hover tool - which might be unnecessary.  when using the (extract styles: true) option - I'm still trying to figure out how to read the features and add a title value. 
+
+**Feb 5, 2019**
+
+1. Finished the hover tool on the surge warning controller and tweaked the buildURL function to work with how the data is named.  Not sure if we need to support the very few intermediate advisories that are available. 
+2. Cleaned up some files, did some computer cleaning, etc. 
+
