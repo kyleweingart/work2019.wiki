@@ -14,3 +14,11 @@
 1. Finished the hover tool on the surge warning controller and tweaked the buildURL function to work with how the data is named.  Not sure if we need to support the very few intermediate advisories that are available. 
 2. Cleaned up some files, did some computer cleaning, etc. 
 
+**Feb 6, 2019**
+
+1. Sick Day
+
+**Feb 7, 2019**
+
+1. Code Review - went back and took a look at a few months of my JS Bootcamp materials.  Specifically node and constructors.  Contructors are very common in EXT.js so I thought a refresher would be useful.  It was also good to go back and review node and thing about the back end in a big picture way.  Node allows you to write back end code in JS without any need for a browser. 
+
