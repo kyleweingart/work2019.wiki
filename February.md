@@ -22,3 +22,6 @@
 
 1. Code Review - went back and took a look at a few months of my JS Bootcamp materials.  Specifically node and constructors.  Contructors are very common in EXT.js so I thought a refresher would be useful.  It was also good to go back and review node and thing about the back end in a big picture way.  Node allows you to write back end code in JS without any need for a browser. 
 
+**Feb 8, 2019**
+1. Code Review - reviewed the Express server chapter regarding API and HTML routing and different server requests. 
+2. Worked on the surge warning controller- changed the URL parameters after Michael updated the server and figured out how to validate a url to see if it exists.  I needed to do this because the logic we currently use to create the URL does not support intermediate advisories at all...but there are a few surge warning kml files for intermediate advisories.  
