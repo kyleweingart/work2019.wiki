@@ -25,3 +25,7 @@
 **Feb 8, 2019**
 1. Code Review - reviewed the Express server chapter regarding API and HTML routing and different server requests. 
 2. Worked on the surge warning controller- changed the URL parameters after Michael updated the server and figured out how to validate a url to see if it exists.  I needed to do this because the logic we currently use to create the URL does not support intermediate advisories at all...but there are a few surge warning kml files for intermediate advisories.  
+
+**Feb 11, 2019**
+1. Completed and tested validation code I was working on Friday.  Surge controller can now handle intermediate advisories if they exist. 
+1. Finished Watches Warning Tool - integrated the surge warning btn and controller with the wind watch warning btn to create a split button that uses two different controllers. Had to reorganize some logic and move some code around.  
