@@ -28,4 +28,12 @@
 
 **Feb 11, 2019**
 1. Completed and tested validation code I was working on Friday.  Surge controller can now handle intermediate advisories if they exist. 
-1. Finished Watches Warning Tool - integrated the surge warning btn and controller with the wind watch warning btn to create a split button that uses two different controllers. Had to reorganize some logic and move some code around.  
+2. Finished Watches Warning Tool - integrated the surge warning btn and controller with the wind watch warning btn to create a split button that uses two different controllers. Had to reorganize some logic and move some code around.  
+
+**Feb 12, 2019**
+
+1. Created pull request to push all WatchWarning tool changes into production. 
+2. Started working on the excessive rainfall issue.  Identified shapefiles that are on data.hurrevac.com that need to be converted to KML,JSON, or GML to work with Open Layers or need to be configured/added to Geoserver to create a WMS service. I think it would be easier to convert to KML on the server using OGR2OGR tool and then grabbing the KML directly through the Open Layers client.  Issue is that these shapefiles are updated frequently and would contantly require updates and refreshed in PostGres/Geoserver.  
+3. Downloaded shapefile locally and converted it to KML using OGR2OGR. Created map locally in my open layers examples. 
+
+    `ogr2ogr -f KML /Users/kyleweingart/Desktop/kml/ExcessiveRain_Day1_latest.kml   /Users/kyleweingart/Desktop/EXCESSIVERAIN_Day1_latest/94e1215.shp`  
