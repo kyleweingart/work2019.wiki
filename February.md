@@ -37,3 +37,6 @@
 3. Downloaded shapefile locally and converted it to KML using OGR2OGR. Created map locally in my open layers examples. 
 
     `ogr2ogr -f KML /Users/kyleweingart/Desktop/kml/ExcessiveRain_Day1_latest.kml   /Users/kyleweingart/Desktop/EXCESSIVERAIN_Day1_latest/94e1215.shp`  
+
+**Feb 13, 2019**
+1. Finished excessive rainfall outlook.  Added 3 check boxes under the Conditions tab for Day 1, Day 2, Day 3.  Finished the style function based on the OUTLOOK attribute and existing styles found on NWC website.  Also added some altstyles which I thought looked better.  Pushed all the code/logic from my local computer to HVX.  Everything is up and running.  I still need to change the source URL of the data once Michael has a chance to convert .shp to KML
