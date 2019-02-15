@@ -47,3 +47,9 @@
 1. Review Day- spent the majority of the day reviewing the Geoserver Rest Interface - this led me down a few rabbitholes(Python, wget, curl) etc. 
 2. KML script to create files on the hurrevac server has been completed- updated existing code in myexamples to point to new kml files. So far so good.  
 3. Registered and became a member VALIS and GeoConVa.
+
+**Feb 15, 2019**
+
+1. Review Day - finished the Geoserver book.  Read and did the exercises in Ch 9- Rest Interace, Ch10- Securing Geoserver Before Production, Ch11-Tuning Geoserver, and Ch12- Help and Troubleshooting
+2. Updated code in my branch to poing to new kml files on the server
+
