@@ -53,3 +53,8 @@
 1. Review Day - finished the Geoserver book.  Read and did the exercises in Ch 9- Rest Interace, Ch10- Securing Geoserver Before Production, Ch11-Tuning Geoserver, and Ch12- Help and Troubleshooting
 2. Updated code in my branch to poing to new kml files on the server
 
+**Feb 18, 2019**
+
+1. Admin - spent morning catching up on email, organizing desktop, charging keyboard and mouse, and moving results from google searches to their proper places.
+2. Started reviewing Open Layers 3 Cookbook Ch 1 and 2.  Created repo so i can quickly access the recipes.  
+
