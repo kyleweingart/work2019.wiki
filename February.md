@@ -57,4 +57,5 @@
 
 1. Admin - spent morning catching up on email, organizing desktop, charging keyboard and mouse, and moving results from google searches to their proper places.
 2. Started reviewing Open Layers 3 Cookbook Ch 1 and 2.  Created repo so i can quickly access the recipes.  
+3. Finished excessive rainfall tools- there was a CORB issue - Michael forgot to add headers to the excessive path so KML were being blocked by the client
 
