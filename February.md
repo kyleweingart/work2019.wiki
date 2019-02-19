@@ -59,3 +59,9 @@
 2. Started reviewing Open Layers 3 Cookbook Ch 1 and 2.  Created repo so i can quickly access the recipes.  
 3. Finished excessive rainfall tools- there was a CORB issue - Michael forgot to add headers to the excessive path so KML were being blocked by the client
 
+**Feb 19, 2019**
+
+1. Finished Ch 2 - Working with Raster Data in Open Layers Cookbook. 
+2. Started researching base maps with labels in English and gray scale maps - created the issue
+
+
