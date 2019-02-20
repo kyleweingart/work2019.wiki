@@ -107,5 +107,5 @@
 **January 31, 2019**
 
 1. Reviewed GeoServer Ch 8 Performance and Caching. 
-2. Reviewed and tested the gdal_warp tool in QGIS and command line to create a stacked imageMosaic. Using the separate parameter creates unique bands in the final stacked image mosaic.  These bands are named 1, 2, 3, etc by default but the names can be changed in the aux.xml file using the `<Description>NAME</Description>` tag.  Also created an imageMosaic store in Geoserver and added my mosaiced Tiff datasets.  
+2. Reviewed and tested the gdal_warp and/or gdal_merge (differenece is that merge only uses nearest neighbor to resample while warp gives a bunch more options) tool in QGIS and command line to create a stacked imageMosaic. Using the separate parameter creates unique bands in the final stacked image mosaic.  These bands are named 1, 2, 3, etc by default but the names can be changed in the aux.xml file using the `<Description>NAME</Description>` tag.  Also created an imageMosaic store in Geoserver and added my mosaiced Tiff datasets.  
 
