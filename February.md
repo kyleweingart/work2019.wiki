@@ -64,4 +64,11 @@
 1. Finished Ch 2 - Working with Raster Data in Open Layers Cookbook. 
 2. Started researching base maps with labels in English and gray scale maps - created the issue
 
+**Feb 20, 2019**
+
+1. Reviewed GeoTiff merge work I did a few weeks ago to prepare for 2PM meeting.  I was using the gdal_merge.py tool to merge serveral geoTiffs into 1 ImageMosaic. Using the tool its possible to create separate bands for each input GeoTiff as well.  I had also added a store to Geoserver with my results. 
+2. Meeting with Boundless regarding the Storm Surge explorer tool.  It seems they have not made much more progress than I have.  They are using gdal_merge to merge together multiple GeoTiffs- issue is that it might not grab the greatest GeoTiff in areas that overlap - it might just take the last GeoTiff. Still a lot of work to be done on the UI side of things too. 
+3. Pushed all my excessive rainfall outlook changes up to Keycloak and then Master. 
+4. Started researching how to merge several geoTiffs together and get the max value.  It seems the Gdal_calc tool might be the better option here.  
+5. I also found some info about styling GeoTiffs using OpenLayers and calculating between bands.  Somehow creating code/requests to 1 master GeoTiff (for each basin) that has every possible scenario as a band- mapping these parameter requests to the correct bands- and then returning the max value for each pixel that can then be styled on the client or using a SLD. 
 
