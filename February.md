@@ -72,3 +72,11 @@
 4. Started researching how to merge several geoTiffs together and get the max value.  It seems the Gdal_calc tool might be the better option here.  
 5. I also found some info about styling GeoTiffs using OpenLayers and calculating between bands.  Somehow creating code/requests to 1 master GeoTiff (for each basin) that has every possible scenario as a band- mapping these parameter requests to the correct bands- and then returning the max value for each pixel that can then be styled on the client or using a SLD. 
 
+**Feb 21, 2019**
+
+1. Took a look at the wind probs optimized view I created in GeoServer with cql filter a few months back(Nov) - apparently Dib is having trouble getting the KML he wants returned correctly in Hurrevac using this view. I could find nothing wrong with the view so I'm thinking the issue might be on the consumer/data side of things. 
+2. Discussion with Karen about Grib2 files and potential to incorporate them in HVX going forward- especially for wind probs. She sent me an email with a lot of introductory data and links to different software packages I need to download and get familiar with. 
+3. Updated Boundless Server to version 1.1.1 and also installed the GRIB extension so I can use GRIB in Geoserver
+4. Created a how to update Boundless Server doc so hopefully I can do it more efficiently next time. 
+5. Organized my notes and to do list.  
+
