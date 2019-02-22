@@ -80,3 +80,8 @@
 4. Created a how to update Boundless Server doc so hopefully I can do it more efficiently next time. 
 5. Organized my notes and to do list.  
 
+**Feb 22, 2019**
+
+1. Moved the Excessive Rainfall Outlook up the DataTree, changed name of 'Flood Outlook button' to "River Flood Outlook' and moved it to the River/Tides folder - all in the ConditionsController.js - pushed all these changes to master
+2. Spent quite a bit of time getting two active buttons to show at the same time for the Watches/Warnings. User feedback wanted the capability to turn both layers at the same time. This was frustrating and I tried quite a few different things but the final solution ended up being quite simple.  I just needed to create a separate ToggleGroup for each button.  However I did learn quite a bit about the button properties in Ext.js and I even was able to create same logic with a regular button rather than a split button. 
+3. Meeting with Boundless about StormSurgeExplorer- they settled on the gdal_calc tool to get the max value and are going to use WPS to do this processing on the geoserver.  They are currently in the process of making the user parameters dynamic in JAVA. 
