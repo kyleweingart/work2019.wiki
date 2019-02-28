@@ -90,3 +90,25 @@
 
 1. Finished Watch Warning Button. Did some QC and then created pull requests to push up to master. 
 2. Started JS30 class.  30 days of vanilla JS and 30 lessons. Day 1 was using key press listener to manipulate css and play audio- (drumkit).
+
+**Feb 26, 2019**
+
+1. Did Day2 of JS30 class.  I enjoy doing this first thing in the morning as it gets me into code mode and clears my head. Today we build a clock with minute, second, and hour hands.  
+2. Corrected some issues with the WindSwathButton.  It was adding a blank icon when the split button was pressed.  Needed to change this to just show the initial button. 
+3. Started taking a deeper look into GRIB2.  Looked at the links Karen sent me and started to download the degrib program.  This proved difficult as i needed to compile the code and its getting error during the build. I'll try to solve this problem tomorrow. 
+
+    `'X11/Xlib.h' file not found`
+
+**Feb 27, 2019**
+1. Day 3 of JS30 - using CSS variables 
+2. Worked on installing the degrib program.  Installed xQuartz- this allowed me to get past the X11 error noted above.  However, it then created some new errors regarding links.  After getting in touch with admin they told me this was normal and to run work again.  I did and got more errors.  They said this is normal and said executables should now be in the bin folder.  I need to follow up on this tomorrow.
+3. I figured out how to create .shp from PostGis using the command line pg2shp command.  Example in the How To's. 
+
+**Feb 28, 2019**
+1. Tried to get degrib gui installed on my machine - but decided against it due to the complexity.  Easier to create a vm and download the windows.exe if i want the gui. Command line is working though. 
+2. With Michaels help fixed the Amazon Tunnel - created an alias in my bash profile. 
+3. Got working pgsql2shp script for AWS auroro database. Put script in How To and placed it on the wiki. 
+4. Connected aurora database instance to QGIS.
+5. Day 4 of JS 30. Array cardio.  Need to repeat these excercises. 
+
+
