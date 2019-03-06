@@ -20,3 +20,8 @@
 4. worked with the degrib gui 
 5. talked to Karen about data we are using in HVX - windprobs from NHC | also reports 
 6. started the geosolutions spatio-temporal class for geoserver
+
+**March 6, 2019**
+
+1. Reviewed how windprobs were implemented in HVS on the front end in the toolbar. 
+2. Attempting to prototype this implementation using different data such as Grib and potentially changing the data model - created new js project, etc. 
