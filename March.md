@@ -25,3 +25,10 @@
 
 1. Reviewed how windprobs were implemented in HVS on the front end in the toolbar. 
 2. Attempting to prototype this implementation using different data such as Grib and potentially changing the data model - created new js project, etc. 
+
+**March 7, 2019**
+
+1. JS30 - more array functions
+2. Meeting with MIT about User Preferences - where to show in UI, how to save in database - currently text but might be able to store as json.  Also some discussion of windprobs in Grib2. 
+3. More work on local prototype of grib 2 project. 
+4. Need to research why switch case was not working properly - it was always using default. If..then worked find.  Also curious to research if you can't use numbers as key in object key value pair. 
