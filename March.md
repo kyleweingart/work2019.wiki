@@ -32,3 +32,10 @@
 2. Meeting with MIT about User Preferences - where to show in UI, how to save in database - currently text but might be able to store as json.  Also some discussion of windprobs in Grib2. 
 3. More work on local prototype of grib 2 project. 
 4. Need to research why switch case was not working properly - it was always using default. If..then worked find.  Also curious to research if you can't use numbers as key in object key value pair. 
+
+**March 8, 2019**
+
+1. Worked on prototype of Grib2 project
+2. Finished all the WFS requests for Michael advisory 11 storm 
+3. Finished WMS requests for same storm - took me a minute to figure out how to use the viewparameter property correctly in Openlayers with the Geoserver SQL views
+4. Working on checkbox logic- adding and removing layers.
