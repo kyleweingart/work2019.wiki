@@ -39,3 +39,10 @@
 2. Finished all the WFS requests for Michael advisory 11 storm 
 3. Finished WMS requests for same storm - took me a minute to figure out how to use the viewparameter property correctly in Openlayers with the Geoserver SQL views
 4. Working on checkbox logic- adding and removing layers.
+
+**March 11, 2019**
+
+1. Finished checkbox logic on adding/removing layers in my Grib2 project
+2. Worked on getting Michael Advisory 11 into Geoserver as Grib2 file - 6 layers available for publishing - but some of them throw errors when trying to publish 
+3. Did troubleshooting to find out why there are errors - did not come to any good fixes 
+4. Worked on new SLD for Grib2 - need to download a grib2 image viewer and find some grib2 tutorials for geoserver
