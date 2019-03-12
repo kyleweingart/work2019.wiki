@@ -46,3 +46,10 @@
 2. Worked on getting Michael Advisory 11 into Geoserver as Grib2 file - 6 layers available for publishing - but some of them throw errors when trying to publish 
 3. Did troubleshooting to find out why there are errors - did not come to any good fixes 
 4. Worked on new SLD for Grib2 - need to download a grib2 image viewer and find some grib2 tutorials for geoserver
+
+**March 12, 2019**
+
+1. JS30 - dev tool tricks
+2. wgrib2 tutorials - messages, extracting small datasets, etc. 
+3. Downloaded some grib2 Viewers - panoply, etc. 
+4. Troubleshooting errors in Geoserver with serving Grib2 files
