@@ -53,3 +53,10 @@
 2. wgrib2 tutorials - messages, extracting small datasets, etc. 
 3. Downloaded some grib2 Viewers - panoply, etc. 
 4. Troubleshooting errors in Geoserver with serving Grib2 files
+
+**March 13, 2019**
+
+1. JS30 - checkboxes
+2. In depth look at .grb files - figured out that gribs with 2 differnt categories in WIND throw errors in Geoserver - however if you export out only 1 category it works ok
+3. Exported grb to csv - brings in all the records from everything
+4. Need to think about ways to model the data - could be different tables in databases for front and back end, etc. 
