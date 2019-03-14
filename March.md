@@ -60,3 +60,10 @@
 2. In depth look at .grb files - figured out that gribs with 2 differnt categories in WIND throw errors in Geoserver - however if you export out only 1 category it works ok
 3. Exported grb to csv - brings in all the records from everything
 4. Need to think about ways to model the data - could be different tables in databases for front and back end, etc. 
+
+**March 14, 2019**
+
+1. Added grib files served through geoserver to my open layers project
+2. Researched where/how MIT ingested the gribs files into PostGIS
+3. Researched using time dimension in Grib files with Geoserver
+4. Having issues making WMS calls using different time dimensions- currently i only get the default returned
