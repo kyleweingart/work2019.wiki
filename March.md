@@ -67,3 +67,10 @@
 2. Researched where/how MIT ingested the gribs files into PostGIS
 3. Researched using time dimension in Grib files with Geoserver
 4. Having issues making WMS calls using different time dimensions- currently i only get the default returned
+
+**March 15, 2019**
+
+1. Still banging my head trying to get time dimensions in Grib to work.  
+2. Tried about every combination of different ideas i could think of to troubleshoot with no success. 
+3. Need a better guide/tutorial
+4. Was able to get mosaic of tiff data to work with time dimension using the geoserver tutorial. 
