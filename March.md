@@ -74,3 +74,10 @@
 2. Tried about every combination of different ideas i could think of to troubleshoot with no success. 
 3. Need a better guide/tutorial
 4. Was able to get mosaic of tiff data to work with time dimension using the geoserver tutorial. 
+
+**March 18, 2019**
+
+1. Organized/Reviewed all my geoserver/grib research
+2. Downloaded data used by tutorials - need to find a proven Grib source
+3. More testing of grib and geoserver - still same issues
+4. Worked on Surge Explorer - brought in David Vicks work locally and made connections to the surge data through GeoServer - in process of OL3 refactor.
