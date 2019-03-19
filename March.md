@@ -81,3 +81,10 @@
 2. Downloaded data used by tutorials - need to find a proven Grib source
 3. More testing of grib and geoserver - still same issues
 4. Worked on Surge Explorer - brought in David Vicks work locally and made connections to the surge data through GeoServer - in process of OL3 refactor.
+
+**March 19, 2019**
+
+1. Meeting with David Vick at Boundless to discuss implementation/work he has done with the Meow Surge Explorer. 
+2. Issues refactoring his work from OL5 to OL3 - we eventually figured out that the code in OL 3 needed to be pointed at a source instead of a layer. 
+3. Discussed if he could take a look at some Grib2 data to help me. 
+4. Researched meow explorer. 
