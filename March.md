@@ -88,3 +88,7 @@
 2. Issues refactoring his work from OL5 to OL3 - we eventually figured out that the code in OL 3 needed to be pointed at a source instead of a layer. 
 3. Discussed if he could take a look at some Grib2 data to help me. 
 4. Researched meow explorer. 
+
+**March 20, 2019**
+
+1. QC of MEOW Explorer from David Vick. Looks like it is not complete. We are not getting expected results returned. Instead it is returning the first image in the array rather than the max value of each pixel of each array. 
