@@ -92,3 +92,10 @@
 **March 20, 2019**
 
 1. QC of MEOW Explorer from David Vick. Looks like it is not complete. We are not getting expected results returned. Instead it is returning the first image in the array rather than the max value of each pixel of each array. 
+
+**March 21, 2019**
+
+1. More QC of Surge Explorer- created small subsets of the tifs with gdal tanslate. I think there are issues with the getMaxPixel function and operation in the raster layer. 
+2. Started working on gdal_calc.py - unfortunately when trying to run the python script i get errors saying it can't find the osgeo module.  I've tried pointing the PATH in my bash_profile to the module but no luck so far
+3. Discussed psurge tool with Karen- new tool that will bring in tifs from image mosaic
+
