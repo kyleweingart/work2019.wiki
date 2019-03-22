@@ -99,3 +99,21 @@
 2. Started working on gdal_calc.py - unfortunately when trying to run the python script i get errors saying it can't find the osgeo module.  I've tried pointing the PATH in my bash_profile to the module but no luck so far
 3. Discussed psurge tool with Karen- new tool that will bring in tifs from image mosaic
 
+**March 22, 2019**
+
+1. Managed to get gdal_calc.py up and working. Used info found in the following Stack Overflow: 
+
+    https://stackoverflow.com/questions/1538725/cant-import-gdal-in-python
+
+Namely I just needed to add PYTHONPATH variable in my bash profile to point to where the python gdal bindings were stored. 
+Additional info on how to run the script can be found in the How to Guides. (my desktop)
+
+2. Ran gdal_calc on a few input rasters and compared results. Default behavior is not desirable. No data values are returned instead of max in instances where one raster has no data value and another does not. I was able to figure out a solution but there might be a more elegant way to do it.  This is documented in the How to Guides. 
+
+3. Added new .tif to an existing imagemosaic store in Geoserver using the Geoserver Rest API.  Adds new value to the index. This is documented in the Image Mosaic how to doc. 
+
+4. Wrote a lot of documentation. 
+
+
+
+
