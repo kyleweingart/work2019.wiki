@@ -114,6 +114,11 @@ Additional info on how to run the script can be found in the How to Guides. (my 
 
 4. Wrote a lot of documentation. 
 
+**March 25, 2019**
+
+1. OL Cookbook Ch 3 Vectors
+2. OL Cookbood Ch 4 Events
+3. Conference planning
 
 
 
