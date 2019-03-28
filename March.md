@@ -120,5 +120,16 @@ Additional info on how to run the script can be found in the How to Guides. (my 
 2. OL Cookbood Ch 4 Events
 3. Conference planning
 
+**March 26, 2019**
 
+1. Va GIS Conference
 
+**March 27, 2019**
+
+1. Va GIS Conference
+
+**March 28, 2019**
+
+1. Researched how to get gdal_calc to work on the back end or on the client side with npm package. Seems it really is bes to to run as script on the server - unfortunately this creates storage issues and geoserver config issues with the newly created raster. Namely you need to configure in geoserver and store somewhere. 
+
+2. Another David Vick presentation.  This time the data looks good but the styling is not complete.  Current solution blends all the input rasters together and creates interesting symbology. 
