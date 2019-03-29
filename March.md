@@ -133,3 +133,8 @@ Additional info on how to run the script can be found in the How to Guides. (my 
 1. Researched how to get gdal_calc to work on the back end or on the client side with npm package. Seems it really is bes to to run as script on the server - unfortunately this creates storage issues and geoserver config issues with the newly created raster. Namely you need to configure in geoserver and store somewhere. 
 
 2. Another David Vick presentation.  This time the data looks good but the styling is not complete.  Current solution blends all the input rasters together and creates interesting symbology. 
+
+**March 29, 2019**
+
+1. Spent the morning researching/investigagting MIT MEOW Explorer logic
+2. Started refactoring the code to work with our new GeoTiff solution - currently I can console.log all the user input parameters. However when I tried to create the raster source and layer I had some issues because the function getting the params (validateParams) was being called after the raster had been created. On Monday I need to go back and refactor this code so raster is created after params. 
