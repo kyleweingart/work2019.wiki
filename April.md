@@ -13,3 +13,12 @@
 1. Reviewed why artifacts are being drawn on zoom/pan with new surge explorer. Found that functions are running multiple times.  Boundless thinks we could use a timeout/debounce to avoid multiple runnings. 
 
 2. Picked up integrating new Boundless surge explorer solution with old MIT solution.  Can now display/remove maps, etc.  Need to work on update button. 
+
+**April 4, 2019**
+
+1. Worked on updating Collier County evac zone in Florida.  Took a look at the docs and refreshed my memory of the process- unfortunately the provided shapefile was corrupt so I'm waiting to get a new one.
+
+2. Worked on surge explorer.  Update button is now working and everything is loading/displaying pretty quickly. Still need to work on export, config, and disabling some input parameter buttons. Also, need to get idea of authoritative meow basins - some locations are within multiple basins. 
+
+3. Talked about Boundless contract, phase II work, possibly looking into Timmons Group for augmented staff 
+
