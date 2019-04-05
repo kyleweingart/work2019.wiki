@@ -16,9 +16,17 @@
 
 **April 4, 2019**
 
+
 1. Worked on updating Collier County evac zone in Florida.  Took a look at the docs and refreshed my memory of the process- unfortunately the provided shapefile was corrupt so I'm waiting to get a new one.
 
 2. Worked on surge explorer.  Update button is now working and everything is loading/displaying pretty quickly. Still need to work on export, config, and disabling some input parameter buttons. Also, need to get idea of authoritative meow basins - some locations are within multiple basins. 
 
 3. Talked about Boundless contract, phase II work, possibly looking into Timmons Group for augmented staff 
+
+**April 4, 2019**
+
+1. researched good books for advanced geo, postgis, ol
+2. worked on surge explorer - found where click events for the category box are occuring- came up with some ideas on how to handle 
+3. added aws dev environment to postgis, etc. 
+4. fixed windprobsoptimized view in sitevision instance of GS - it was only returning TS - should be good now
 
