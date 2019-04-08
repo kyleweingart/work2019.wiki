@@ -23,10 +23,19 @@
 
 3. Talked about Boundless contract, phase II work, possibly looking into Timmons Group for augmented staff 
 
-**April 4, 2019**
+**April 5, 2019**
 
 1. researched good books for advanced geo, postgis, ol
 2. worked on surge explorer - found where click events for the category box are occuring- came up with some ideas on how to handle 
 3. added aws dev environment to postgis, etc. 
 4. fixed windprobsoptimized view in sitevision instance of GS - it was only returning TS - should be good now
+
+**April 8, 2019**
+
+1. updated Florida Collier County evac zones in SiteVision and AWS Production - throwing errors in AWS Dev
+
+2. call with David Vick and Andrew Sarver regarding storage of GeoTiff Meows in the cloud
+
+3. Troubleshooting evac zone errors in AWS Dev- used REST API to delete layers - need to try again with script tomorrow
+
 
