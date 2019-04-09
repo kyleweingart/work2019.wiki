@@ -38,4 +38,7 @@
 
 3. Troubleshooting evac zone errors in AWS Dev- used REST API to delete layers - need to try again with script tomorrow
 
+**April 9, 2019**
+
+1. troubleshooting evac zone erros in AWS DEV (error persisting FeatureTypeInfoImpl). I reran the script and recreated the dataset in AWS DEV PostGIS - still same issue.  Also brought in another dataset - counties - same issue when trying to create a layer with this data. 
 
