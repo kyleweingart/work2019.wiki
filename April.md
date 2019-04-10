@@ -42,3 +42,11 @@
 
 1. troubleshooting evac zone erros in AWS DEV (error persisting FeatureTypeInfoImpl). I reran the script and recreated the dataset in AWS DEV PostGIS - still same issue.  Also brought in another dataset - counties - same issue when trying to create a layer with this data. 
 
+**April 10, 2019**
+
+1. Clean and organize desk
+2. List of projects in progress - on desktop
+3. Went back and documented Grib2 windprobs - where I was, issues, etc - located in how to's
+4. List of things to do
+5. Worked on surge explorer categories buttons. 
+
