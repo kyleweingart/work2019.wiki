@@ -50,3 +50,10 @@
 4. List of things to do
 5. Worked on surge explorer categories buttons. 
 
+**April 11, 2019**
+
+1. Refactor new optimized Surge Explorer code from Willie into my local openlayers 
+2. Dumped exercise windprob data from SV to AWS PRD database.  I documented the process in the How To Guides: CopySelectedRecordsfromSVtoAWS
+3. Started pushing optimized Surge Explorer code into HVX. 
+4. Meeting with D Vick - how to create data stores for the GeoTiffs in AWS and in geoserver. 
+5. installed AWS CLI 
