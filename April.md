@@ -57,3 +57,11 @@
 3. Started pushing optimized Surge Explorer code into HVX. 
 4. Meeting with D Vick - how to create data stores for the GeoTiffs in AWS and in geoserver. 
 5. installed AWS CLI 
+
+**April 12, 2019**
+
+1. Finished pushing optimized Surge Explorer code into HVX  - this includes both Willie's 'optimized' changes and the updated category button click event that Dib and I worked on. 
+2. changed TOA graphic label color, size, halo 
+3. Meeting with Andrea at Federal Planet - go over details of contract, new direction of company, etc. 
+4. Contacted Lowell at Timmons Group
+
