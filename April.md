@@ -65,3 +65,7 @@
 3. Meeting with Andrea at Federal Planet - go over details of contract, new direction of company, etc. 
 4. Contacted Lowell at Timmons Group
 
+**April 15, 2019**
+
+1. pushed GA geoPDF to AWS PRD - updated how to's - need to run the scp command locally not on the server for everything to work. 
+2. started testing D Vicks meow explorer data push process
