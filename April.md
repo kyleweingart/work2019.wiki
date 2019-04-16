@@ -69,3 +69,7 @@
 
 1. pushed GA geoPDF to AWS PRD - updated how to's - need to run the scp command locally not on the server for everything to work. 
 2. started testing D Vicks meow explorer data push process
+
+**April 16, 2019**
+
+1. updating new LA evaczones - use bash scripts and GeoServer Rest APIs to batch create, configure, and style new evac zones for LA. 
