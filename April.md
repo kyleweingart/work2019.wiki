@@ -73,3 +73,9 @@
 **April 16, 2019**
 
 1. updating new LA evaczones - use bash scripts and GeoServer Rest APIs to batch create, configure, and style new evac zones for LA. 
+
+**April 17, 2019**
+
+1. Started a bash script to use the REST API and psql to batch delete layers in Geoserver and PostGIS 
+2. Pushed all LA evac zones to AWS PRD
+3. Started troubleshooting why AWS DEV was not working - currently looking at the scripts and trying to run parts directly in the command line - may be some issues with the url in the DEV environment. 
