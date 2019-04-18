@@ -79,3 +79,11 @@
 1. Started a bash script to use the REST API and psql to batch delete layers in Geoserver and PostGIS 
 2. Pushed all LA evac zones to AWS PRD
 3. Started troubleshooting why AWS DEV was not working - currently looking at the scripts and trying to run parts directly in the command line - may be some issues with the url in the DEV environment. 
+
+**April 18, 2019**
+
+1. Troubleshooting and fixed AWS DEV evac zones scripts - url was getting and extra /. 
+2. Pushed all LA evac zones to AWS DEV 
+3. Updated evac zone documentation. 
+4. Fixed evac zone click event popup for LA evac zones - was undefined
+5. Loaded and ran high res Meow GeoTiffs for AWS DEV env - 12 of the basins are now loaded and serving up data - 2 that we currenlty do have the data for are missing and need to be added. 
