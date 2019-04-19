@@ -82,8 +82,16 @@
 
 **April 18, 2019**
 
+
 1. Troubleshooting and fixed AWS DEV evac zones scripts - url was getting and extra /. 
 2. Pushed all LA evac zones to AWS DEV 
 3. Updated evac zone documentation. 
 4. Fixed evac zone click event popup for LA evac zones - was undefined
 5. Loaded and ran high res Meow GeoTiffs for AWS DEV env - 12 of the basins are now loaded and serving up data - 2 that we currenlty do have the data for are missing and need to be added. 
+
+**April 19, 2019**
+
+1. Pushed 2 remaining Basins into AWS PRD - unfortunately could not get them into AWS DEV - Andrew sent a message about what I need to do on Monday. aws env needs to be changed. 
+2. updated all documentation on the wiki 
+3. worked on the Meow explorer controller code to get everything working with new high res geotiff meow data in geoserver
+4. pushed some data to SVSN geoserver instance - pv2 - to test since my core.config was still pointing to svsn geoserver and made it hard to test. 
