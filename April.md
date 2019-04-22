@@ -95,3 +95,9 @@
 2. updated all documentation on the wiki 
 3. worked on the Meow explorer controller code to get everything working with new high res geotiff meow data in geoserver
 4. pushed some data to SVSN geoserver instance - pv2 - to test since my core.config was still pointing to svsn geoserver and made it hard to test. 
+
+**April 22, 2019**
+
+1. Researched how basin layers get populated into the surge explorer - API call on line 112 of the slosh controller.  API code is at HVX-API/SRC/MAIN/JAVA/edu/mit/ll/hvx/api/rs/impl
+
+2. created new layer loading mask for when meow geotiff layers are being added to the display
