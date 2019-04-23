@@ -102,7 +102,7 @@
 
 2. created new layer loading mask for when meow geotiff layers are being added to the display
 
-**April 22, 2019**
+**April 23, 2019**
 
 1. finished layer loading mask when layers are being added to surge explorer display
 2. added new configs to aws cli using keys and secret passwords- followed Andrews email from Friday April 19
