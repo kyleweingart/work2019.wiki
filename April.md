@@ -101,3 +101,10 @@
 1. Researched how basin layers get populated into the surge explorer - API call on line 112 of the slosh controller.  API code is at HVX-API/SRC/MAIN/JAVA/edu/mit/ll/hvx/api/rs/impl
 
 2. created new layer loading mask for when meow geotiff layers are being added to the display
+
+**April 22, 2019**
+
+1. finished layer loading mask when layers are being added to surge explorer display
+2. added new configs to aws cli using keys and secret passwords- followed Andrews email from Friday April 19
+3. added, published, and configured the two missing basins in AWS DEV 
+4. investigated basins and how they are used in HVX.  We have two different flavors of basin data in prd - one in location.locations where locationtypeid=1 and one in basins.basin.  They are different but both are used in the application for api calls, to populate lists, or to create WMS urls. 
