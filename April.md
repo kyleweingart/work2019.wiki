@@ -113,3 +113,4 @@
 
 1. new Dev Build - followed greg video again - some good info about the API and server build in the video as well - only should take about 15 minutes or so once accustomed to new process
 2. watched HVX architecture video from Greg - should finish - got 50 minutes into the video 
+
