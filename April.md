@@ -108,3 +108,8 @@
 2. added new configs to aws cli using keys and secret passwords- followed Andrews email from Friday April 19
 3. added, published, and configured the two missing basins in AWS DEV 
 4. investigated basins and how they are used in HVX.  We have two different flavors of basin data in prd - one in location.locations where locationtypeid=1 and one in basins.basin.  They are different but both are used in the application for api calls, to populate lists, or to create WMS urls. 
+
+**April 24, 2019**
+
+1. new Dev Build - followed greg video again - some good info about the API and server build in the video as well - only should take about 15 minutes or so once accustomed to new process
+2. watched HVX architecture video from Greg - should finish - got 50 minutes into the video 
