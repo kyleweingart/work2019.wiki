@@ -114,3 +114,9 @@
 1. new Dev Build - followed greg video again - some good info about the API and server build in the video as well - only should take about 15 minutes or so once accustomed to new process
 2. watched HVX architecture video from Greg - should finish - got 50 minutes into the video 
 
+**April 25, 2019**
+
+1. helped kindof Dib with new build 
+2. watched the remainder of the HVX architecture video from Greg - first part focuses on webclient and how the data is loaded - lots of discussion and demo of the model, stormcontroller, advisories, etc. - second part focuses on the backend, the api's, and the consumers process with emphasis on Apache Camel and how it is working behind the scenes to poll nhc website, parse advisories, and create object to put into the database
+3. more research on how the basins are populated into the SurgeExplorer - it seems that the SloshController handles the initial creation of the basin data store and interacts with the API to get/create the data from the column names in the slosh schema in the database - then when you select a basin it returns the data for that specific basin and updates/creates a new view using that basins data store data. 
+4. spent some time trying to change the database to change the basin data store with no luck - ran out of time for the day 
