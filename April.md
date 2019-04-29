@@ -126,3 +126,7 @@
 1. figured out that you need to restart tomcat webserver when you oint the core.properties config to a different server
 2. Ninja REST API tutorials with MongoDB, NodeJS, and Express
 3. installed new Postman and started making CRUD/REST requests to the HVX API
+
+**April 29, 2019**
+
+1. Java treehouse tutorials
