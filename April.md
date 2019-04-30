@@ -130,3 +130,9 @@
 **April 29, 2019**
 
 1. Java treehouse tutorials
+
+**April 30, 2019**
+
+1. Javascript Callback tutorial treehouse
+2. Javascript Async tutorial treehouse
+3. Research into the potential flooding tool - geoTiff - need to use OL Raster Source or Geoserver to serve the data. Start testing various approaches tomorrow. 
