@@ -12,3 +12,9 @@
 
 1. Finished adding new basin layer into the locations table in PostGIS.  Added How to Doc to folder outlining the process.  Had issues with the projection- new data was initially showing up on null island. 
 2. Started QC of all the new high res geotiff basins we currently have. Changed tide logic slightly to only show high tide button option. 
+
+**May 6, 2019**
+
+1. Finished QC of all the new high res geotiff basins 
+2. Changed tide logic for Boston/Providence, updated title of Mom and Meow explorers, got rid of config buttons, etc. 
+3. Added data schemas to PostGIS for tx3 and hi8 - might need to add some dummy data
