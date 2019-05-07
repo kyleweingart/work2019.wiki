@@ -18,3 +18,10 @@
 1. Finished QC of all the new high res geotiff basins 
 2. Changed tide logic for Boston/Providence, updated title of Mom and Meow explorers, got rid of config buttons, etc. 
 3. Added data schemas to PostGIS for tx3 and hi8 - might need to add some dummy data
+
+**May 7, 2019**
+
+1. Changed text size for Providence/Boston in the Surge Explorer, deleted the export to Shapefile button, etc. 
+2. Added geometry to new tx3 and hi8 data in postGIS - did this by exporting to .shp in QGIS using the export extents vector tool - then used shp2pgsql commmand line to add data and insert geom
+3. pull request for all the changes 
+4. changed API for basins endpoint - did not work properly need to QC
