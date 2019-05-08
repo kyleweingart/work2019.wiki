@@ -25,3 +25,8 @@
 2. Added geometry to new tx3 and hi8 data in postGIS - did this by exporting to .shp in QGIS using the export extents vector tool - then used shp2pgsql commmand line to add data and insert geom
 3. pull request for all the changes 
 4. changed API for basins endpoint - did not work properly need to QC
+
+**May 8, 2019**
+
+1. Troubleshooting error with basins API endpoint - seems I need to update exp.basins in PostGIS with the latest data in order for the data store to not fail 
+2. Started working on Potential Flooding - trying to test both creating layer with GeoTiff as source or using the ImageMosaic - was able to get layers working - still having problems with Image Mosaic - getting reader can't read list of layers errors
