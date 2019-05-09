@@ -30,3 +30,9 @@
 
 1. Troubleshooting error with basins API endpoint - seems I need to update exp.basins in PostGIS with the latest data in order for the data store to not fail 
 2. Started working on Potential Flooding - trying to test both creating layer with GeoTiff as source or using the ImageMosaic - was able to get layers working - still having problems with Image Mosaic - getting reader can't read list of layers errors
+
+**May 9, 2019**
+
+1. Got to the bottom of the error with the basins API endpoint - it seems that when I created the new tables slosh.hi8meow_agl_l and slosh.tx3meow_agl the ST_EstimatedExtent was returning null because I never ran an ANALYZE on them to build statistics.   After running the ANALYZE the following query SELECT ST_EstimatedExtent('slosh', 'hi8meow_agl_l', 'geom');  now returns the estimated bounding box as expected and the endpoint basin API works. 
+2. Added the Potential Flood Tool to the PSurge toolbar as a split button and worked on all logic to make everything work correctly.  Still having issues publishing the layers as and imageMosaic but I can publish the layers as GeoTiff.  Got everything working pretty well using the GraphicButton and GraphicController as a guide - need to flush it all out tomorrow and do some testing. 
+3. Contacted D Vick and boundless to get some help with the imageMosaic error- spent an hour or so in morning troubleshooting with no luck
