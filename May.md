@@ -42,3 +42,10 @@
 1. More troubleshooting with the HVX Basin API endpoint - values of null are coming in where the table exists in PostGIS but there is no hash map key value pair - need to rename tables in PostGIS so the sql query does not pick them up
 2. Potential Flooding tool - added buttons, legend, finished logic to build URL 
 3. Started working on script that will use Geoserver REST API to create coverage store and publish potential flood geoTiffs
+
+**May 13, 2019**
+
+1. Renamed old/outdated meow basin table names in HVX DEV - e.g(sv3meow_agl_l is renamed sv3meow_agl_old) - this makes the null old basin names disappear from the drop down list
+2. Spent way too much time figuring out why a WMS call to potential flood data was not working - ended up just being a CORS issue that was resolved when i added the url exception to the google CORS extension
+3. Fixed the wget for the flood potential data on NHC - added additional parameters, etc. 
+4. Started debugging/investigating the surge flag tool and how it is currently implemented - it is still using the old .shp meow data and needs to be migrated over to the new data. 
