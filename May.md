@@ -49,3 +49,8 @@
 2. Spent way too much time figuring out why a WMS call to potential flood data was not working - ended up just being a CORS issue that was resolved when i added the url exception to the google CORS extension
 3. Fixed the wget for the flood potential data on NHC - added additional parameters, etc. 
 4. Started debugging/investigating the surge flag tool and how it is currently implemented - it is still using the old .shp meow data and needs to be migrated over to the new data. 
+
+**May 14, 2019**
+
+1. Spent all day working on the storm surge flags - need to create a WMS GetInfo request on every storm flag and then have it return the max depth - which is then stored in a popup
+2. Got the WMS GetInfo working - still quite a bit to do within existing code framework 
