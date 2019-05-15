@@ -54,3 +54,9 @@
 
 1. Spent all day working on the storm surge flags - need to create a WMS GetInfo request on every storm flag and then have it return the max depth - which is then stored in a popup
 2. Got the WMS GetInfo working - still quite a bit to do within existing code framework 
+
+**May 15, 2019**
+
+1. Finally figured out async issue i was having when trying to get max value from array of storm surge layer values.  Needed to make the EXT.REQUEST.AJAX async=false - this fixed everything and things worked just as I had initially thought they would. 
+2. Got the storm surge flags working very nicely - can add many flags - update layers and have new data refelcted, etc.  - still need to create new flag symbology and look at the viewer. 
+3. meeting with David Vick about potential flooding data - he thinks we can use the same stores we used for the other RASTER Meow Explorer data and create new ImageMosaics, etc. in Geoserver with custom dimensions 
