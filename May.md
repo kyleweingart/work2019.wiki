@@ -60,3 +60,9 @@
 1. Finally figured out async issue i was having when trying to get max value from array of storm surge layer values.  Needed to make the EXT.REQUEST.AJAX async=false - this fixed everything and things worked just as I had initially thought they would. 
 2. Got the storm surge flags working very nicely - can add many flags - update layers and have new data refelcted, etc.  - still need to create new flag symbology and look at the viewer. 
 3. meeting with David Vick about potential flooding data - he thinks we can use the same stores we used for the other RASTER Meow Explorer data and create new ImageMosaics, etc. in Geoserver with custom dimensions 
+
+**May 16, 2019**
+
+1. Got ImageMosaic store with Alberto to work locally on my machine - needed to delete previously created table in PostGIS and update a few of the properties files then everything worked well.
+2. Took a look at the GRIB 2 wind prob data again - still having issues crating a GRIB store with custom dimensions and there is not much in terms of tutorials, etc. 
+3. Started looking at creating a flag symbology for the surgeflag with ol - should find where base location flag is created.
