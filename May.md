@@ -66,3 +66,8 @@
 1. Got ImageMosaic store with Alberto to work locally on my machine - needed to delete previously created table in PostGIS and update a few of the properties files then everything worked well.
 2. Took a look at the GRIB 2 wind prob data again - still having issues crating a GRIB store with custom dimensions and there is not much in terms of tutorials, etc. 
 3. Started looking at creating a flag symbology for the surgeflag with ol - should find where base location flag is created.
+
+**May 17, 2019**
+
+1. created a few new surge flag symbology options including flags and pins - currently saved in my openlayers working folder
+2. created SLDs for flood inundation - spent some time trying to figure out differnces between intervals, values, etc. - it seems what we need is values but there is some decent documentation about the raster symbolizers in the SLD cookbook
