@@ -71,3 +71,8 @@
 
 1. created a few new surge flag symbology options including flags and pins - currently saved in my openlayers working folder
 2. created SLDs for flood inundation - spent some time trying to figure out differnces between intervals, values, etc. - it seems what we need is values but there is some decent documentation about the raster symbolizers in the SLD cookbook        
+
+**May 20, 2019**
+
+1. updated storm surge button set to include a new button for the tidal mask layer - added all logic to the button, etc. 
+2. updated the meow explorer button display - disable buttons were changing color after click event.
