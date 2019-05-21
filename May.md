@@ -76,3 +76,10 @@
 
 1. updated storm surge button set to include a new button for the tidal mask layer - added all logic to the button, etc. 
 2. updated the meow explorer button display - disable buttons were changing color after click event.
+
+**May 21, 2019**
+
+1. updated meow explorer to only allow 1 active button for each directory type - category, speed, tide. 
+2. started adding new flag symbol to the surge flag code. 
+3. meeting with D Vick about potential flooding data and tool - he is currently creating script to listen for new data and pull it down from NHC website and gettin all current data pushed to AWS and published in GeoServer. 
+3. pushed all code changes from 3 branches up to keycloak and created pull request to update in master. 
