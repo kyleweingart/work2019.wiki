@@ -83,3 +83,9 @@
 2. started adding new flag symbol to the surge flag code. 
 3. meeting with D Vick about potential flooding data and tool - he is currently creating script to listen for new data and pull it down from NHC website and gettin all current data pushed to AWS and published in GeoServer. 
 3. pushed all code changes from 3 branches up to keycloak and created pull request to update in master. 
+
+**May 22, 2019**
+
+1. updated flags in surge flag - using flag.svg as an icon with open layers
+2. got new basin data from NHC - they provided new data and updates to basins we already had - started working on getting them on AWS and publishing with GEOSERVER 
+3. updated text/tool tips for potential flooding surge tool
