@@ -89,3 +89,9 @@
 1. updated flags in surge flag - using flag.svg as an icon with open layers
 2. got new basin data from NHC - they provided new data and updates to basins we already had - started working on getting them on AWS and publishing with GEOSERVER 
 3. updated text/tool tips for potential flooding surge tool
+
+**May 23, 2019**
+
+1. pushed all new basin high rest tiff data to AWS and published in dev and prd Geoserver instances 
+2. pushed new basin .shp file data to postgis in both sitevision and dev databases
+3. moved flood data to dev AWS instance to help out David Vick
