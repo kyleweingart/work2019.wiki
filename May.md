@@ -92,6 +92,15 @@
 
 **May 23, 2019**
 
+
 1. pushed all new basin high rest tiff data to AWS and published in dev and prd Geoserver instances 
 2. pushed new basin .shp file data to postgis in both sitevision and dev databases
 3. moved flood data to dev AWS instance to help out David Vick
+
+**May 24, 2019**
+
+1. QC/QA of all the newly updated basins - everything looks good. 
+2. discovered the DIM_ADV dimensions for the flood inundation data were not working - the regex was not grabbing the dimensions properly 
+3. meeting with D. Vick to go over the storm inundation data and tools - still some work being done on his part to fix things
+4. fixed a few issues - got rid of the select all tool on the meow explorer, got new SLD working for storm-surge that shows leveed areas in white, changed return value for surge flag from 99 to X. 
+5. Storm Surge inundation tool is now working with the test Alberto data david was able to provide. 
