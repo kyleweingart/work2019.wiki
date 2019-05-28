@@ -99,8 +99,16 @@
 
 **May 24, 2019**
 
+
 1. QC/QA of all the newly updated basins - everything looks good. 
 2. discovered the DIM_ADV dimensions for the flood inundation data were not working - the regex was not grabbing the dimensions properly 
 3. meeting with D. Vick to go over the storm inundation data and tools - still some work being done on his part to fix things
 4. fixed a few issues - got rid of the select all tool on the meow explorer, got new SLD working for storm-surge that shows leveed areas in white, changed return value for surge flag from 99 to X. 
 5. Storm Surge inundation tool is now working with the test Alberto data david was able to provide. 
+
+**May 28, 2019**
+
+1. Worked on issues - finished storm surge tool, made changes to conditions controller, etc. 
+2. Tried to figure out why storm surge flag is not working properly in DEV
+3. incorporated new base map - changed map viewer in iweb modules
+4. Noticed a few things that are no longer working - need to QC USACE, counties_states, and storm inundation tool.
