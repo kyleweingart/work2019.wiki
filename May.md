@@ -112,3 +112,9 @@
 2. Tried to figure out why storm surge flag is not working properly in DEV
 3. incorporated new base map - changed map viewer in iweb modules
 4. Noticed a few things that are no longer working - need to QC USACE, counties_states, and storm inundation tool.
+
+**May 29, 2019**
+
+1. Flood potential tools - troubleshooting issues - I think it was the way I was making the WMS requests in OL 
+2. Added USACE districts and States_Counties to dev geoserver
+3. Added granules and indexexes to flood potential image mosaics where they were missing data in dev
