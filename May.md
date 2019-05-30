@@ -118,3 +118,18 @@
 1. Flood potential tools - troubleshooting issues - I think it was the way I was making the WMS requests in OL 
 2. Added USACE districts and States_Counties to dev geoserver
 3. Added granules and indexexes to flood potential image mosaics where they were missing data in dev
+
+**May 30, 2019**
+
+1. Finished QA of Flood tools - finished adding data/granules in the dev environment where necessary - this should all be done now and match everything in prd. 
+
+        4 areas where tidalmask imagemosaic would not publish in Geoserver:
+            1. AL0916 - Hermine
+            2. AL0917 - Harvey
+            3. AL1416 - Matthew
+            4. AL1617 - Nate
+
+2. added attribution for new basemap
+3. fixed excessive rainfall file name change issue
+4. fixed opacity issue - layers added with flood tools were not changing opacity with opacity slider (right click)
+        
