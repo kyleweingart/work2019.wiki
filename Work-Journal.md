@@ -7,3 +7,7 @@
 [March](https://github.com/kyleweingart/work2019/wiki/March)
 
 [April](https://github.com/kyleweingart/work2019/wiki/April)
+
+[May](https://github.com/kyleweingart/work2019/wiki/May)
+
+[June](https://github.com/kyleweingart/work2019/wiki/June)
