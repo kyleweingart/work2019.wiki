@@ -133,3 +133,8 @@
 3. fixed excessive rainfall file name change issue
 4. fixed opacity issue - layers added with flood tools were not changing opacity with opacity slider (right click)
         
+**May 31, 2019**
+
+1. Surge explorer - added new BBS (West Florida) surge basin image mosaic in dev and prd and updated basin postgis layers with new .shp file
+2. Pushed all surge explorer changes to PRD - added bbs to API for dropdown menu, appended old to basins no longer used in prd
+3. Finished opacity slider fix for flood tools and pushed to master 
