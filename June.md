@@ -10,3 +10,9 @@
 2. Went into Iweb modules and created new cycle button with different options for different basemaps - only kind of got this working 
 3. Having issues figuring out where/when to add new button toolbar/view for the new basemap options
 4. OpenLayers 3 does not have a control for this and a lot of the documentation for third party layer swithchers is vague
+
+**June 5, 2019**
+
+1. New dev build - documented all steps in dev build how to
+2. Created local project with ol-ext library and used the layer switcher to add various basemaps
+3. Started working on new custom control for the layerswitcher in iweb modules - zoom level indicator is also a custom control that I am using as a boiler plate
