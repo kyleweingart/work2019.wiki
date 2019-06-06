@@ -16,3 +16,8 @@
 1. New dev build - documented all steps in dev build how to
 2. Created local project with ol-ext library and used the layer switcher to add various basemaps
 3. Started working on new custom control for the layerswitcher in iweb modules - zoom level indicator is also a custom control that I am using as a boiler plate
+
+**June 6, 2019**
+
+1. Worked on custom control basemap layer switcher - dynamic HTML, CSS, JS to allow basemap switching
+2. Created new divs with radio buttons for new basemaps- adding logic to change basemap source
