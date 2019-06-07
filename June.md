@@ -21,3 +21,10 @@
 
 1. Worked on custom control basemap layer switcher - dynamic HTML, CSS, JS to allow basemap switching
 2. Created new divs with radio buttons for new basemaps- adding logic to change basemap source
+
+**June 7, 2019**
+
+1. Fixed issue with Chesapeake Bay in Surge Explorer - Chesapeake was mispelled in location.locations table creating the issue
+2. Fufilled shapefile evac zone request
+3. Worked on basemap layer switcher - now have working switcher with 3 different layers
+4. Started investigating issue with autoselect from forecast button selecting multiple params
