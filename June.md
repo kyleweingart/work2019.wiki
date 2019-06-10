@@ -28,3 +28,7 @@
 2. Fufilled shapefile evac zone request
 3. Worked on basemap layer switcher - now have working switcher with 3 different layers
 4. Started investigating issue with autoselect from forecast button selecting multiple params
+
+**June 10, 2019**
+
+1. Worked on autoselect from forecast button - category and forward speed now only select largest/highest number - if necessary forward speed could be an average of all the selected values instead of the largest/highest number
