@@ -32,3 +32,10 @@
 **June 10, 2019**
 
 1. Worked on autoselect from forecast button - category and forward speed now only select largest/highest number - if necessary forward speed could be an average of all the selected values instead of the largest/highest number
+
+**June 11, 2019**
+
+1. QC/QA of autoselect tool then created pull request 
+2. Updated symbology for excessive rainfall 
+3. Troubleshooting with evac zone geowebcache in aws dev - not sure why layers are not drawing well and 400 is getting returned - might need to contact boundless for help
+4. Updated FL evac zones with new regional based data
