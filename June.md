@@ -39,3 +39,9 @@
 2. Updated symbology for excessive rainfall 
 3. Troubleshooting with evac zone geowebcache in aws dev - not sure why layers are not drawing well and 400 is getting returned - might need to contact boundless for help
 4. Updated FL evac zones with new regional based data
+
+**June 12, 2019**
+
+1. Took a look at the autoselect refactor - trying to find answer for forecast scenario that used the selectAllButtonClick that has been deprecated - https://github.com/seaislandsoftware/hvx-general-issues/issues/169
+2. River gage url issue - changed layer to show:0 from show:1 fixed the issue
+3. Troubleshooting GeoWebCache issue with Torben from Federal Planet
