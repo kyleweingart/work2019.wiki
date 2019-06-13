@@ -45,3 +45,10 @@
 1. Took a look at the autoselect refactor - trying to find answer for forecast scenario that used the selectAllButtonClick that has been deprecated - https://github.com/seaislandsoftware/hvx-general-issues/issues/169
 2. River gage url issue - changed layer to show:0 from show:1 fixed the issue
 3. Troubleshooting GeoWebCache issue with Torben from Federal Planet
+
+**June 13, 2019**
+
+1. Continued helping geowebcache errors with Boundless
+2. Figured out how to copy from remote server to local without proper permissions - need to chown after copying files to home directory on server
+3. Disabled surge flag button when no meow layer
+4. worked on levee SLD, etc. 
