@@ -52,3 +52,9 @@
 2. Figured out how to copy from remote server to local without proper permissions - need to chown after copying files to home directory on server
 3. Disabled surge flag button when no meow layer
 4. worked on levee SLD, etc. 
+
+**June 14, 2019**
+
+1. added levee and SLD to geoserver all environments 
+2. created sql view for levee
+3. worked on map layer switcher icon
