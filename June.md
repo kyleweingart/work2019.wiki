@@ -58,3 +58,8 @@
 1. added levee and SLD to geoserver all environments 
 2. created sql view for levee
 3. worked on map layer switcher icon
+
+**June 18, 2019**
+
+1. wrote code in SurgeMeowExplorer to add levee layer when ms8 and tx3 basins are selected. 
+2. found bug in disabled surge flag buttons - need to initialize/load the context menu view before adding surge layer else the buttons are undefined
