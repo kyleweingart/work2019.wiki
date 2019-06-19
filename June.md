@@ -63,3 +63,8 @@
 
 1. wrote code in SurgeMeowExplorer to add levee layer when ms8 and tx3 basins are selected. 
 2. found bug in disabled surge flag buttons - need to initialize/load the context menu view before adding surge layer else the buttons are undefined
+
+**June 19, 2019**
+
+1. finished code to add levee layer - fixed bugs in surge explorer with update and clear all
+2. fixed bug with surge flag - added getDisabled function to contextmenu that checks to see if meow layer is displayed on map and returns disabled value on view intialization. 
