@@ -68,3 +68,13 @@
 
 1. finished code to add levee layer - fixed bugs in surge explorer with update and clear all
 2. fixed bug with surge flag - added getDisabled function to contextmenu that checks to see if meow layer is displayed on map and returns disabled value on view intialization. 
+
+**June 20, 2019**
+
+1. Another day of bug fixes
+    
+        A. issue with surge flags drawing under levee layer - changed z index, 
+        B. issue with meow explorer display map not working due to surge flag returning undefined
+         - added handler to change undefined to 99
+        C. issue with Update not being disabled when it should have been
+        D. issue returning text of 99 - changed to return X
