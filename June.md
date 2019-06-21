@@ -78,3 +78,8 @@
          - added handler to change undefined to 99
         C. issue with Update not being disabled when it should have been
         D. issue returning text of 99 - changed to return X
+
+**June 21, 2019**
+
+1. got postgis sql query for ST_Envelope working for basin
+2. added levee layer to potential flooding toolbar - working on getting BBox with GetCapabilties to only return levee layer when it intersects returned flood layer
