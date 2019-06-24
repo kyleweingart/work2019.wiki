@@ -83,3 +83,8 @@
 
 1. got postgis sql query for ST_Envelope working for basin
 2. added levee layer to potential flooding toolbar - working on getting BBox with GetCapabilties to only return levee layer when it intersects returned flood layer
+
+**June 24, 2019**
+
+1. continued working on adding levee layer - got BBOX working and returning whether there is an intersect or not - need to expand code still 
+2. fixed basin layer issue - for some reason estimated extent was not returning any values for several of the Meow tables
