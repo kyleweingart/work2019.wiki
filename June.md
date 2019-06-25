@@ -88,3 +88,7 @@
 
 1. continued working on adding levee layer - got BBOX working and returning whether there is an intersect or not - need to expand code still 
 2. fixed basin layer issue - for some reason estimated extent was not returning any values for several of the Meow tables
+
+**June 25, 2019**
+
+1. finished add levee layer - refactored code to do GetCapability request for one layer and return custom dimensions as well.  Now levee layer will only be returned if it intersects the flood layer and if one of its dimensions matches the advisory number. 
