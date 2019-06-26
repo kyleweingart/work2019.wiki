@@ -92,3 +92,9 @@
 **June 25, 2019**
 
 1. finished add levee layer - refactored code to do GetCapability request for one layer and return custom dimensions as well.  Now levee layer will only be returned if it intersects the flood layer and if one of its dimensions matches the advisory number. 
+
+**June 26, 2019**
+
+1. pushed levee layer changes to prd. 
+2. started/finished working on issue # 179 - layers on the storm surge button were not getting removed when new storm was checked, etc.  I corrected the issue and changed the button behavior after pressing, etc. 
+3. Started working on getting the Slosh basin listing reordered - concluded that it might be easiest to add a new order column on the API server side and reordering dropdown based on that. 
