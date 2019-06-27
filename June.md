@@ -98,3 +98,7 @@
 1. pushed levee layer changes to prd. 
 2. started/finished working on issue # 179 - layers on the storm surge button were not getting removed when new storm was checked, etc.  I corrected the issue and changed the button behavior after pressing, etc. 
 3. Started working on getting the Slosh basin listing reordered - concluded that it might be easiest to add a new order column on the API server side and reordering dropdown based on that. 
+
+**June 27, 2019**
+
+1. Finished getting SLOSH basin combobox dropdown reordered based on geography.  Changing code on the Server Side API was not necessary.  Instead I was able to do everything on the client - I created a new field named order and then populated the field based on the index of the orderArray and then used the sort method to sort on the new 'order' field- all code was in the SloshController - if we get updated basins and/or California basin soon it will be necessary to add new entry to the orderArray.  
