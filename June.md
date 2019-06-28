@@ -102,3 +102,8 @@
 **June 27, 2019**
 
 1. Finished getting SLOSH basin combobox dropdown reordered based on geography.  Changing code on the Server Side API was not necessary.  Instead I was able to do everything on the client - I created a new field named order and then populated the field based on the index of the orderArray and then used the sort method to sort on the new 'order' field- all code was in the SloshController - if we get updated basins and/or California basin soon it will be necessary to add new entry to the orderArray.  
+
+**June 28, 2019**
+
+1. Updated levee SLD - there is now  no fill
+2. Worked on basemap layer switcher - updated icons, css, and look and feel of button
