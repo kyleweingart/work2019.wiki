@@ -11,3 +11,5 @@
 [May](https://github.com/kyleweingart/work2019/wiki/May)
 
 [June](https://github.com/kyleweingart/work2019/wiki/June)
+
+[July](https://github.com/kyleweingart/work2019/wiki/July)
