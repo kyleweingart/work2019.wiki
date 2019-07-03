@@ -7,3 +7,8 @@
 
 1. Worked on getting tooltip when hovering over button image.  Was able to use title attribute to get default behavior to work - but had issues trying to customize.  I tried a few things but nothing seemed to work.  Might need to put label inside a div container to make it customizable. 
 2. pushed changes up to master so other folks can review changes and i can get some feedback. 
+
+**July 3, 2019**
+
+1. Updated evac zones for Camden and Puahuatank counties in North Carolina. 
+2. Started CSS layout course in Treehouse. 
