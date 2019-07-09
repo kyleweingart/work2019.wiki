@@ -12,3 +12,9 @@
 
 1. Updated evac zones for Camden and Puahuatank counties in North Carolina. 
 2. Started CSS layout course in Treehouse. 
+
+**July 9, 2019**
+
+1. Started looking at the current implementation of the surge view finder to get an idea of how it works, etc. 
+2. Got new evac zones for Harrison Co, Mississipi - took me a while to preprocess the data in QGIS - had to use some secondary tools in the toolbar because normal difference was not working 
+3. Started thinking about the basemap layer swithcher and final changes that we need to implement before going live with the tool. 
