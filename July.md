@@ -18,3 +18,9 @@
 1. Started looking at the current implementation of the surge view finder to get an idea of how it works, etc. 
 2. Got new evac zones for Harrison Co, Mississipi - took me a while to preprocess the data in QGIS - had to use some secondary tools in the toolbar because normal difference was not working 
 3. Started thinking about the basemap layer swithcher and final changes that we need to implement before going live with the tool. 
+
+**July 10, 2019**
+
+1. Surge View finder - working on getting right click coordinates to cascade down into other functions - might need to use callback like the surge flag does and then toggle on?
+2. Worked on getting new Flood Layers for a new storm into GeoServer and on AWS - automated script from David Vick to do this work is not live yet. 
+3. Working on using curl to add new granule to image mosaic. 
