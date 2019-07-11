@@ -24,3 +24,9 @@
 1. Surge View finder - working on getting right click coordinates to cascade down into other functions - might need to use callback like the surge flag does and then toggle on?
 2. Worked on getting new Flood Layers for a new storm into GeoServer and on AWS - automated script from David Vick to do this work is not live yet. 
 3. Working on using curl to add new granule to image mosaic. 
+
+**July 11, 2019**
+
+1. Fixed bug with excessive rainfall
+2. updated flood mosaic data with all the new advisories - wrote a how to doc for when the script fails
+3. helped Michael implement the python script to listen for new flood data and pull new data, add granules, etc. 
