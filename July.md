@@ -30,3 +30,8 @@
 1. Fixed bug with excessive rainfall
 2. updated flood mosaic data with all the new advisories - wrote a how to doc for when the script fails
 3. helped Michael implement the python script to listen for new flood data and pull new data, add granules, etc. 
+
+**July 15, 2019**
+
+1. Attempted to load Mississippi evac zone data to PostGIS - script threw errors - underlying data has geometry and topology issues that need to be resolved. 
+2. Head request to check if a resource exists on the server is not working - started looking into the issue and researching fixes
