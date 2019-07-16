@@ -35,3 +35,9 @@
 
 1. Attempted to load Mississippi evac zone data to PostGIS - script threw errors - underlying data has geometry and topology issues that need to be resolved. 
 2. Head request to check if a resource exists on the server is not working - started looking into the issue and researching fixes
+
+**July 16, 2019**
+
+1. Worked with Michael to fix HEAD request CORS issue on server.  404 errors were not returning header request due to CORS issues.  Michael fixed header on server to allow these requests. 
+2. Updated North Carolina Craven County Evac Zone data
+3. rewatched dev env build video to help D. Vick build a dev environment
