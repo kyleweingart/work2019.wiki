@@ -41,3 +41,7 @@
 1. Worked with Michael to fix HEAD request CORS issue on server.  404 errors were not returning header request due to CORS issues.  Michael fixed header on server to allow these requests. 
 2. Updated North Carolina Craven County Evac Zone data
 3. rewatched dev env build video to help D. Vick build a dev environment
+
+**July 17, 2019**
+
+1. Spent the entire day working with CSS and the basemap layer switcher to improve the look and feel.  Added cards, titles, shadow boxes, etc. 
