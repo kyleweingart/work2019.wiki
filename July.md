@@ -45,3 +45,9 @@
 **July 17, 2019**
 
 1. Spent the entire day working with CSS and the basemap layer switcher to improve the look and feel.  Added cards, titles, shadow boxes, etc. 
+
+**July 18, 2019**
+
+1. Finished the css for the base map layer switcher.  Made image not looked stretched, onclick change border color, on entire card click fire function, zindex, reponsive, changed position. 
+
+2. Worked on debugging/understanding implementation of  POI - need them to be added to layer after add - right now they only display if you click them on - need to change the default behavior to display without clicking them on - i think this can be handled with ext.js - there is a method called select which can be used to set default to checked.  Also need to add hover eventually. 
