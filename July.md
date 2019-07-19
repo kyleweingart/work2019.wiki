@@ -51,3 +51,11 @@
 1. Finished the css for the base map layer switcher.  Made image not looked stretched, onclick change border color, on entire card click fire function, zindex, reponsive, changed position. 
 
 2. Worked on debugging/understanding implementation of  POI - need them to be added to layer after add - right now they only display if you click them on - need to change the default behavior to display without clicking them on - i think this can be handled with ext.js - there is a method called select which can be used to set default to checked.  Also need to add hover eventually. 
+
+**July 19, 2019**
+
+1. Worked on POI Controller and View - goal is to add POI features to POI layer when they are added through the create POI dialog box - to do this needed to select the checkbox after the new features were added.  For example- `store.loadData([['Lisa', 'lisa@simpsons.com', '555-111-5555']],  true);
+  var count = store.getCount() - 1;
+  grid.getSelectionModel().select(count,true);`
+
+2. Added hover to the POI - just added title field set with the name field of the POI and made the layer hoverable property = true. 
