@@ -59,3 +59,8 @@
   grid.getSelectionModel().select(count,true);`
 
 2. Added hover to the POI - just added title field set with the name field of the POI and made the layer hoverable property = true. 
+
+**July 22, 2019**
+
+1. Talked to Karen about basemap layer switcher - she wants to make some changes to the images, popup dialog, etc - I worked on changing color of layer attributions text when dark base map is selected to make it easier to read. 
+2. Also tried to extend this logic to the latitute/longitude labels on the graticule - created and event in basemapselector.js and an event listener in main.js - still trying to figure out how to just change the fill style color inside of a style function
