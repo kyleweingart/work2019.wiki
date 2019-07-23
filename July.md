@@ -64,3 +64,9 @@
 
 1. Talked to Karen about basemap layer switcher - she wants to make some changes to the images, popup dialog, etc - I worked on changing color of layer attributions text when dark base map is selected to make it easier to read. 
 2. Also tried to extend this logic to the latitute/longitude labels on the graticule - created and event in basemapselector.js and an event listener in main.js - still trying to figure out how to just change the fill style color inside of a style function
+
+**July 23, 2019**
+
+1. Figured out a way to change style with a new function in the main.js file - event listener fires style.setStyle to a newly created dark style function when basemap changes to a dark source. Unfortunately I could not refactor just the fill in the existing style function - but rather I had to create an all new style function which does repeat a lot of the first style function.  Since the style utilized the style function I'm not sure how to get the style object and change the fill directly. 
+2. Worked with POI - finalized a bit of code - ready to see it in DEV - push up tomorrow. 
+3. Treehouse JS courses. 
