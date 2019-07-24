@@ -70,3 +70,9 @@
 1. Figured out a way to change style with a new function in the main.js file - event listener fires style.setStyle to a newly created dark style function when basemap changes to a dark source. Unfortunately I could not refactor just the fill in the existing style function - but rather I had to create an all new style function which does repeat a lot of the first style function.  Since the style utilized the style function I'm not sure how to get the style object and change the fill directly. 
 2. Worked with POI - finalized a bit of code - ready to see it in DEV - push up tomorrow. 
 3. Treehouse JS courses. 
+
+**July 24, 2019**
+
+1. Poi pull request
+2. treehouse js courses
+
