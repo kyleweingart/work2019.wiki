@@ -76,3 +76,7 @@
 1. Poi pull request
 2. treehouse js courses
 
+**July 25, 2019**
+
+1. POI - worked on code to add features to display when imported from a spreadsheet. 
+2. POI - added zoom to selection button and handler function - zooms to selected POI features
