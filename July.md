@@ -80,3 +80,9 @@
 
 1. POI - worked on code to add features to display when imported from a spreadsheet. 
 2. POI - added zoom to selection button and handler function - zooms to selected POI features
+
+**July 26, 2019**
+
+1. POI - after pushing updates to HVX DEV my changes for import did not behave as expected - updated code to hopefully work and add features to display when imported from spreadsheed. While doing this I noticed some interesting pre existing logic that needs to be explored and refactored to get final result as I want it. 
+2. Restyled the POI Import Window - you no longer can click the upload button without first selecting a file - made the design better 
+3. Refined the zoom to selection handler - for a single point it was zooming in to far - updated params so minResolutin is 3. 
