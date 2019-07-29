@@ -86,3 +86,12 @@
 1. POI - after pushing updates to HVX DEV my changes for import did not behave as expected - updated code to hopefully work and add features to display when imported from spreadsheed. While doing this I noticed some interesting pre existing logic that needs to be explored and refactored to get final result as I want it. 
 2. Restyled the POI Import Window - you no longer can click the upload button without first selecting a file - made the design better 
 3. Refined the zoom to selection handler - for a single point it was zooming in to far - updated params so minResolutin is 3. 
+
+**July 29, 2019**
+
+1. POI- worked on fixing a couple of issues with the POI. 
+
+    1. on init all the users POI get checked on by default and show in the display
+    2. when importing a .xls of POI the existing POI that are checked get reloaded and deselected
+
+I created new event listeners and callback functions to handle select and deselect.  However still trying to understand why the number of features in the layer source is not the same as the store. 
