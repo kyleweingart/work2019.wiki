@@ -1,0 +1,22 @@
+**August 1, 2019**
+
+1. Worked on and solved POI issues mentioned in journal from July 29.  Solution as follows in PoiController handleUserPoiResponse function: 
+
+    ```javascript
+             if (store.loadData) {
+                var i = store.getCount();
+                var loadCount = store.loadCount;
+                if (loadCount === 0) {
+                  store.loadData(rec, false);
+                } else {
+                  var length = rec.length;
+                  var model = this.getViewGridpanel();
+                  var selModel = model.getSelectionModel();
+                  for (i; i < length; i++) {
+                    store.loadData([[rec[i][0], rec[i][1], rec[i][2], rec[i][3], rec[i][4], rec[i][5], rec[i][6], rec[i][7], rec[i][8]]], true);
+                    selModel.select(i, true);
+                  }```
+
+Tricky part was finding a property of the store which would signify first load - loadCount and then figuring out how to use the nested array to load data into the data store properly. 
+
+2. Came up with solution for refactor of graticule style function - need to add map property to each graticule feature and refactor using that property if statement for fill values

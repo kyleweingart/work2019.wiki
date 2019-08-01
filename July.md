@@ -95,3 +95,11 @@
     2. when importing a .xls of POI the existing POI that are checked get reloaded and deselected
 
 I created new event listeners and callback functions to handle select and deselect.  However still trying to understand why the number of features in the layer source is not the same as the store. 
+
+**July 30, 2019**
+
+1. HG Sick Day - spend a few hours working on POI but did not get much done due to distractions
+
+**July 31, 2019**
+
+1. Kyle Sick Day - took the time to do the Net Ninja course on Modern Javascript 
