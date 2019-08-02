@@ -6,7 +6,7 @@
              if (store.loadData) {
                 var i = store.getCount();
                 var loadCount = store.loadCount;
-                if (loadCount === 0) {
+                if (loadCount <=1 && i === 0) {
                   store.loadData(rec, false);
                 } else {
                   var length = rec.length;
@@ -15,8 +15,20 @@
                   for (i; i < length; i++) {
                     store.loadData([[rec[i][0], rec[i][1], rec[i][2], rec[i][3], rec[i][4], rec[i][5], rec[i][6], rec[i][7], rec[i][8]]], true);
                     selModel.select(i, true);
-                  }```
+                  }
 
 Tricky part was finding a property of the store which would signify first load - loadCount and then figuring out how to use the nested array to load data into the data store properly. 
 
 2. Came up with solution for refactor of graticule style function - need to add map property to each graticule feature and refactor using that property if statement for fill values
+
+**August 2, 2019**
+
+1. Tested code changes above - had to change loadCount in if statement - now everything works as expected. 
+
+2. Refactored graticule to update text label fill and stoke in the stylefunction when basemap change event is fired. 
+
+3. Updated basemap layer swithcher with new images and descriptions. 
+
+4. Tested all changes in dev - gave green light to push to prd. 
+
+
