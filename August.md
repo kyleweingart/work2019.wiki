@@ -31,4 +31,7 @@ Tricky part was finding a property of the store which would signify first load -
 
 4. Tested all changes in dev - gave green light to push to prd. 
 
+**August 5, 2019**
+
+1. Updated SLD for VA evac zones. 
 
