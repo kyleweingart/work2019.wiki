@@ -35,3 +35,8 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. Updated SLD for VA evac zones. 
 
+**August 6, 2019**
+
+1. Tutorial on REGEX expressions in JS by the NEt Ninja
+2. Meeting with D Vick regarding the export Surge GeoTiff project
+3. Started building local API/Server so I can start testing and working on server side code
