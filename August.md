@@ -40,3 +40,10 @@ Tricky part was finding a property of the store which would signify first load -
 1. Tutorial on REGEX expressions in JS by the NEt Ninja
 2. Meeting with D Vick regarding the export Surge GeoTiff project
 3. Started building local API/Server so I can start testing and working on server side code
+
+**August 7, 2019**
+
+1. Worked again on getting API server up and running - still having some issues
+2. Pushed a lot of data to local dev using pg_dump, psql
+3. Watched greg video on front end - can use require('hvx/modules/Model') in commandline to debug and test 
+4. Singletons, etc ?
