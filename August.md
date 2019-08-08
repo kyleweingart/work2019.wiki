@@ -47,3 +47,9 @@ Tricky part was finding a property of the store which would signify first load -
 2. Pushed a lot of data to local dev using pg_dump, psql
 3. Watched greg video on front end - can use require('hvx/modules/Model') in commandline to debug and test 
 4. Singletons, etc ?
+
+**August 8, 2019**
+
+1. Troubleshooting issues with the Server Build. 
+2. Reinstalled Postgres and Tomcat - still might be pointing at old jdbc files? 
+3. Need to purge all old postgres files? 
