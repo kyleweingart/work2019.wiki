@@ -53,3 +53,9 @@ Tricky part was finding a property of the store which would signify first load -
 1. Troubleshooting issues with the Server Build. 
 2. Reinstalled Postgres and Tomcat - still might be pointing at old jdbc files? 
 3. Need to purge all old postgres files? 
+
+**August 9, 2019**
+
+1. Server Build is done - there was a slight typo with the hvx-db.properties file causing all the issues
+2. Documented everthing i did to get the build up 
+3. changed/added pw to get access to tomcat manager app
