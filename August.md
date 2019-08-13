@@ -59,3 +59,8 @@ Tricky part was finding a property of the store which would signify first load -
 1. Server Build is done - there was a slight typo with the hvx-db.properties file causing all the issues
 2. Documented everthing i did to get the build up 
 3. changed/added pw to get access to tomcat manager app
+
+**August 13, 2019**
+
+1. Watched Greg video on frontend/consumers/api
+2. David Vick export GeoTiff functionality - merged his changes with mine on the front end. 
