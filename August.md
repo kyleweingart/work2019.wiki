@@ -65,7 +65,7 @@ Tricky part was finding a property of the store which would signify first load -
 1. Watched Greg video on frontend/consumers/api
 2. David Vick export GeoTiff functionality - merged his changes with mine on the front end. 
 
-**August 13, 2019**
+**August 14, 2019**
 
 1. populated local database with slosh data - meow explorer now works
 2. watched Greg Video on back end
