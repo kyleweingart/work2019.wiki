@@ -69,3 +69,9 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. populated local database with slosh data - meow explorer now works
 2. watched Greg Video on back end
+
+**August 15, 2019**
+
+1. reviewed full stack developer roadmap - started plan to build an app and learn new tech
+2. basin location data - pushed basins with no overlap into dev and prd environments - where locations.location typeid = 1. 
+3. reviewed backend/frontend code that uses this data to display basin data thru geoserver - it is still somehow populating locations window with the wrong name in certain edge cases e.g. New Iberia 
