@@ -75,3 +75,12 @@ Tricky part was finding a property of the store which would signify first load -
 1. reviewed full stack developer roadmap - started plan to build an app and learn new tech
 2. basin location data - pushed basins with no overlap into dev and prd environments - where locations.location typeid = 1. 
 3. reviewed backend/frontend code that uses this data to display basin data thru geoserver - it is still somehow populating locations window with the wrong name in certain edge cases e.g. New Iberia 
+
+**August 16, 2019**
+
+1. reviewed d3 library - ideas for surge viewer refactor
+2. worked on surge viewer - created functions to utilize new data from basin geotiffs.  At the moment all data is being pulled from an API - refactoring to use WMS getInfo request from geoserver. Several issues that will need to be solved: 
+      1. basin abbr not available 
+      2. old basin data part of API
+      3. enabling/creating buttons
+      
