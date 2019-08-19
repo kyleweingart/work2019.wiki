@@ -84,3 +84,6 @@ Tricky part was finding a property of the store which would signify first load -
       2. old basin data part of API
       3. enabling/creating buttons
       
+**August 19, 2019**
+
+1. updated MD evac zones - need to update docs with updated data still and push to prd.  There were some issues with baltimore city vs baltimore county - so I just combined the two. 
