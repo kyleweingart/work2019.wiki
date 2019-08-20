@@ -87,3 +87,7 @@ Tricky part was finding a property of the store which would signify first load -
 **August 19, 2019**
 
 1. updated MD evac zones - need to update docs with updated data still and push to prd.  There were some issues with baltimore city vs baltimore county - so I just combined the two. 
+
+**August 19, 2019**
+1. updated docs and pushed all MD evac zone data to prd 
+2. added SCP (Southern California) basin to DEV and PRD - created new table scpmeow_agl_l for button config in meow explorer - updated abbrtoName has map on server side to include California. 
