@@ -88,6 +88,14 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. updated MD evac zones - need to update docs with updated data still and push to prd.  There were some issues with baltimore city vs baltimore county - so I just combined the two. 
 
-**August 19, 2019**
+**August 20, 2019**
+
 1. updated docs and pushed all MD evac zone data to prd 
 2. added SCP (Southern California) basin to DEV and PRD - created new table scpmeow_agl_l for button config in meow explorer - updated abbrtoName has map on server side to include California. 
+
+**August 21, 2019**
+
+1. corrected sliver polygons with some of the MD evac zones - Talbot, Queen Annes, Calvert
+2. fixed issue with fema zones in geoserver
+3. updated basins in locations table 
+4. started working on logic for S. Cali slosh basins
