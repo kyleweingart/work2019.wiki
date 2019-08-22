@@ -99,3 +99,8 @@ Tricky part was finding a property of the store which would signify first load -
 2. fixed issue with fema zones in geoserver
 3. updated basins in locations table 
 4. started working on logic for S. Cali slosh basins
+
+**August 22, 2019**
+
+1. added all logic for button configs, etc for S Cali slosh basins - everything is looking good in dev and ready to be pushed to prd
+2. started working on basemap button appearance
