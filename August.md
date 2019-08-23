@@ -104,3 +104,9 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. added all logic for button configs, etc for S Cali slosh basins - everything is looking good in dev and ready to be pushed to prd
 2. started working on basemap button appearance
+
+**August 23, 2019**
+
+1. finished basemap button restyle
+2. pushed geotiff export button to dev - still need some work done then need to hook it up
+3. worked on surge viewer - got api call to return all basin data - now working on isolating cols for wms get info calls. 
