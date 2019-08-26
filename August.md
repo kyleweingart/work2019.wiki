@@ -110,3 +110,8 @@ Tricky part was finding a property of the store which would signify first load -
 1. finished basemap button restyle
 2. pushed geotiff export button to dev - still need some work done then need to hook it up
 3. worked on surge viewer - got api call to return all basin data - now working on isolating cols for wms get info calls. 
+
+**August 26, 2019**
+
+1. worked on surgeViewer - isolated all columns for WMS get info parameter calls 
+2. worked on returning object with surge depth and all surge parameters such as speed, dir, etc - did this with a combination of regex and string.split. 
