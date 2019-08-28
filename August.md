@@ -120,3 +120,8 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. Surge Viewer - worked on creating the existing graph with the new data || also experimented with changing graph layout/look and making everything dynamic based on input basin parameters 
 2. played with d3 
+
+**August 28, 2019**
+
+1. Meeting with MIT - topics included git workflow and unit testing 
+2. continued work on surge viewer - finished surge viewer with no graph or cosmetic changes - just the data - fixed bugs with error message, etc. 
