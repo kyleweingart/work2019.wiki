@@ -125,3 +125,9 @@ Tricky part was finding a property of the store which would signify first load -
 
 1. Meeting with MIT - topics included git workflow and unit testing 
 2. continued work on surge viewer - finished surge viewer with no graph or cosmetic changes - just the data - fixed bugs with error message, etc. 
+
+**August 29, 2019**
+
+1. updated il3 surge basin data provided by William Booth of NHC - fills gap in Georgetown County, SC. 
+2. meeting with Turben about geotiff exporter 
+3. worked on surgeViewer - optimized data, made tide buttons dynamic, working on layout
