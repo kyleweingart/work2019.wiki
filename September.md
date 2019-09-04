@@ -5,3 +5,10 @@
 3. Unfortunately- new format and old methods do not seem like they will work together. 
 4. Spent a lot of time doing new builds on the backend with mvn clean install - then taking the new psurge consumer that was created during the build and replacing it - then changing the consumer.properties file - then restarting tomcat and looking at the log files 
 5. I created a bunch of new logs and a few new functions trying to create new fileSources, etc. 
+
+**September 4, 2019**
+
+1. Fixed issue with LEON evac zone - bounds were not being populated properly - had to manually add the bound extents and then unenable/renable the GWC for it to work
+2. Started working on SurgeViewer - but started getting CORS issues/etc.  so got sidetraced
+3. Seems the google chrome update destroyed the chrome CORS extentsion - so that might be why nothing working anymore 
+4. ssh into geoserver instance on dev and edited the web.xml file under webapps - section that said to uncomment to allow cors - did not work
