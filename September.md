@@ -12,3 +12,9 @@
 2. Started working on SurgeViewer - but started getting CORS issues/etc.  so got sidetraced
 3. Seems the google chrome update destroyed the chrome CORS extentsion - so that might be why nothing working anymore 
 4. ssh into geoserver instance on dev and edited the web.xml file under webapps - section that said to uncomment to allow cors - did not work
+
+**September 5, 2019**
+
+1. Spent morning working on cors issue - had no success with tomcat web.xml - however I started using Firefox and found and extension that enables CORS 
+2. got Greg involved - he is gonna work on enabling the CORS in geoserver
+3. had some issues with geoserver instance - needed to rebuild
