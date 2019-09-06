@@ -18,3 +18,9 @@
 1. Spent morning working on cors issue - had no success with tomcat web.xml - however I started using Firefox and found and extension that enables CORS 
 2. got Greg involved - he is gonna work on enabling the CORS in geoserver
 3. had some issues with geoserver instance - needed to rebuild
+
+**September 6, 2019**
+
+1. with Gregs help enabled CORS on DEV GEOSERVER - created how to 
+2. finished working on first iteration of Surge Viewer - data now pulling from high res GeoTiffs
+3. meeting with Lowell Ballard at Timmons Group about staff augmentation
