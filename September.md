@@ -24,3 +24,8 @@
 1. with Gregs help enabled CORS on DEV GEOSERVER - created how to 
 2. finished working on first iteration of Surge Viewer - data now pulling from high res GeoTiffs
 3. meeting with Lowell Ballard at Timmons Group about staff augmentation
+
+**September 9, 2019**
+
+1. tutorial for d3
+2. started a new git repo for D3 - started working on creating my own local graph for the surge viewer data
