@@ -29,3 +29,10 @@
 
 1. tutorial for d3
 2. started a new git repo for D3 - started working on creating my own local graph for the surge viewer data
+
+**September 10, 2019**
+
+1. went over flood inundation postgres, geoserver, etc for a refresher
+2. meeting with D.Vick and M.Bacon regarding Flood data and the failure of the script to load data/create new store 
+3. issue may have been with parser and creation of data on postgres which caused subsequent attempts to load layer to fail
+4. worked on surgeViewer - done with refactoring it to work with new data - set up meeting with MIT to go over changes and get feedback
