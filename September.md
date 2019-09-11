@@ -36,3 +36,9 @@
 2. meeting with D.Vick and M.Bacon regarding Flood data and the failure of the script to load data/create new store 
 3. issue may have been with parser and creation of data on postgres which caused subsequent attempts to load layer to fail
 4. worked on surgeViewer - done with refactoring it to work with new data - set up meeting with MIT to go over changes and get feedback
+
+**September 11, 2019**
+
+1. set up meeting with TG
+2. d3 tutorial on net ninja
+3. spent time cooking up bar charts with d3.
