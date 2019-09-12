@@ -42,3 +42,9 @@
 1. set up meeting with TG
 2. d3 tutorial on net ninja
 3. spent time cooking up bar charts with d3.
+
+**September 12, 2019**
+
+1. continued with my d3 chart studies - was successfull on getting hover to work and am working on tooltips
+2. pushed surgeviewer up to remote repo following new git workflow - its built on dev 
+3. interview for new devops position - patrick philip 
