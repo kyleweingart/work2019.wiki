@@ -48,3 +48,9 @@
 1. continued with my d3 chart studies - was successfull on getting hover to work and am working on tooltips
 2. pushed surgeviewer up to remote repo following new git workflow - its built on dev 
 3. interview for new devops position - patrick philip 
+
+**September 13, 2019**
+
+1. started porting all the D3 chart stuff i've been working on over to the hvx surge viewer. 
+2. was successful in building chart frame and bringing in bars 
+3. need to work on getting bars lined up properly - getting the highest depth value for each direction 
