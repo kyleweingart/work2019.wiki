@@ -54,3 +54,10 @@
 1. started porting all the D3 chart stuff i've been working on over to the hvx surge viewer. 
 2. was successful in building chart frame and bringing in bars 
 3. need to work on getting bars lined up properly - getting the highest depth value for each direction 
+
+**September 17, 2019**
+
+1. created function to get highest surge value for each distinct direction for each object in the array
+2. got bars to line up properly with bar chart group - needed to change height to 300
+3. started working on filtering data when buttons are toggled
+
