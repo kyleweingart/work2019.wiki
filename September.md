@@ -57,7 +57,13 @@
 
 **September 17, 2019**
 
-1. created function to get highest surge value for each distinct direction for each object in the array
+1. created function to get highest surge value for each distinct direction for each object in the array - how to get distinct values from an array and group 
 2. got bars to line up properly with bar chart group - needed to change height to 300
 3. started working on filtering data when buttons are toggled
 
+**September 18, 2019**
+
+1. worked on and finished filtering data and drawing new bar graphs when speed, category, etc. buttons are toggled in the surgeviewer - added new array.filter that used existing logic where grey = true or false to determine if datapoint should be filtered or not. Changed grey to filtered. 
+2. also changed default look of speed button toolbar, etc. 
+3. Talked with Torben about creating new S3 bucket to take output of geotiff exporter tool - andrew is working on it
+4. There were some data issues brought up on Karen's weekly call that i investigated - NJ evaczone data has major issues, fixed issue with NC New Hanover evaczone - it was not showing up in TOC because a sliver polygon from pender was taking its place - deleted the pender one from the zoneindex table to fix - GeoTiffs in NY and Wilmington are same resolution as everywhere else. 
