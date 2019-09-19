@@ -67,3 +67,9 @@
 2. also changed default look of speed button toolbar, etc. 
 3. Talked with Torben about creating new S3 bucket to take output of geotiff exporter tool - andrew is working on it
 4. There were some data issues brought up on Karen's weekly call that i investigated - NJ evaczone data has major issues, fixed issue with NC New Hanover evaczone - it was not showing up in TOC because a sliver polygon from pender was taking its place - deleted the pender one from the zoneindex table to fix - GeoTiffs in NY and Wilmington are same resolution as everywhere else. 
+
+**September 19, 2019**
+
+1. worked on adding all the CSS bells and whistles to the bar charts - worked on getting tooltip to show up with surge value on hover - this took me a while - finally figured out i needed to use .style instead of .attr - that solved a few problems
+2. discovered my x and y values for the surge text were off when changing to different basins that had a different number of directions and bars - worked on making the placement of this text dynamic 
+3. also started down another path of just adding the text directly to the bar chart using d3 text tools - got it working in my local branch - need to push to hvx and potentially use that solution to port over to the tooltip as well so it's placement is dymanic and always correct
