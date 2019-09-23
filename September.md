@@ -73,3 +73,9 @@
 1. worked on adding all the CSS bells and whistles to the bar charts - worked on getting tooltip to show up with surge value on hover - this took me a while - finally figured out i needed to use .style instead of .attr - that solved a few problems
 2. discovered my x and y values for the surge text were off when changing to different basins that had a different number of directions and bars - worked on making the placement of this text dynamic 
 3. also started down another path of just adding the text directly to the bar chart using d3 text tools - got it working in my local branch - need to push to hvx and potentially use that solution to port over to the tooltip as well so it's placement is dymanic and always correct
+
+**September 20, 2019**
+
+1. pushed text directly to bar chart using d3 text tools - now i have 2 versions - the div tooltip and the d3 text tools - i think the d3 is superior - better alignment, etc. 
+2. geotiff Export - pushed torben changes to master-dev for geotiff export tool 
+3. meeting with Timmons about staff augmentation
