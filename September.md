@@ -79,3 +79,10 @@
 1. pushed text directly to bar chart using d3 text tools - now i have 2 versions - the div tooltip and the d3 text tools - i think the d3 is superior - better alignment, etc. 
 2. geotiff Export - pushed torben changes to master-dev for geotiff export tool 
 3. meeting with Timmons about staff augmentation
+
+**September 23, 2019**
+
+1. Geotiff Exporter changes not in dev - pushed those over - still not working
+2. surgeviewer - updated code to git rid of NAN d3 errors and make placement of numbers better for low depth 
+3. created issues for new data layers for surge basins
+4. worked on getting surgeviewer toolbar to display better
