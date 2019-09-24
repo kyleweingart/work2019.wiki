@@ -86,3 +86,10 @@
 2. surgeviewer - updated code to git rid of NAN d3 errors and make placement of numbers better for low depth 
 3. created issues for new data layers for surge basins
 4. worked on getting surgeviewer toolbar to display better
+
+**September 24, 2019**
+
+1. made speed toolbar in surgviewer dynamic - it now adjusts the margins based on the size of the toolbar which is determined by how many speed buttons get added - created an equation to handle this - logic is in draw bars function
+2. pushed bar surgeviewer changes up to master-Dev and had usha build - there were issues with the spread operator and a few of the unit tests - we commented out the unit tests that were failing for now - once features are accepted i can update the unit tests
+3. played around with getting test cases to run for submodule but could not get that to work - i was able to eventually get a successful build after commenting out test cases and building locally on the feature branch
+4. implemented Torben geotiff exporter changes on webclient and added zip to S3 bucket in dev.
