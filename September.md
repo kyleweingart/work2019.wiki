@@ -93,3 +93,10 @@
 2. pushed bar surgeviewer changes up to master-Dev and had usha build - there were issues with the spread operator and a few of the unit tests - we commented out the unit tests that were failing for now - once features are accepted i can update the unit tests
 3. played around with getting test cases to run for submodule but could not get that to work - i was able to eventually get a successful build after commenting out test cases and building locally on the feature branch
 4. implemented Torben geotiff exporter changes on webclient and added zip to S3 bucket in dev.
+
+**September 25, 2019**
+
+1. pushed and tested Torben changes on dev - couple of issues with the webclient - need to update code in a few places, etc. 
+2. added basin layer to data tree - started thinking about best implementation
+3. meeting with Karen's NHC folks to discuss surgeViewer implementation - they want floating bar graphs and possible ranges shown 
+4. started working on floating bar graph
