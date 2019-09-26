@@ -100,3 +100,10 @@
 2. added basin layer to data tree - started thinking about best implementation
 3. meeting with Karen's NHC folks to discuss surgeViewer implementation - they want floating bar graphs and possible ranges shown 
 4. started working on floating bar graph
+
+**September 26, 2019**
+
+1. emailed Torben about user group feedback regarding naming conventions for exported geotiff, bugs, etc. 
+2. added slosh basin data to aws s3 docs bucket 
+3. created SLD for basin layer - started working on map click functionality but ran into some bugs - getLayerAtPixel has a bug - return layer for slosh basin not working - might have found a work around by defining variable inside function instead of returning 
+4. started thinking about maybe doing a WFS call instead on basin layer
