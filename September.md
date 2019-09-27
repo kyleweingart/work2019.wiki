@@ -107,3 +107,8 @@
 2. added slosh basin data to aws s3 docs bucket 
 3. created SLD for basin layer - started working on map click functionality but ran into some bugs - getLayerAtPixel has a bug - return layer for slosh basin not working - might have found a work around by defining variable inside function instead of returning 
 4. started thinking about maybe doing a WFS call instead on basin layer
+
+**September 27, 2019**
+
+1. Torben has fixed all bugs etc - need to change client code and test on Monday. 
+2. Basin Layer and Evac Zone Layer map click event highlight and div popup refactor - due to bug in OL this is turning out to be harder than anticipated - getLayersAtPixel seems to be returning every layer on the map.  Necessary to create some for loops,etc - in process of debugging now - finally have most functionality in place and it seems to be working ok. 
