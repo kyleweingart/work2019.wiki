@@ -112,3 +112,8 @@
 
 1. Torben has fixed all bugs etc - need to change client code and test on Monday. 
 2. Basin Layer and Evac Zone Layer map click event highlight and div popup refactor - due to bug in OL this is turning out to be harder than anticipated - getLayersAtPixel seems to be returning every layer on the map.  Necessary to create some for loops,etc - in process of debugging now - finally have most functionality in place and it seems to be working ok. 
+
+**September 30, 2019**
+
+1. Spent the day debugging the map click highlight event - it took most of the day but I finally found the bug - when adding multiple evaczone layers I was only referencing 1 highlight layer - thus features were getting added to the wrong layers, etc. - in order for this to work need to init the highlight feature with its proper index in the evaczone array - change the scope of the variable, etc. 
+
