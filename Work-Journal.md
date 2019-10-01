@@ -17,3 +17,7 @@
 [August](https://github.com/kyleweingart/work2019/wiki/August)
 
 [September](https://github.com/kyleweingart/work2019/wiki/September)
+
+[October](https://github.com/kyleweingart/work2019/wiki/October)
+
+
