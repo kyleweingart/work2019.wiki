@@ -7,3 +7,14 @@
 **October 2, 2019**
 
 1. mostly finished refactoring the bar chart surgeviewer - had to update the logic and bar and text attributes for cases when the max and min match.  also worked with adding bar charts side by side, different colors, etc. 
+
+**October 3, 2019**
+
+1. changed colors of bar chart - Karen had suggested different shades of blue
+2. rewatched Greg video on front end HVX webclient guide
+3. meeting with Timmons Group - kickoff workshop?
+
+**October 4, 2019**
+
+1. watched tutorials on webpack and module bundling and adding babel and did some research on requirejs, how it works in HVX frontend and within our framework. 
+2. started adding clipped evac layer to geoserver/hvx 
