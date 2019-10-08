@@ -18,3 +18,8 @@
 
 1. watched tutorials on webpack and module bundling and adding babel and did some research on requirejs, how it works in HVX frontend and within our framework. 
 2. started adding clipped evac layer to geoserver/hvx 
+
+**October 8, 2019**
+
+1. add clipped basin layer with no overlap - created new tables in postgres, geoserver, slds, etc. 
+2. push floating bar to dev
