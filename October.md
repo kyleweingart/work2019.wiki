@@ -23,3 +23,9 @@
 
 1. add clipped basin layer with no overlap - created new tables in postgres, geoserver, slds, etc. 
 2. push floating bar to dev
+
+**October 9, 2019**
+
+1. started taking a look at grib2 and wind probs again (project that i was looking into in March but never finished). Figured out how to fix paths to missing dyldlibraries using otool and install_name_tool - saved stack overflow to software docs
+2. got wgrib2 to work and went through some old grib data to refamiliarize myself with it
+3. meeting with Torben about using Grib2 data with Geoserver directly instead of using postgres. 
