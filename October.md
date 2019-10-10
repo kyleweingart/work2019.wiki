@@ -29,3 +29,9 @@
 1. started taking a look at grib2 and wind probs again (project that i was looking into in March but never finished). Figured out how to fix paths to missing dyldlibraries using otool and install_name_tool - saved stack overflow to software docs
 2. got wgrib2 to work and went through some old grib data to refamiliarize myself with it
 3. meeting with Torben about using Grib2 data with Geoserver directly instead of using postgres. 
+
+**October 10, 2019**
+
+1. took a deep dive into wind probs and and grib2 files - came up with theory that MIT is converting all the data in grib2 over to postgres and creating a lot of redundant unnecessary data - this theory seems to have been proven correct by Karen
+2. had to rebuild webclient and API - change tomcat permissions - probably due to the update of homebrew i did yesterday in an attempt to fix the wgrib2 tool
+3. started looking at WCS for the surgeviewer - does not seem to have support in ol but could do an ajax request to potentially get the data returned?  so far ive not found much helpful documentation - i was able to create a GetCapabilities, Describe Feature, and Get Feature url request 
