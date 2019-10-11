@@ -35,3 +35,9 @@
 1. took a deep dive into wind probs and and grib2 files - came up with theory that MIT is converting all the data in grib2 over to postgres and creating a lot of redundant unnecessary data - this theory seems to have been proven correct by Karen
 2. had to rebuild webclient and API - change tomcat permissions - probably due to the update of homebrew i did yesterday in an attempt to fix the wgrib2 tool
 3. started looking at WCS for the surgeviewer - does not seem to have support in ol but could do an ajax request to potentially get the data returned?  so far ive not found much helpful documentation - i was able to create a GetCapabilities, Describe Feature, and Get Feature url request 
+
+**October 11, 2019**
+
+1. spent some time in the moring researching WCS, coming up with topics for discusstion with MIT, etc. 
+2. started working with buttons in the SurgeViewer - trying to make them all default on, updated logic for when they are clicked. 
+3. orderd some amazon geoserver, postgis books
