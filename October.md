@@ -41,3 +41,8 @@
 1. spent some time in the moring researching WCS, coming up with topics for discusstion with MIT, etc. 
 2. started working with buttons in the SurgeViewer - trying to make them all default on, updated logic for when they are clicked. 
 3. orderd some amazon geoserver, postgis books
+
+**October 14, 2019**
+
+1. spend time in the morning on surgeviewer - tried to get the buttons on each toolbar supress toggle off event if they were the only ones toggled on - Karen said that was not really necessary. Should think about potentially adding 0 as min depth though - small bug when multiple buttons are toggled on and one has mindepth of 0 is shows a much higher min depth. 
+2. emailed Torben regarding grib2 files and my findings with WCS
