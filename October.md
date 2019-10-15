@@ -46,3 +46,12 @@
 
 1. spend time in the morning on surgeviewer - tried to get the buttons on each toolbar supress toggle off event if they were the only ones toggled on - Karen said that was not really necessary. Should think about potentially adding 0 as min depth though - small bug when multiple buttons are toggled on and one has mindepth of 0 is shows a much higher min depth. 
 2. emailed Torben regarding grib2 files and my findings with WCS
+
+**October 15, 2019**
+
+1. pushed surgeviewer changes up to master-Dev
+2. responded to some emails, etc., cleaned up desk and reorg
+3. looked at Grib2 data, surge viewer, WCS 
+4. got response from Torben regarding WCS and started fiddling with that
+5. surgeviewer- attempting to make multiple calls to speed up iniital bar load - then have rest of data continue loading in the background
+6. meeting with Torben about grib2 geoserver options, etc. 
