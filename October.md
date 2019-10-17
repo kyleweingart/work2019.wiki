@@ -55,3 +55,12 @@
 4. got response from Torben regarding WCS and started fiddling with that
 5. surgeviewer- attempting to make multiple calls to speed up iniital bar load - then have rest of data continue loading in the background
 6. meeting with Torben about grib2 geoserver options, etc. 
+
+**October 16, 2019**
+
+1. meetings with MIT all day 
+
+**October 17, 2019**
+
+1. meetings with MIT in the morning
+2. issues with potential flooding layers for Sixteen. fixes to python script - creating store and layer but not sld and custom dimension
