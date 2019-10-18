@@ -64,3 +64,9 @@
 
 1. meetings with MIT in the morning
 2. issues with potential flooding layers for Sixteen. fixes to python script - creating store and layer but not sld and custom dimension
+
+**October 18, 2019**
+
+1. fixed issue with satellite imagery only covering N America and not entire globe.
+2. meeting with Torben about grib2 progress
+3. work on button behavior after click for watch warnings (this required some code refactoring)
