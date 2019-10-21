@@ -70,3 +70,9 @@
 1. fixed issue with satellite imagery only covering N America and not entire globe.
 2. meeting with Torben about grib2 progress
 3. work on button behavior after click for watch warnings (this required some code refactoring)
+
+**October 21, 2019**
+
+1. finished working on button behavior for watch warnings and created pull request
+2. created pull request for issue with satellite imagery. 
+3. started working on WCS coverage request.
