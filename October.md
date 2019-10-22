@@ -76,3 +76,8 @@
 1. finished working on button behavior for watch warnings and created pull request
 2. created pull request for issue with satellite imagery. 
 3. started working on WCS coverage request.
+
+**October 22, 2019**
+
+1. WCS coverage request - reworked using binary request and grabbing data in byteArray - still having issues with async - graph is loading initially without any data. 
+2. meeting with Greg and David about WebSocket connections, etc. 
