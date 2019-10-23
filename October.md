@@ -81,3 +81,8 @@
 
 1. WCS coverage request - reworked using binary request and grabbing data in byteArray - still having issues with async - graph is loading initially without any data. 
 2. meeting with Greg and David about WebSocket connections, etc. 
+
+**October 23, 2019**
+
+1. meeting with Usha about build process
+2. debugging callbacks in the storm surge viewer
