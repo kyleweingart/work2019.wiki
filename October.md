@@ -86,3 +86,9 @@
 
 1. meeting with Usha about build process
 2. debugging callbacks in the storm surge viewer
+
+**October 24, 2019**
+
+1. got callbacks to work in surgeviewer - everything is now working as expected but need some QA tests, etc - new unit test? need to get error handler when abbr is not found, etc. 
+2. meeting with Timmons about CI/CD pipeline and AWS 
+3. started working on some QA for surge viewer. 
