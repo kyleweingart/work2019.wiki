@@ -97,3 +97,7 @@
 
 1. did a lot of surgeviewer QC work - seems the surgeviewer is sometimes returning data that is slightly different than the old WMS method - my guess is that this is due to the slight difference between 4326 and 4269. I tried to create a new projection with 4269 but it did not seem to allow the transform.  This is a pretty minor detail considering the resloution of the data is 100 feet but at pixel edges it can cause the return results to be neighbor pixel. 
 2. pushed and created pull request for surgeviewer up to master-Dev
+
+**October 28, 2019**
+1. tested all the surge viewer changes in dev - found issues with Puerto Rico - col was returning from api as i1 instead of i2 - made database changes in dev but api still returned json with the wrong values - waiting to see if changes take place overnight
+2. started install ubuntu on virtual box to run ansible script for dev environement build
