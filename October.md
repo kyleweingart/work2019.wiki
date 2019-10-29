@@ -101,3 +101,8 @@
 **October 28, 2019**
 1. tested all the surge viewer changes in dev - found issues with Puerto Rico - col was returning from api as i1 instead of i2 - made database changes in dev but api still returned json with the wrong values - waiting to see if changes take place overnight
 2. started install ubuntu on virtual box to run ansible script for dev environement build
+
+**October 29, 2019**
+1. continued trying to run the ansible script to build a dev env on an ubuntu virtual box - i'm running into issue with accessing/cloning git repos - i created new get keys and ran through all the troubleshooting steps outlined on the git help page with no resolution 
+2. added new layers to rainfall under conditions tab 
+3. looked into why the API is not returning proper cols for Puerto Rico - do i need to do something on the database side to make these changes permanent? not really sure why there are issues at the moment. maybe i should try to drop the index of something? 
