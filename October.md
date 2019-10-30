@@ -106,3 +106,9 @@
 1. continued trying to run the ansible script to build a dev env on an ubuntu virtual box - i'm running into issue with accessing/cloning git repos - i created new get keys and ran through all the troubleshooting steps outlined on the git help page with no resolution 
 2. added new layers to rainfall under conditions tab 
 3. looked into why the API is not returning proper cols for Puerto Rico - do i need to do something on the database side to make these changes permanent? not really sure why there are issues at the moment. maybe i should try to drop the index of something? 
+
+**October 30, 2019**
+
+1. added log to src-server and rebuilt with maven - after replacing api.war still issues with sj5
+2. finally figured theat the HVX-Api needed to be restarted on dev in order for the sj5 database column updates to be updated - the API apparently caches a lot of this data 
+3. replaced a bunch of the docs in the library with updated docs
