@@ -112,3 +112,7 @@
 1. added log to src-server and rebuilt with maven - after replacing api.war still issues with sj5
 2. finally figured theat the HVX-Api needed to be restarted on dev in order for the sj5 database column updates to be updated - the API apparently caches a lot of this data 
 3. replaced a bunch of the docs in the library with updated docs
+
+**October 31, 2019**
+
+1. Worked on surgeViewerApi - need a response that only returns surge basin if area clicked is within a surge basin - traced where the API call goes and updated SQL - still need to do some work but comments of next steps are in the code
