@@ -1,0 +1,9 @@
+**November 1, 2019**
+
+1. Surge Viewer API - finished changes to surgeviewer logic for finding basin.  I changed it so the clicked coordinates now must be inside the basin for a basin to be returned - previously it was using the centroid to find the closest basin to the clicked coordinates 
+
+2. To test i created some log.info messages in the tomcat api log file then rebuild the server and replaced the war file - these worked well and allowed me to get to the root of the problem
+
+3. Had to update the client side code to handle a 204 response(null) 
+
+4. updated the basin layers in resources - removed the basin layer that was not clipped - after discussion with Karen we decided that one layer was enough and would limit potential confusion. 
