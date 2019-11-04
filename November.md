@@ -7,3 +7,7 @@
 3. Had to update the client side code to handle a 204 response(null) 
 
 4. updated the basin layers in resources - removed the basin layer that was not clipped - after discussion with Karen we decided that one layer was enough and would limit potential confusion. 
+
+**November 4, 2019**
+
+1. Attempted ansible playbook dev install - initially install did not work - failing on build pom modules in webclient - this does not make much sense because patrick was able to build without issues. Continued to have other issues whenever i tried new builds - rabbit would not install, etc. 
