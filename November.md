@@ -11,3 +11,8 @@
 **November 4, 2019**
 
 1. Attempted ansible playbook dev install - initially install did not work - failing on build pom modules in webclient - this does not make much sense because patrick was able to build without issues. Continued to have other issues whenever i tried new builds - rabbit would not install, etc. 
+
+**November 4, 2019**
+
+1. Found config files (secrets) for Timmons build and deploy
+2. Started experimenting with Ubuntu web build - installed a few programs, VS Code, pgAdmin, etc and created tomcat manager user and stopped started tomcat and changed core.properties file to point to sea island api, geoserver,etc. 
