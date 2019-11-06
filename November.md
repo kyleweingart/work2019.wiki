@@ -16,3 +16,8 @@
 
 1. Found config files (secrets) for Timmons build and deploy
 2. Started experimenting with Ubuntu web build - installed a few programs, VS Code, pgAdmin, etc and created tomcat manager user and stopped started tomcat and changed core.properties file to point to sea island api, geoserver,etc. 
+
+**November 5, 2019**
+
+1. Spent most of day learning mocha and chai - read docs, watched videos, studied other unit tests in hvx
+2. Created new unit tests for surge viewer
