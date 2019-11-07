@@ -21,3 +21,8 @@
 
 1. Spent most of day learning mocha and chai - read docs, watched videos, studied other unit tests in hvx
 2. Created new unit tests for surge viewer
+
+**November 6, 2019**
+
+1. researching and learning about WPS 
+2. meeting with Timmons regarding new builds and elastic beanstalk and the jenkins server to manage the CI/CD pipeline
