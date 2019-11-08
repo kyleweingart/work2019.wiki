@@ -12,17 +12,23 @@
 
 1. Attempted ansible playbook dev install - initially install did not work - failing on build pom modules in webclient - this does not make much sense because patrick was able to build without issues. Continued to have other issues whenever i tried new builds - rabbit would not install, etc. 
 
-**November 4, 2019**
+**November 5, 2019**
 
 1. Found config files (secrets) for Timmons build and deploy
 2. Started experimenting with Ubuntu web build - installed a few programs, VS Code, pgAdmin, etc and created tomcat manager user and stopped started tomcat and changed core.properties file to point to sea island api, geoserver,etc. 
 
-**November 5, 2019**
+**November 6, 2019**
 
 1. Spent most of day learning mocha and chai - read docs, watched videos, studied other unit tests in hvx
 2. Created new unit tests for surge viewer
 
-**November 6, 2019**
+**November 7, 2019**
 
 1. researching and learning about WPS 
 2. meeting with Timmons regarding new builds and elastic beanstalk and the jenkins server to manage the CI/CD pipeline
+
+**November 8, 2019**
+
+1. worked on WPS requests - reread, read new goeserver books on WPS
+2. worked on curl request, etc using demo WPS request builder - see WPS folder on desktop for results
+3. started refactoring SurgeViewer to use WPS
