@@ -32,3 +32,9 @@
 1. worked on WPS requests - reread, read new goeserver books on WPS
 2. worked on curl request, etc using demo WPS request builder - see WPS folder on desktop for results
 3. started refactoring SurgeViewer to use WPS
+
+**November 11, 2019**
+
+1. finished refactor of SurgeViewer with WPS - slower than WCS but good exercise for how WPS works
+2. helped Chaz get set up with his dev environment, etc. 
+3. Started looking at the wind prob reports and the current implementation to get ready for David Vick meeting 
