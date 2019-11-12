@@ -44,3 +44,4 @@
 1. Review of WPS - took a look at geoscripts and the Mastering Geoserver book - attempted to install Python scripts so you don't have to develop in java, etc. 
 2. Meeting with David Vick - need to get with him to finalize GeoTiff Export Code, pipeline, WPS 
 3. started working on Final touches of surgeviewer
+
