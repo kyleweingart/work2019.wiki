@@ -38,3 +38,9 @@
 1. finished refactor of SurgeViewer with WPS - slower than WCS but good exercise for how WPS works
 2. helped Chaz get set up with his dev environment, etc. 
 3. Started looking at the wind prob reports and the current implementation to get ready for David Vick meeting 
+
+**November 12, 2019**
+
+1. Review of WPS - took a look at geoscripts and the Mastering Geoserver book - attempted to install Python scripts so you don't have to develop in java, etc. 
+2. Meeting with David Vick - need to get with him to finalize GeoTiff Export Code, pipeline, WPS 
+3. started working on Final touches of surgeviewer
