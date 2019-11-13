@@ -45,3 +45,7 @@
 2. Meeting with David Vick - need to get with him to finalize GeoTiff Export Code, pipeline, WPS 
 3. started working on Final touches of surgeviewer
 
+**November 13, 2019**
+
+1. set up meeting with D.Vick
+2. spend a lot of the day on trying to figure out the layout of different components, etc using extjs - a lot of it seems very confusing to me and combined with no css or wrapped css i'm often not sure what the best way to do things is - seems like when i change one thing something else always gets changed. 
