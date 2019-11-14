@@ -49,3 +49,7 @@
 
 1. set up meeting with D.Vick
 2. spend a lot of the day on trying to figure out the layout of different components, etc using extjs - a lot of it seems very confusing to me and combined with no css or wrapped css i'm often not sure what the best way to do things is - seems like when i change one thing something else always gets changed. 
+
+**November 14, 2019**
+1. meeting with D Vick - we installed celery and started making changes on the geoserver ui but then we needed to change some front end code and deploy a new war on dev so we had to stop
+2. spent more time on layout for the basin label - made some progress but still frustrating downhill cascading affect. 
