@@ -53,3 +53,7 @@
 **November 14, 2019**
 1. meeting with D Vick - we installed celery and started making changes on the geoserver ui but then we needed to change some front end code and deploy a new war on dev so we had to stop
 2. spent more time on layout for the basin label - made some progress but still frustrating downhill cascading affect. 
+
+**November 15, 2019**
+1. GeoTiff Exporter - this has mostly been completed on DEV - still some outstanding issues with gunicorn, updates to terraform, etc to go over before pushing all changes to prd. 
+2. surgeviewer - created function to update location of basin label depending on length of speedToolbar, etc. - should be working now but still need to do some testing, etc. 
