@@ -57,3 +57,8 @@
 **November 15, 2019**
 1. GeoTiff Exporter - this has mostly been completed on DEV - still some outstanding issues with gunicorn, updates to terraform, etc to go over before pushing all changes to prd. 
 2. surgeviewer - created function to update location of basin label depending on length of speedToolbar, etc. - should be working now but still need to do some testing, etc. 
+
+**November 18, 2019**
+1. Finished all updates to surge viewer - hidden now works as expected, coordinates show for all rightclicks event if there is no surge data, created new unit test, checked sj5 basin for i1 issues
+2. set up meetin with Vick and Bacon
+3. updated geotiff exporter text, buttons, etc. 
