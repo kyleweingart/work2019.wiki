@@ -62,3 +62,9 @@
 1. Finished all updates to surge viewer - hidden now works as expected, coordinates show for all rightclicks event if there is no surge data, created new unit test, checked sj5 basin for i1 issues
 2. set up meetin with Vick and Bacon
 3. updated geotiff exporter text, buttons, etc. 
+
+**November 19, 2019**
+1. meeting with David Vick and Michael - we discussed the GRIB2 data pipeline, Flood Inundation, etc. - realized need to create image for all these tools so they dont get cleared out on server rebuilds, etc. 
+Michael is working on finishing up the GeoTiff exporter daemon job with celery and the Grib pipeline 
+2. finished ui code for new geotiff export buttons, text
+3. started looking at Torbens WPS process - grabbed script, etc. and started trying to use the custom WPS calls locally to get data - no luck so far 
