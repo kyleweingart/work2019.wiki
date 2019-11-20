@@ -64,7 +64,14 @@
 3. updated geotiff exporter text, buttons, etc. 
 
 **November 19, 2019**
+
 1. meeting with David Vick and Michael - we discussed the GRIB2 data pipeline, Flood Inundation, etc. - realized need to create image for all these tools so they dont get cleared out on server rebuilds, etc. 
 Michael is working on finishing up the GeoTiff exporter daemon job with celery and the Grib pipeline 
 2. finished ui code for new geotiff export buttons, text
 3. started looking at Torbens WPS process - grabbed script, etc. and started trying to use the custom WPS calls locally to get data - no luck so far 
+
+**November 20, 2019**
+
+1. emailed David Vick about issues with the WPS process - he thought it might be a missing patch - waiting to get some more details. 
+2. meeting with M Bacon, etc to talk over Grib Pipeline, imaging existing python scripts going forward, and the geotiff exporter. - sometimes M gets off on tangents and you need to steer him back or he just seems to add more complexity to the problem. anyways we decided to set up a new ec2 instance outside of the terraform builds that will always be listening and ready to run script to bring data into geoserver. 
+3. started AWS cloud practicioner course - finished 2.5 modules 
