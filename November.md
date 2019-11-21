@@ -75,3 +75,7 @@ Michael is working on finishing up the GeoTiff exporter daemon job with celery a
 1. emailed David Vick about issues with the WPS process - he thought it might be a missing patch - waiting to get some more details. 
 2. meeting with M Bacon, etc to talk over Grib Pipeline, imaging existing python scripts going forward, and the geotiff exporter. - sometimes M gets off on tangents and you need to steer him back or he just seems to add more complexity to the problem. anyways we decided to set up a new ec2 instance outside of the terraform builds that will always be listening and ready to run script to bring data into geoserver. 
 3. started AWS cloud practicioner course - finished 2.5 modules 
+
+**November 21, 2019**
+
+1. Spent day going over the AWS Cloud practiconer course - finished a few of the modules dealing with Route53, AWS services, etc. balancer, scaling
