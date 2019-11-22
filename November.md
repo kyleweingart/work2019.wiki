@@ -79,3 +79,10 @@ Michael is working on finishing up the GeoTiff exporter daemon job with celery a
 **November 21, 2019**
 
 1. Spent day going over the AWS Cloud practiconer course - finished a few of the modules dealing with Route53, AWS services, etc. balancer, scaling
+
+**November 22, 2019**
+
+1. Worked with David Vick to get the WPS point reports returning data - he gave me some new .jar files and some new data and eventually we were able to get everything we needed up and working.  
+2. The WPS county reports are not returning any data - initially i thought this was because the sample data was not near the US but I then downloaded a dataset for Dorian and it still was returning an empty JSON dataset. 
+3. Spend a lot of the day troubleshooting the WPS county reports and trying different things to attempt to get some returned results with no success. 
+4. Started working on TOA grib data as well - i think initially this will be a simple WPS/WCS call to get data at particular XY.  Need to convert from epoch time to date. 
