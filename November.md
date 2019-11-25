@@ -86,3 +86,9 @@ Michael is working on finishing up the GeoTiff exporter daemon job with celery a
 2. The WPS county reports are not returning any data - initially i thought this was because the sample data was not near the US but I then downloaded a dataset for Dorian and it still was returning an empty JSON dataset. 
 3. Spend a lot of the day troubleshooting the WPS county reports and trying different things to attempt to get some returned results with no success. 
 4. Started working on TOA grib data as well - i think initially this will be a simple WPS/WCS call to get data at particular XY.  Need to convert from epoch time to date. 
+
+**November 25, 2019**
+
+1. Found new grib2 command that will convert grid in grib2 data from 0 to 360 to -180 to 180.  This allows the WPS report processes to run successfully without having to subtract 360, etc. (will need to add this to scripts)
+2. Ran the wps county reports sucessfully with the new data that had been converted to -180.  
+3. Command is in WPS folder under gdal warp and is also mentioned in tricks in the wgrib2 documentation
