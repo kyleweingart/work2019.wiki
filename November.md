@@ -97,3 +97,4 @@ Michael is working on finishing up the GeoTiff exporter daemon job with celery a
 
 1. installed GRIB2 plugin on dev geoserver - needed to put the jars in the geoserver/WebINF/lib folder in all 3 instances of geoserver(ui included) and restart tomcat not as root user
 2. started local project for wind wps reports 
+3. created doc of outstanding things that need to be done after Thanksgiving. 
