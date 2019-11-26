@@ -92,3 +92,8 @@ Michael is working on finishing up the GeoTiff exporter daemon job with celery a
 1. Found new grib2 command that will convert grid in grib2 data from 0 to 360 to -180 to 180.  This allows the WPS report processes to run successfully without having to subtract 360, etc. (will need to add this to scripts)
 2. Ran the wps county reports sucessfully with the new data that had been converted to -180.  
 3. Command is in WPS folder under gdal warp and is also mentioned in tricks in the wgrib2 documentation
+
+**November 26, 2019**
+
+1. installed GRIB2 plugin on dev geoserver - needed to put the jars in the geoserver/WebINF/lib folder in all 3 instances of geoserver(ui included) and restart tomcat not as root user
+2. started local project for wind wps reports 
