@@ -19,3 +19,9 @@
 1. finished working on TOA - tables now populate with dates of all arrival times and departure times 
 2. started working on an SLD for the TOA and TOD layers in geoserver - used new QGIS to create an updated SLD template. 
 3. started to QA/QC the data - not sure if there is an issue with the different projections, the grib grid, etc - but it seems the repsonse data from my test prototype is not always what is expected. 
+
+**December 6, 2019**
+
+1. QA QC of the TOA grib dataset - after much work and looking at different results in QGIS, panolopy, WPS demo, etc I think I finally figured out the problem (still working on a solution). WMS data is coming in from .25 to .75 while WPS data was 0 to .5 - this and a shift in the columsn and rows caused issues when clicking on a grid and not getting the expected results. Added QA tools to the TOA open layer project - need to finish working on this on Monday. 
+
+2. Got GUAM 2 data- need to start getting that through the pipeline
