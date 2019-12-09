@@ -25,3 +25,7 @@
 1. QA QC of the TOA grib dataset - after much work and looking at different results in QGIS, panolopy, WPS demo, etc I think I finally figured out the problem (still working on a solution). WMS data is coming in from .25 to .75 while WPS data was 0 to .5 - this and a shift in the columsn and rows caused issues when clicking on a grid and not getting the expected results. Added QA tools to the TOA open layer project - need to finish working on this on Monday. 
 
 2. Got GUAM 2 data- need to start getting that through the pipeline
+
+**December 7, 2019**
+
+1. started pushing all the GUAM slosh data through the pipeline - pushed data to EFS, published layer in dev geoserver, created gu4_slosh dataset, updated API and webclient, etc. 
