@@ -26,6 +26,6 @@
 
 2. Got GUAM 2 data- need to start getting that through the pipeline
 
-**December 7, 2019**
+**December 9, 2019**
 
 1. started pushing all the GUAM slosh data through the pipeline - pushed data to EFS, published layer in dev geoserver, created gu4_slosh dataset, updated API and webclient, etc. 
