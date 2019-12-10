@@ -29,3 +29,9 @@
 **December 9, 2019**
 
 1. started pushing all the GUAM slosh data through the pipeline - pushed data to EFS, published layer in dev geoserver, created gu4_slosh dataset, updated API and webclient, etc. 
+
+**December 10, 2019**
+
+1. pushed all the GUAM high res slosh data to prd
+2. added basin to locations data in dev and prd
+3. put Guam geotiffs in  hvx-docs-1 server
