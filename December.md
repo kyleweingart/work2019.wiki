@@ -43,3 +43,4 @@
 3. created a WMS get info for the TOA times as a sanity check - it is possible and fast to query the WMS using WMSGetFeatureInfo and it returns in the correct projections, etc. 
 4. exported the county data out to my local geoserver to test the WPS area collection function on a large dataset - first it has to be in the same projection as the GRIB data - second it takes a while to return the reports. 
 5. cleaned up and got organized. 
+
