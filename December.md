@@ -35,3 +35,11 @@
 1. pushed all the GUAM high res slosh data to prd
 2. added basin to locations data in dev and prd
 3. put Guam geotiffs in  hvx-docs-1 server
+
+**December 11, 2019**
+
+1. checked all changes to dev with GUAM - base locations and surge viewer looks ok
+2. final look at the QA QC dataset - spent some time trying to see if i could get the GRIB to shift half degree using the wgrib2 tool but I did not end up having any luck - seems what i currently have is about the best i can do
+3. created a WMS get info for the TOA times as a sanity check - it is possible and fast to query the WMS using WMSGetFeatureInfo and it returns in the correct projections, etc. 
+4. exported the county data out to my local geoserver to test the WPS area collection function on a large dataset - first it has to be in the same projection as the GRIB data - second it takes a while to return the reports. 
+5. cleaned up and got organized. 
