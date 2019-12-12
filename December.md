@@ -44,3 +44,8 @@
 4. exported the county data out to my local geoserver to test the WPS area collection function on a large dataset - first it has to be in the same projection as the GRIB data - second it takes a while to return the reports. 
 5. cleaned up and got organized. 
 
+**December 12, 2019**
+
+1. did some research regarding creating dynamic SLDs from max and min values in a geoserver coverage.  Seems to be a few potential options including an dynamic color map extension...creating the SLD on the client and sending it to geoserver with the WMS request(also using WCS or WPS to return all the pixel values)...or potentially optimizing the env variables in the SLD(which become a part of the WMS request), and finally maybe being able to use SLD min max functions to get those values from the data itself. 
+2. looked into updating the geoserver version in our AWS environements - sent email to Andrew, etc. 
+3. looked into cherry picking, etc in git in order to grab only specific commits in our dev environment and push them into the master branch so that prd builds only bring in specific features. 
