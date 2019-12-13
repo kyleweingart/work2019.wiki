@@ -56,3 +56,5 @@
 2. researched what is necessary for Geoserver upgrades - created a folder with all necessary jar files, wps, etc. 
 3. tried to push hvx wps jar torben made to our dev env - this did not work - blacklisted a server and created 404 errors
 
+
+
