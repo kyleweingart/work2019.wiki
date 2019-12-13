@@ -49,3 +49,10 @@
 1. did some research regarding creating dynamic SLDs from max and min values in a geoserver coverage.  Seems to be a few potential options including an dynamic color map extension...creating the SLD on the client and sending it to geoserver with the WMS request(also using WCS or WPS to return all the pixel values)...or potentially optimizing the env variables in the SLD(which become a part of the WMS request), and finally maybe being able to use SLD min max functions to get those values from the data itself. 
 2. looked into updating the geoserver version in our AWS environements - sent email to Andrew, etc. 
 3. looked into cherry picking, etc in git in order to grab only specific commits in our dev environment and push them into the master branch so that prd builds only bring in specific features. 
+
+**December 13, 2019**
+
+1. cherry picked Guam webclient changes into prd and then updated war in prd 
+2. researched what is necessary for Geoserver upgrades - created a folder with all necessary jar files, wps, etc. 
+3. tried to push hvx wps jar torben made to our dev env - this did not work - blacklisted a server and created 404 errors
+
