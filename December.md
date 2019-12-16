@@ -56,4 +56,15 @@
 2. researched what is necessary for Geoserver upgrades - created a folder with all necessary jar files, wps, etc. 
 3. tried to push hvx wps jar torben made to our dev env - this did not work - blacklisted a server and created 404 errors
 
+**December 16, 2019**
+
+1. Updated Geoserver to Boundless version 1.2 
+
+This was an iterative process - initially we tried to upgrade using the new 2.16.1 vanilla geoserver war with no success. This may have been because we did not add the hazelcast.jar located in the s3 bucket before restarting geoserver - there were lots of issues with the UI and folders not getting copies to different versions, etc of the geoserver instances.  
+
+We then updated with Boundless Server war and everything seems to be working as expected.  We deployed using the hazelcast.war and also added the GRIB extension and the HVX_WPS.jar file created by Torben.  Everything seems to be working ok.  
+
+However when i try to publish some new GRIB2 files i'm getting errors when trying to use the layer preview - Could not find coverage nhc:test009_227 Layer is undefined or does not exist. 
+
+I'm not sure what is happening here - might need to investigate further - add the patches, etc. 
 
