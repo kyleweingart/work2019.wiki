@@ -22,3 +22,7 @@
 
 [November](https://github.com/kyleweingart/work2019/wiki/November)
 
+[December](https://github.com/kyleweingart/work2019/wiki/December)
+
+
+
