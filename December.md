@@ -68,3 +68,6 @@ However when i try to publish some new GRIB2 files i'm getting errors when tryin
 
 I'm not sure what is happening here - might need to investigate further - add the patches, etc. 
 
+**December 17, 2019**
+
+1. Detective work - trying to figure out why gribs are not being published successfully. Looked at log files without much luck- might need to use the Boundless Server grib extension instead of the vanilla geoserver extension - maybe it is related to the geoserver clustering? That needs to be reconfigured. Found and downloaded all the Boundless Server extensions, etc. 
