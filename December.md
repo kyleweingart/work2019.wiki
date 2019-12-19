@@ -76,3 +76,9 @@ I'm not sure what is happening here - might need to investigate further - add th
 
 1. geoserver upgrades - much of what we worked on is covered in the geoserver_upgrade log on the desktop 
 2. started working on the TOA viewer - init commit, copied a lot of the logic from the surge viewer, etc. 
+
+**December 18, 2019**
+
+1. helped Patrick get all jars and versions together for final geoserver upgrade - we seemed to get all the clustering working, and everything else too. 
+
+2. started working on toatod reports. initially tried to create a pop up window -(spent some time getting the popup to sit at right coordinate using mouse event, etc.) but then decided to use existing reports workflow instead
