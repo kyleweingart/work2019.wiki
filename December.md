@@ -77,8 +77,12 @@ I'm not sure what is happening here - might need to investigate further - add th
 1. geoserver upgrades - much of what we worked on is covered in the geoserver_upgrade log on the desktop 
 2. started working on the TOA viewer - init commit, copied a lot of the logic from the surge viewer, etc. 
 
-**December 18, 2019**
+**December 19, 2019**
 
 1. helped Patrick get all jars and versions together for final geoserver upgrade - we seemed to get all the clustering working, and everything else too. 
 
 2. started working on toatod reports. initially tried to create a pop up window -(spent some time getting the popup to sit at right coordinate using mouse event, etc.) but then decided to use existing reports workflow instead
+
+**December 20, 2019**
+
+1. spent the day working on the toa/tod reports.  I settled on adapting the report workflow for the TOA data.  I currently have a non dynamic WPS request working and returning data.  Now I'm in the process of updating the code to process the data and return an array of objects with all the values and then populating those values into the table. 
