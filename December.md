@@ -86,3 +86,7 @@ I'm not sure what is happening here - might need to investigate further - add th
 **December 20, 2019**
 
 1. spent the day working on the toa/tod reports.  I settled on adapting the report workflow for the TOA data.  I currently have a non dynamic WPS request working and returning data.  Now I'm in the process of updating the code to process the data and return an array of objects with all the values and then populating those values into the table. 
+
+**December 23, 2019**
+
+1. spent day working on toa/tod reports- code is now returning an array of objects and populating data in the toa/tod table - still need to make everything dynamic and check on layers in geoserver
