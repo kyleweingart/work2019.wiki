@@ -90,3 +90,8 @@ I'm not sure what is happening here - might need to investigate further - add th
 **December 23, 2019**
 
 1. spent day working on toa/tod reports- code is now returning an array of objects and populating data in the toa/tod table - still need to make everything dynamic and check on layers in geoserver
+
+**December 30, 2019**
+
+1. make the layers in the toa reports dynamic based on the current advisory and storm.  Started adding logic to handle WPS errors when requested data layer is not available (this is  happening with the 50 kt data) 
+2. checked Mallory TOA data and noticed there were issues with the coordinate transformation - sent email to Michael showing him how to check the coordinates with gdal and wgrib2
