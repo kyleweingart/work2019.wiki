@@ -94,4 +94,4 @@ I'm not sure what is happening here - might need to investigate further - add th
 **December 30, 2019**
 
 1. make the layers in the toa reports dynamic based on the current advisory and storm.  Started adding logic to handle WPS errors when requested data layer is not available (this is  happening with the 50 kt data) 
-2. checked Mallory TOA data and noticed there were issues with the coordinate transformation - sent email to Michael showing him how to check the coordinates with gdal and wgrib2
+2. checked Mallory TOA data and noticed there were issues with the coordinate transformation - sent email to Michael showing him how to check the coordinates with gdal and wgrib2 
