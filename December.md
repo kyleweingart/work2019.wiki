@@ -95,3 +95,13 @@ I'm not sure what is happening here - might need to investigate further - add th
 
 1. make the layers in the toa reports dynamic based on the current advisory and storm.  Started adding logic to handle WPS errors when requested data layer is not available (this is  happening with the 50 kt data) 
 2. checked Mallory TOA data and noticed there were issues with the coordinate transformation - sent email to Michael showing him how to check the coordinates with gdal and wgrib2 
+
+**December 31, 2019**
+
+1. Completed logic to handle WPS errors when requested data sets do not exist (e.g - 50kt) - the code now makes 2 separate WPS requests - one for each data speed - and the error is now handled well with no obvious speed hit 
+2. moved the order of when a few of the components get rendered - toptext, title, etc. 
+3. started looking into additional bugs/things that need to be done
+    1. disable report buttons when a single location report is the active tab 
+    2. disable toa report button when TOA data is not being displayed
+    3. updated the WindProb report logic so that it is similar to the toa report
+    4. change description text, title text, data format, etc. 
