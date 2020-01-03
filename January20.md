@@ -2,3 +2,8 @@
 
 1. Debugged TOA/TOD reports - issue when returning only 1 speed - data was getting overwritten 
 2. Started looking into disabling buttons for different active tabs/reports
+
+**January 3, 2020**
+
+1. Disabled/Enabled the Create TOA Report buttons for when the MostLikely/Earliest Reasonable layers are not showing/not showing. The initial disable is done with the Context Menu Controller and all other enables/disables are handled within the addLayer/removeLayer functions in the MostLikely/Earliest Resonable Tool WindTimingController
+2. Added a pin to the map for the TOA Report - did this by adding an event listener and using the pin.js module - still some work to do here 
