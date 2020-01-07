@@ -7,3 +7,8 @@
 
 1. Disabled/Enabled the Create TOA Report buttons for when the MostLikely/Earliest Reasonable layers are not showing/not showing. The initial disable is done with the Context Menu Controller and all other enables/disables are handled within the addLayer/removeLayer functions in the MostLikely/Earliest Resonable Tool WindTimingController
 2. Added a pin to the map for the TOA Report - did this by adding an event listener and using the pin.js module - still some work to do here 
+
+**January 7, 2020**
+
+1. Added event listeners and additional functionality to add the pin location to the TOA Report. Most of the code logic is located in the pin module, reports controller, context menu controller, and toa controller.  Listener for when active tab gets changed - this change fires event which draws/deletes pin depending on what the active tab is.  
+2. got rid of some template literal for the xml request that were creating build failures
