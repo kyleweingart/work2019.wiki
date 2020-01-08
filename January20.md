@@ -12,3 +12,6 @@
 
 1. Added event listeners and additional functionality to add the pin location to the TOA Report. Most of the code logic is located in the pin module, reports controller, context menu controller, and toa controller.  Listener for when active tab gets changed - this change fires event which draws/deletes pin depending on what the active tab is.  
 2. got rid of some template literal for the xml request that were creating build failures
+
+**January 8, 2020**
+1. started working on timing flags.  created a new menu items in context controller and new windtiming.js file to handle the events fired in the contexxt menu.  currently i have the flags returning with an object. need to get the object into text format and add a popup window, or some other graphic to display the data. had to add the timing flag to the main.js for the event listeners to work.  also changed the ajax request to async - should probably use a callback instead.
