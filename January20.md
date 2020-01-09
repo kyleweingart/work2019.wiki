@@ -15,3 +15,6 @@
 
 **January 8, 2020**
 1. started working on timing flags.  created a new menu items in context controller and new windtiming.js file to handle the events fired in the contexxt menu.  currently i have the flags returning with an object. need to get the object into text format and add a popup window, or some other graphic to display the data. had to add the timing flag to the main.js for the event listeners to work.  also changed the ajax request to async - should probably use a callback instead.
+
+**January 9, 2020**
+1. continued working on the timing flags. updated the logic to return only 34kt timing of the displayed layer.  it now returns data in text format and i can display it with no problem.  working on the update event - currently i'm having an issue with asynch js that im working through to get the flags to change text when advisory and or layer changes. need towork on style of text and flag- use the date js object to return shortened date string, and qc the data. 
