@@ -18,3 +18,8 @@
 
 **January 9, 2020**
 1. continued working on the timing flags. updated the logic to return only 34kt timing of the displayed layer.  it now returns data in text format and i can display it with no problem.  working on the update event - currently i'm having an issue with asynch js that im working through to get the flags to change text when advisory and or layer changes. need towork on style of text and flag- use the date js object to return shortened date string, and qc the data. 
+
+**January 10, 2020**
+1. created callback to get the update event to work properly.  did some bug fixing - fixed issue where btn component could not be found when trying to enable/disable because it had not been loaded yet. finished all the logic for the timing flags. 
+2. started working on formatting the date for display within the flag. 
+3. looked at some data for dorian - def some issues with the data. 
