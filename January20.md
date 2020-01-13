@@ -23,3 +23,7 @@
 1. created callback to get the update event to work properly.  did some bug fixing - fixed issue where btn component could not be found when trying to enable/disable because it had not been loaded yet. finished all the logic for the timing flags. 
 2. started working on formatting the date for display within the flag. 
 3. looked at some data for dorian - def some issues with the data. 
+
+**January 10, 2020**
+1. added new style function functionality to the timing flags so that the color changes depending on the toa layer type 
+2. looked into why the data being returned by the WPS request does not seem correct.  added new layers to my local geoserver and then used .shp provided by Karen and panoply to compare data values in different cells. it seems the shift to -180 to 180 defintely changed some cell values by averaging neighboring cells - also it seems there is a difference in the long/lat.  it seems i need to correct long by 1 degree and lat by half a degree in order for the WPS request to return the correct data. 
