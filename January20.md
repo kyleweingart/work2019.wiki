@@ -24,6 +24,12 @@
 2. started working on formatting the date for display within the flag. 
 3. looked at some data for dorian - def some issues with the data. 
 
-**January 10, 2020**
+**January 13, 2020**
 1. added new style function functionality to the timing flags so that the color changes depending on the toa layer type 
 2. looked into why the data being returned by the WPS request does not seem correct.  added new layers to my local geoserver and then used .shp provided by Karen and panoply to compare data values in different cells. it seems the shift to -180 to 180 defintely changed some cell values by averaging neighboring cells - also it seems there is a difference in the long/lat.  it seems i need to correct long by 1 degree and lat by half a degree in order for the WPS request to return the correct data. 
+
+**January 14, 2020**
+1. Found a few reasons why the data being returned by WPS request is not correct and corrected (what i could)
+    - the WPS request does not return the correct data for the coordinates passed in (you need to subtract .75 from the long and add .75 to the lat)
+    - while transforming the data from 0 to 360 to -180 to 180 many of the pixels got merged with their neighbor and changed to an average value - for example a pixel that may have been 3 o clock when merged might be 2 o clock. (need to updated the wgrib2 python script to reflect changes so the original data does not get changed)
+    - i made an error - things were getting tagged as AM when they were PM
