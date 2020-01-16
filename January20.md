@@ -33,6 +33,11 @@
     - the WPS request does not return the correct data for the coordinates passed in (you need to subtract .75 from the long and add .75 to the lat)
     - while transforming the data from 0 to 360 to -180 to 180 many of the pixels got merged with their neighbor and changed to an average value - for example a pixel that may have been 3 o clock when merged might be 2 o clock. (need to updated the wgrib2 python script to reflect changes so the original data does not get changed)
     - i made an error - things were getting tagged as AM when they were PM
-**January 14, 2020**
+
+**January 15, 2020**
 1. Did a demo for Karen regarding all the work i've been doing on the timing flags and the data QC. 
 2. Decided to refactor the timing flags to use WMS instead of WPS - spent most of day redoing all this code and updating the text labels and fixing bugs. 
+
+**January 16, 2020**
+1. optimized(or tried to optimize) wind timing flags - updated logic so intermediate advisories no longer get updated - just keeps last advisory when its the same number 
+2. coordinated michael to get new data in geoserver. 
