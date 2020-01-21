@@ -40,4 +40,11 @@
 
 **January 16, 2020**
 1. optimized(or tried to optimize) wind timing flags - updated logic so intermediate advisories no longer get updated - just keeps last advisory when its the same number 
-2. coordinated michael to get new data in geoserver. 
+2. coordinated michael to get new data in geoserver.
+
+**January 17, 2020**
+1. started working on the TOA report new layout - updated the look of the rows and the timing format, etc. 
+
+**January 20, 2020**
+1. finished the work on the toa reports - layout now is completed and just need to create some unit tests,etc. 
+2. fixed the issue with the timing flags and updated the WMS request to return json - which seemed to make the overall speed much better. 
