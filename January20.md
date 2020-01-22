@@ -45,6 +45,10 @@
 **January 17, 2020**
 1. started working on the TOA report new layout - updated the look of the rows and the timing format, etc. 
 
-**January 20, 2020**
+**January 21, 2020**
 1. finished the work on the toa reports - layout now is completed and just need to create some unit tests,etc. 
 2. fixed the issue with the timing flags and updated the WMS request to return json - which seemed to make the overall speed much better. 
+
+**January 22, 2020**
+1. finished work on timing flags and toareports - worked on unit tests, and created pull requests for both
+2. did some clean up of my remote branches - created a new git commands HOWTO 
