@@ -52,3 +52,9 @@
 **January 22, 2020**
 1. finished work on timing flags and toareports - worked on unit tests, and created pull requests for both
 2. did some clean up of my remote branches - created a new git commands HOWTO 
+
+**January 23, 2020**
+
+1. merged the two pull requests for timing flags and toa reports into 1. 
+2. removed PSurge button
+3. additional updates to text, title, color scheme, button names, etc. for the timing reports and flags. 
