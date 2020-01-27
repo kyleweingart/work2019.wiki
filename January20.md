@@ -57,5 +57,15 @@
 
 1. merged the two pull requests for timing flags and toa reports into 1. 
 2. removed PSurge button
-3. additional updates to text, title, color scheme, button names, etc. for the timing reports and flags. 
+3. additional updates to text, title, color scheme, button names, etc. for the timing reports and flags.
+
+**January 24, 2020**
+
+1. updated prd geoserver to version 2.15
+2. continued final updates for timing report, etc. 
+
+**January 24, 2020**
+
+1. fixed bugs with psurge controller, issue with reports (right click) not working when the surge viewer was the active view (needed to update the active view to the reports tab in the reports on toggle event), enabling get timing report button at all times
+2. checking geoserver, etc for toa data, etc. 
 
