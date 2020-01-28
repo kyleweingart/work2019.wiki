@@ -64,8 +64,12 @@
 1. updated prd geoserver to version 2.15
 2. continued final updates for timing report, etc. 
 
-**January 24, 2020**
+**January 27, 2020**
 
 1. fixed bugs with psurge controller, issue with reports (right click) not working when the surge viewer was the active view (needed to update the active view to the reports tab in the reports on toggle event), enabling get timing report button at all times
 2. checking geoserver, etc for toa data, etc. 
 
+**January 28, 2020**
+
+1. uploaded and published new high res 10m slosh meow data for NE to dev geoserver for testing. had to update the api hash map with new abbr and create a new emptyish table in postgis dev for all the config info. i will create new instance of this branch and share with karen and william tomorrow so they can test, etc. 
+2. troubleshooting issue with prd surge viewer not displaying any data - all data was coming back as 0.  this was because the byte buffer array pixel value in dev was byte[390] and in prd it was byte[384]. After some investigating and finding some differences between the symbology as well on the dev and prd I finally figured out the cause of the issue.  In prd no data values were 0 when they should have been 255. As soon as I changed them to 255 the symbology between dev and prd matched up and byte[390] started to return data as expected.  I did also notice that the WCS and WMS display is slightly off - need to investigate how to manage this coordinate transormation issue. 
