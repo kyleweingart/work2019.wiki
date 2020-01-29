@@ -73,3 +73,9 @@
 
 1. uploaded and published new high res 10m slosh meow data for NE to dev geoserver for testing. had to update the api hash map with new abbr and create a new emptyish table in postgis dev for all the config info. i will create new instance of this branch and share with karen and william tomorrow so they can test, etc. 
 2. troubleshooting issue with prd surge viewer not displaying any data - all data was coming back as 0.  this was because the byte buffer array pixel value in dev was byte[390] and in prd it was byte[384]. After some investigating and finding some differences between the symbology as well on the dev and prd I finally figured out the cause of the issue.  In prd no data values were 0 when they should have been 255. As soon as I changed them to 255 the symbology between dev and prd matched up and byte[390] started to return data as expected.  I did also notice that the WCS and WMS display is slightly off - need to investigate how to manage this coordinate transormation issue. 
+
+**January 29, 2020**
+
+1. published new branch and shared url with William and Karen with new 10m data - also grabbed the rest of the data from William and he also provided updated shapefiles (i should document exactly what i do with each of these .shpfiles)
+2. checked out gesolutions and there different geoserver support packages
+3. revisited the process to download new flood inundatin layers and publish flood inundation layers to geoserver - seems like there still might be some discrepancies in dev and prd - also might be other discrepancies with how the tpcprob wind data is getting published too. 
