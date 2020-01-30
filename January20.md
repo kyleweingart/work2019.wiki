@@ -79,3 +79,10 @@
 1. published new branch and shared url with William and Karen with new 10m data - also grabbed the rest of the data from William and he also provided updated shapefiles (i should document exactly what i do with each of these .shpfiles)
 2. checked out gesolutions and there different geoserver support packages
 3. revisited the process to download new flood inundatin layers and publish flood inundation layers to geoserver - seems like there still might be some discrepancies in dev and prd - also might be other discrepancies with how the tpcprob wind data is getting published too. 
+
+**January 30, 2020**
+
+1. loaded all the new NE1 slosh data and published in geoserver.  updated my how to notes with additional info on the associated shapefiles, etc.
+2. did a review of all the tools in the HVX application that are curently making synch calls - need to refactor all of these as best practice. 
+3. did some investigating on why the EXT.AJAX.Request was sometimes returning no data for the timing flags - i changed the WMS request to 1.3.0 and deleted the defaultXHRHeader param from the request - this seemed to help - a pretty intensive 10 minute test produced no no data results.  Very strange as the url created by the WMSGETINFO OL created a result but then ext.ajax complained about missing a value. 
+4. started refactoring the timing flags so they will be asynch - this was an easy fix for the initial right click create event but its a bit more complicated for the update event.  
