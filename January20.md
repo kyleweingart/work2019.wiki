@@ -86,3 +86,8 @@
 2. did a review of all the tools in the HVX application that are curently making synch calls - need to refactor all of these as best practice. 
 3. did some investigating on why the EXT.AJAX.Request was sometimes returning no data for the timing flags - i changed the WMS request to 1.3.0 and deleted the defaultXHRHeader param from the request - this seemed to help - a pretty intensive 10 minute test produced no no data results.  Very strange as the url created by the WMSGETINFO OL created a result but then ext.ajax complained about missing a value. 
 4. started refactoring the timing flags so they will be asynch - this was an easy fix for the initial right click create event but its a bit more complicated for the update event.  
+
+**January 31, 2020**
+
+1. refactored time flags so they will be asynch and also removed the flag layer when updates occur so that they will dissapear and then come back in similar fashion to the wind timing graphic layer. 
+2. Spent some time using a vanilla js ajax calls - investigating why i was getting errors sometimes when making requests to get the time data.  Eventually i think the culprit was having the time data variable set globally. 
