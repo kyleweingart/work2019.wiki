@@ -6,4 +6,5 @@
 **Feb 4, 2020**
 
 1. updated HVX API to add new item Northeast in the basin layer dropdown. Also changed order of the basin list and updated locations.location with new shapefile
+2. added all these NE1 updates to PRD 
 
