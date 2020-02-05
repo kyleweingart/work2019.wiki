@@ -8,3 +8,15 @@
 1. updated HVX API to add new item Northeast in the basin layer dropdown. Also changed order of the basin list and updated locations.location with new shapefile
 2. added all these NE1 updates to PRD 
 
+**Feb 5, 2020**
+
+1. we are now using webpack instead of grunt for local dev environment - take a look at the package.json for additional npm commands - npm test, etc. Should also be able to npm install new libraries and import them into projects easily as well. 
+
+`cd /Users/kyleweingart/Documents/HVX/code/hvx/hvx-src-webclient/webclient`
+
+`npm start`
+
+2. Worked to make surge flags asynchronous. This is tricky because it was using a loop inside a loop and the ajax requests are getting mixed up among different flags, etc.  Need to use promises or functional programming to manage the error. Adel sent me some info - good learning exercise. 
+
+
+
