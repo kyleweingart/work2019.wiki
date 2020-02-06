@@ -18,5 +18,12 @@
 
 2. Worked to make surge flags asynchronous. This is tricky because it was using a loop inside a loop and the ajax requests are getting mixed up among different flags, etc.  Need to use promises or functional programming to manage the error. Adel sent me some info - good learning exercise. 
 
+**Feb 6, 2020**
+
+1. I solved the asynch surge flag problem mentioned above 3 different ways. <br> https://stackoverflow.com/questions/750486/javascript-closure-inside-loops-simple-practical-example <br>
+        a. First I created several for loops that created serveral functions that pushed different values into different arrays depending on their index (functional programming way) - this is in the weingart-surgeflag-asynch branch <br>
+        b. Second I amended the first way to get rid of the created functions and then just used the forEach index and callbacks to get the same result. weingart-surgeflag-promises <br>
+        c. Third I used promises to to everything. no callbacks needed and easy to read code. 
+        weingart-surgeflag-promises2
 
 
