@@ -26,4 +26,10 @@
         c. Third I used promises to to everything. no callbacks needed and easy to read code. 
         weingart-surgeflag-promises2
 
+**Feb 7, 2020**
+
+1. Finalized all my surge flag async changes, cleaned up the code, added comments, etc. and created pull request
+2. Figured out how to archive branches in github so they are not deleted forever if i want to go back and look at something. 
+3. cleaned up my github - lots of old branches, etc. 
+4. Started updating the wind timing report - added additional fields and updated the styles
 
