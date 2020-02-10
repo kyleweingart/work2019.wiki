@@ -33,7 +33,7 @@
 3. cleaned up my github - lots of old branches, etc. 
 4. Started updating the wind timing report - added additional fields and updated the styles
 
-**Feb 8, 2020**
+**Feb 10, 2020**
 
 1. More updates to the wind timing reports - added hours variable and zone abbr
 2. got Michael to add some wind prob data to dev geoserver for testing 
