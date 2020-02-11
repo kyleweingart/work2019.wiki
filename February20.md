@@ -40,3 +40,8 @@
 3. emailed Karen - why 0 to 90 only for TOA - wind probs are still 0-60? 
 4. started adding new layer to WPS request for Wind Timing Reports.
 5. tried to delete email button in side panel - but i'm having issues building - tests are failing. 
+
+**Feb 11, 2020**
+
+1. fixed issue with build failing because of tests - needed to delete npm modules and reinstall (npm install)
+2. worked on wind timing report - updated response to include the new datasets for wind probs and handle the resulting object differently, etc. 
