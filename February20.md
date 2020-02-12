@@ -45,3 +45,8 @@
 
 1. fixed issue with build failing because of tests - needed to delete npm modules and reinstall (npm install)
 2. worked on wind timing report - updated response to include the new datasets for wind probs and handle the resulting object differently, etc. 
+
+**Feb 12, 2020**
+
+1. updated timing report for Karen - added deterministic rows and updated the look for her meeting
+2. started working on the logic to get the deterministic wind timing data - used the wind timing reports as a guide 
