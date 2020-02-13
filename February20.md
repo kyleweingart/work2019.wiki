@@ -50,3 +50,9 @@
 
 1. updated timing report for Karen - added deterministic rows and updated the look for her meeting
 2. started working on the logic to get the deterministic wind timing data - used the wind timing reports as a guide 
+
+**Feb 13, 2020**
+
+1. wind timing report is now getting the deterministic data and returning a data object with all values 
+2. worked on getting those values in a format that will work with my existing data object strucuture for loading into store. 
+3. researching ways to sort array by multiple object properties - also need to handle cases when deterministic data does not exist. 
