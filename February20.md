@@ -56,3 +56,8 @@
 1. wind timing report is now getting the deterministic data and returning a data object with all values 
 2. worked on getting those values in a format that will work with my existing data object strucuture for loading into store. 
 3. researching ways to sort array by multiple object properties - also need to handle cases when deterministic data does not exist. 
+
+**Feb 14, 2020**
+
+1. WindTimingReport - sorted the array - first i'm using the object properties to add objects for dep and arr dates using splice.  In order for this to work i created a promise which makes sure that those keys are not first - otherwise the array returns with empty objects in the beginning. 
+2. updated some of the deterministic rendering, etc. - still have more of this to do, bug fixes, etc on Monday. 
