@@ -61,3 +61,8 @@
 
 1. WindTimingReport - sorted the array - first i'm using the object properties to add objects for dep and arr dates using splice.  In order for this to work i created a promise which makes sure that those keys are not first - otherwise the array returns with empty objects in the beginning. 
 2. updated some of the deterministic rendering, etc. - still have more of this to do, bug fixes, etc on Monday. 
+
+**Feb 17, 2020**
+
+1. WindTimingReport - worked on getting the deterministic rendedering finalized. This was an issue because there was a bit of a domino affect - one change here would mess somehing up downstream. Issues getting the array sorted properly when different data sets were not available etc. 
+2. Need to fix the width, test for additional bugs- wsp???, rendering, how to handle no data, or 'existing data'
