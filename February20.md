@@ -66,3 +66,10 @@
 
 1. WindTimingReport - worked on getting the deterministic rendedering finalized. This was an issue because there was a bit of a domino affect - one change here would mess somehing up downstream. Issues getting the array sorted properly when different data sets were not available etc. 
 2. Need to fix the width, test for additional bugs- wsp???, rendering, how to handle no data, or 'existing data'
+
+**Feb 18, 2020**
+
+1. Wind Timing Report - redid the width of each column, refactored the rendering to be much cleaner, handled no data for deterministic 
+2. Fixed when deterministic report was returning arr data as 'existing' at 0 hours - it now returns time stamp like the rest of the data 
+3. Fixed issue with WSP - it seems that some of the WFS requests return data in different formats than others. Rather than looking for key where value is undefined the code now uses the lenght of the returned objects to create a new object for the detWindTiming.
+4. investigated and discovered some new problems - what to do when deterministic data and/or probalistic data is available but TOA TOD data is not? 
