@@ -73,3 +73,9 @@
 2. Fixed when deterministic report was returning arr data as 'existing' at 0 hours - it now returns time stamp like the rest of the data 
 3. Fixed issue with WSP - it seems that some of the WFS requests return data in different formats than others. Rather than looking for key where value is undefined the code now uses the lenght of the returned objects to create a new object for the detWindTiming.
 4. investigated and discovered some new problems - what to do when deterministic data and/or probalistic data is available but TOA TOD data is not? 
+
+**Feb 19, 2020**
+
+1. Did some research/reconn on why the WPS request is not returning the data at the requested coordinates. This makes it necessary to shift the coords in the code. I created a new test script in my open layers repo to demo the different results when doing a WMS and a WPS request on the same dataset. 
+2. After getting some info from Karen started making more changes to the WindTiming report - seems that we want no data columms at all times - unless there is no data anywhere - then we can just not add the report. 
+Also can get rid of the 34kt/50mph part of the headers and make the reports smaller and the spacing between the columns better.
