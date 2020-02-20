@@ -79,3 +79,9 @@
 1. Did some research/reconn on why the WPS request is not returning the data at the requested coordinates. This makes it necessary to shift the coords in the code. I created a new test script in my open layers repo to demo the different results when doing a WMS and a WPS request on the same dataset. 
 2. After getting some info from Karen started making more changes to the WindTiming report - seems that we want no data columms at all times - unless there is no data anywhere - then we can just not add the report. 
 Also can get rid of the 34kt/50mph part of the headers and make the reports smaller and the spacing between the columns better.
+
+**Feb 19, 2020**
+
+1. created loop through data object to check if actual data was returned by promises in timing report.  if there was data it runs the process data function - if not report is not created. 
+2. added logic to create rows and cell records in the wind timing report when there is no data for TOA/TOD reports. 
+3. changed row size dynamically using tdCls in the renderer and updated css to handle wsp row differently than header row. 
