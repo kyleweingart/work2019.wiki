@@ -80,8 +80,17 @@
 2. After getting some info from Karen started making more changes to the WindTiming report - seems that we want no data columms at all times - unless there is no data anywhere - then we can just not add the report. 
 Also can get rid of the 34kt/50mph part of the headers and make the reports smaller and the spacing between the columns better.
 
-**Feb 19, 2020**
+**Feb 20, 2020**
 
 1. created loop through data object to check if actual data was returned by promises in timing report.  if there was data it runs the process data function - if not report is not created. 
 2. added logic to create rows and cell records in the wind timing report when there is no data for TOA/TOD reports. 
 3. changed row size dynamically using tdCls in the renderer and updated css to handle wsp row differently than header row. 
+
+**Feb 21, 2020**
+
+1. finished wind timing report - made knot/mph normal font weight. 
+2. pull, merge, pull request, etc. - need to refresh browser when replacing hvx.war - took me while to figure out why old war was still showing when going to localhost:8080/home/html
+3. there were issues with requests because Michael was loading WSP data in dev and prd. not sure why but might be related to new instances getting built and deployed, etc. 
+4. Fixed surge flags and timing flags issues with OL6 upgrade.
+5. once again looked into why WPS requests are returning different data than WMS requests (why do i need to offset lat long to get correct results) - same issue exists when i don't do anything with the wgrib2 grid tools - errors also exist when grid is 0 to 360. 
+Also i tried to modify grid to be 719 but i could not get it to work properly when importing into geoserver. 
