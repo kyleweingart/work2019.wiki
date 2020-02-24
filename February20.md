@@ -94,3 +94,9 @@ Also can get rid of the 34kt/50mph part of the headers and make the reports smal
 4. Fixed surge flags and timing flags issues with OL6 upgrade.
 5. once again looked into why WPS requests are returning different data than WMS requests (why do i need to offset lat long to get correct results) - same issue exists when i don't do anything with the wgrib2 grid tools - errors also exist when grid is 0 to 360. 
 Also i tried to modify grid to be 719 but i could not get it to work properly when importing into geoserver. 
+
+**Feb 24, 2020**
+
+1. Emailed michael about the wind timing data - seems the TOA TOD data in dev has some issues. First the advisories are not being names correctly - they should have 3 digits for the adv number. Second, the 50kt data is not there yet. He also mentioned that there were some issues with the WSP in PRD for 2018. 
+2. Worked on grid data for wind timing - created WFS request, etc. 
+3. QC of my wind timing report - tough bc of data issues. etc. 
