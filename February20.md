@@ -100,3 +100,8 @@ Also i tried to modify grid to be 719 but i could not get it to work properly wh
 1. Emailed michael about the wind timing data - seems the TOA TOD data in dev has some issues. First the advisories are not being names correctly - they should have 3 digits for the adv number. Second, the 50kt data is not there yet. He also mentioned that there were some issues with the WSP in PRD for 2018. 
 2. Worked on grid data for wind timing - created WFS request, etc. 
 3. QC of my wind timing report - tough bc of data issues. etc. 
+
+**Feb 25, 2020**
+
+1. QC of Wind Timing
+2. started working on adding new wind timing grid layer to resources tab - made WMS and WFS calls in my OL project.
