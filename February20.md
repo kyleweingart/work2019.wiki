@@ -105,3 +105,8 @@ Also i tried to modify grid to be 719 but i could not get it to work properly wh
 
 1. QC of Wind Timing
 2. started working on adding new wind timing grid layer to resources tab - made WMS and WFS calls in my OL project.
+
+**Feb 26, 2020**
+
+1. finished wind timing grid layer as a WFS with a style function - created pull request 
+2. worked on surgeController async issues - started adding promises, etc. 
