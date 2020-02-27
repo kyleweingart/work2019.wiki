@@ -110,3 +110,8 @@ Also i tried to modify grid to be 719 but i could not get it to work properly wh
 
 1. finished wind timing grid layer as a WFS with a style function - created pull request 
 2. worked on surgeController async issues - started adding promises, etc. 
+
+**Feb 27, 2020**
+
+1. finished working on the surgeController async issues - created promises in a few different places - promises now return the layer if it exists.  if not it is rejected and handled with a console warning. 
+2. fixed an issue with the legend being added/deleted when layers were not available for the watch warnings or turning off when winds were turned off but not surge and vice versa. Now the legend stays in place until both layers are toggled off. 
