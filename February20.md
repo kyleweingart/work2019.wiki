@@ -115,3 +115,9 @@ Also i tried to modify grid to be 719 but i could not get it to work properly wh
 
 1. finished working on the surgeController async issues - created promises in a few different places - promises now return the layer if it exists.  if not it is rejected and handled with a console warning. 
 2. fixed an issue with the legend being added/deleted when layers were not available for the watch warnings or turning off when winds were turned off but not surge and vice versa. Now the legend stays in place until both layers are toggled off. 
+
+**Feb 28, 2020**
+
+1. started and finished working on the tools controller async issues. I just needed to add a forEach instead of the for for everything to work ok. (could still work on the logic as there are a few things that could potentially be better - maybe no need forEachLayerAtPixel function, etc.)
+2. looked into ways to make the tools controller more efficient - at the moment there are some performance issues and other bugs when multiple layers are all turned on at the same time
+(if popup already exists or highlight already exists for one layer control the order which a new popup/highlight would be created and or added.)
