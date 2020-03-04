@@ -9,4 +9,7 @@ refactoring the logic for when the popup overlay appears. I've broken down some 
 
 https://stackoverflow.com/questions/36094865/how-to-do-promise-all-for-array-of-array-of-promises
 
+**March 3, 2020**
+
+1. once again worked on the evaczone popup click event promises. The main issue was the multidimensional array that was returned initially with the promise all. Due to my naiveity i assumed i could grab the promise value easily - however that was not so because the value was actually buried within a multidimensional array.  Anyways after some trial and error i figured out a solution that works.  This work is all in the toolscontroller under the data tree folder. I used promises and then statements to control the timing of different events - now the click popup for the slosh basins only comes on if no underlying evac zones have also been clicked. 
 
