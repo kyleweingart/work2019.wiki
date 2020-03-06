@@ -19,7 +19,7 @@ https://stackoverflow.com/questions/36094865/how-to-do-promise-all-for-array-of-
 2. deleted the autoSelectFromForecast buttton on the MeowExplorer - this functionality needs to be disabled for now as the logic to get the forecast into the config is updated. 
 3. started watching some net ninja tutorials. 
 
-**March 5, 2020**
+**March 6, 2020**
 
 1. did some ninja tutorials on aysnc and promises. 
 2. was inspired and spent some time reworking my promise work on the evac zone layers from earlier in the week. now have array filters and maps instead of forEach, etc. 
