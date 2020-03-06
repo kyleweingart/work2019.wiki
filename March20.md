@@ -9,7 +9,18 @@ refactoring the logic for when the popup overlay appears. I've broken down some 
 
 https://stackoverflow.com/questions/36094865/how-to-do-promise-all-for-array-of-array-of-promises
 
-**March 3, 2020**
+**March 4, 2020**
 
 1. once again worked on the evaczone popup click event promises. The main issue was the multidimensional array that was returned initially with the promise all. Due to my naiveity i assumed i could grab the promise value easily - however that was not so because the value was actually buried within a multidimensional array.  Anyways after some trial and error i figured out a solution that works.  This work is all in the toolscontroller under the data tree folder. I used promises and then statements to control the timing of different events - now the click popup for the slosh basins only comes on if no underlying evac zones have also been clicked. 
 
+**March 5, 2020**
+
+1. cleaned up the tools controller work - reformatted, added comments, etc. then created pull requests and build on my dev server. 
+2. deleted the autoSelectFromForecast buttton on the MeowExplorer - this functionality needs to be disabled for now as the logic to get the forecast into the config is updated. 
+3. started watching some net ninja tutorials. 
+
+**March 5, 2020**
+
+1. did some ninja tutorials on aysnc and promises. 
+2. was inspired and spent some time reworking my promise work on the evac zone layers from earlier in the week. now have array filters and maps instead of forEach, etc. 
+3. created pull request for autoslect button. closed issues, etc. 
