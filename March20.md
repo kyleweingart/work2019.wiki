@@ -24,3 +24,9 @@ https://stackoverflow.com/questions/36094865/how-to-do-promise-all-for-array-of-
 1. did some ninja tutorials on aysnc and promises. 
 2. was inspired and spent some time reworking my promise work on the evac zone layers from earlier in the week. now have array filters and maps instead of forEach, etc. 
 3. created pull request for autoslect button. closed issues, etc. 
+
+**March 9, 2020**
+
+1. finished with the promise work i had started the previously friday with the evac zone layers. 
+got the evac layer defined to a global variable in the ajax request so it works. 
+2. started working on new multiple location wind timing report - did some investigating on the current report- modified the view, and came up with a plan of action
