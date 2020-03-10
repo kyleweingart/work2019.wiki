@@ -30,3 +30,8 @@ https://stackoverflow.com/questions/36094865/how-to-do-promise-all-for-array-of-
 1. finished with the promise work i had started the previously friday with the evac zone layers. 
 got the evac layer defined to a global variable in the ajax request so it works. 
 2. started working on new multiple location wind timing report - did some investigating on the current report- modified the view, and came up with a plan of action
+
+**March 10, 2020**
+
+1. Kickoff meeting with GeoSolutions to go over our new contract - overview of our systems, what we use, what work is urgent. etc. 
+2. Export GeoTiff Button - attempted to get this working in dev with intermittent results. Sometimes the app behaves as expected but other times it is returning 500 errrors.  Need to dig into the server logs and figure out why there are issues. 
