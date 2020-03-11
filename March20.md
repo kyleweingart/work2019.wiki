@@ -35,3 +35,7 @@ got the evac layer defined to a global variable in the ajax request so it works.
 
 1. Kickoff meeting with GeoSolutions to go over our new contract - overview of our systems, what we use, what work is urgent. etc. 
 2. Export GeoTiff Button - attempted to get this working in dev with intermittent results. Sometimes the app behaves as expected but other times it is returning 500 errrors.  Need to dig into the server logs and figure out why there are issues. 
+
+**March 11, 2020**
+
+1. working on multiple location timing report - isolated the pois and starting to get some WFS results - still need to add more logic to results, new functions, etc. 
