@@ -39,3 +39,7 @@ got the evac layer defined to a global variable in the ajax request so it works.
 **March 11, 2020**
 
 1. working on multiple location timing report - isolated the pois and starting to get some WFS results - still need to add more logic to results, new functions, etc. 
+
+**March 12, 2020**
+
+1. multiple location timing report - updated the data store fields, etc. - I now have the POI data getting created and showing up in the report.  I modified the logic in the TOA report to create the poi objects that are then loaded into the store. Played with the promise logic to modify the flow - got rid of some extraneous data that is no longer needed. 
