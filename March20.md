@@ -43,3 +43,8 @@ got the evac layer defined to a global variable in the ajax request so it works.
 **March 12, 2020**
 
 1. multiple location timing report - updated the data store fields, etc. - I now have the POI data getting created and showing up in the report.  I modified the logic in the TOA report to create the poi objects that are then loaded into the store. Played with the promise logic to modify the flow - got rid of some extraneous data that is no longer needed. 
+
+**March 13, 2020**
+
+1. updated ne1_meow_inundation in both dev and prd
+2. worked on poi wind timing report layout, etc. 
