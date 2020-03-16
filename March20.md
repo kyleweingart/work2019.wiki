@@ -48,3 +48,7 @@ got the evac layer defined to a global variable in the ajax request so it works.
 
 1. updated ne1_meow_inundation in both dev and prd
 2. worked on poi wind timing report layout, etc. 
+
+**March 16, 2020**
+
+1. worked on the wind timing report - updated the layout - added titles, colors, font width and other styles to each row element.  Also added event listener on click event which will be used to create a sorter function...etc. Still need to get state, title, etc and make the requests for counties as well as finish the overall report look and feel. 
