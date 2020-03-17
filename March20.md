@@ -52,3 +52,11 @@ got the evac layer defined to a global variable in the ajax request so it works.
 **March 16, 2020**
 
 1. worked on the wind timing report - updated the layout - added titles, colors, font width and other styles to each row element.  Also added event listener on click event which will be used to create a sorter function...etc. Still need to get state, title, etc and make the requests for counties as well as finish the overall report look and feel. 
+
+**March 17, 2020** (coronavirus work from home day 1 - 8 hrs worked.)
+
+1. wind timing report - started the day continuing what i had done the day before - working with the event listener to sort when certain cell is clicked, working with the renderer i had used the day before...but then i discovered something - 
+
+I can give each element in a view its own css class using the cls param. This allowed me to control the color of the header, font size, etc - this allowed me use to show the headers and get rid of the previous header rows that i had been using - this also allowed for all the built in functionality extjs headers already have - sorting, etc.  
+
+Next i figured out how to use grouped headers - this allowed me to group all the headers into their storm categories, etc. 
