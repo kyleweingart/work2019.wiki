@@ -60,3 +60,8 @@ got the evac layer defined to a global variable in the ajax request so it works.
 I can give each element in a view its own css class using the cls param. This allowed me to control the color of the header, font size, etc - this allowed me use to show the headers and get rid of the previous header rows that i had been using - this also allowed for all the built in functionality extjs headers already have - sorting, etc.  
 
 Next i figured out how to use grouped headers - this allowed me to group all the headers into their storm categories, etc. 
+
+**March 18, 2020** (coronavirus work from home day 2 - 8-9 hrs worked.)
+
+1. wind timing report - continued adding to css and adding new features - title height, column properties, etc. - noticed that the bottom gits hidden when you expand the window
+2. started working on getting state data into the report - spend a bit of time working with turf.js and getting used to it with a little success but still having issues. 
