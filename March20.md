@@ -65,3 +65,8 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 
 1. wind timing report - continued adding to css and adding new features - title height, column properties, etc. - noticed that the bottom gits hidden when you expand the window
 2. started working on getting state data into the report - spend a bit of time working with turf.js and getting used to it with a little success but still having issues. 
+
+**March 19, 2020** (coronavirus work from home day 3 - 5 hrs worked.)
+
+1. Got turf.js to return state data when intersection with point using the within function. Reports now include state for POI. There is still a problem when the poi is not within a state - currently it returns nothing - need to handle this better. 
+2. Issues with the css seem different on weingart-dev site. I need to make some changes and rebuild and see what the issues are. 
