@@ -70,3 +70,14 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 
 1. Got turf.js to return state data when intersection with point using the within function. Reports now include state for POI. There is still a problem when the poi is not within a state - currently it returns nothing - need to handle this better. 
 2. Issues with the css seem different on weingart-dev site. I need to make some changes and rebuild and see what the issues are. 
+
+**March 20, 2020** (coronavirus work from home day 4 - 2 hrs worked.)
+
+1. fixed issue with obj returning no data for poi county data
+2. started working on getting county WPS request to work
+
+**March 21, 2020** (coronavirus work from home day 4 - 5 hrs worked.)
+
+1. created county_4326 table with new attributes, etc. in dev 
+2. published the new layer
+3. started getting working WPS request results - although performance seems to be slow
