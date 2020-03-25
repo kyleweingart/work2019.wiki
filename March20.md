@@ -93,3 +93,9 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 1. more work on wind timing reports - bringing poi and county together, etc. 
 2. meeting to go over evac timing reports with Karen and Nathan 
 3. refactoring some code for better efficiency and readabiltiy.
+
+**March 25, 2020** (coronavirus work from home day 8 hrs worked.)
+
+1. managed to get the POI records and County records together and merged after promises have been returned. 
+2. cleaned up some code, etc. - loading mask, etc. 
+3. working with includes to filter out already existing county data and remove poi from stores when the includes in updated. 
