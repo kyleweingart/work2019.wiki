@@ -82,8 +82,14 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 2. published the new layer
 3. started getting working WPS request results - although performance seems to be slow
 
-**March 21, 2020** (coronavirus work from home day 9.5 hrs worked.)
+**March 23, 2020** (coronavirus work from home day 9.5 hrs worked.)
 
 1. worked on getting the county reports to populate 
 2. spend a lot of time aggregating and merging objects from reponses to get data in a format for processing
 3. issues with the requests for TS and STS data at the same time
+
+**March 24, 2020** (coronavirus work from home day 8 hrs worked.)
+
+1. more work on wind timing reports - bringing poi and county together, etc. 
+2. meeting to go over evac timing reports with Karen and Nathan 
+3. refactoring some code for better efficiency and readabiltiy.
