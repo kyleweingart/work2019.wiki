@@ -99,3 +99,8 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 1. managed to get the POI records and County records together and merged after promises have been returned. 
 2. cleaned up some code, etc. - loading mask, etc. 
 3. working with includes to filter out already existing county data and remove poi from stores when the includes in updated. 
+
+**March 26, 2020** (coronavirus work from home 8 hrs worked.) 
+
+1. finished working with includes to get includes and scope to work together. Created an array to hold all retrieved records for poi and county - that way they are cached and available to add and remove from the store easily without having to do the labor intensive geoserver ajax request again 
+2. started organizing data and testing bugs, etc. 
