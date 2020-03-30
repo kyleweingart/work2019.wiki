@@ -104,3 +104,9 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 
 1. finished working with includes to get includes and scope to work together. Created an array to hold all retrieved records for poi and county - that way they are cached and available to add and remove from the store easily without having to do the labor intensive geoserver ajax request again 
 2. started organizing data and testing bugs, etc. 
+
+**March 30, 2020** (8.5 hrs worked)
+
+1. added some more logic to the if then statements for the includes - logic is using the store and the index to determine whether or not to make a new data request or load the data from the store. 
+2. renamed wind timing report and brought back in the old report as per Karen's request. 
+3. fixed the css so that the wind report new looks better in my weingart-dev 
