@@ -109,4 +109,10 @@ Next i figured out how to use grouped headers - this allowed me to group all the
 
 1. added some more logic to the if then statements for the includes - logic is using the store and the index to determine whether or not to make a new data request or load the data from the store. 
 2. renamed wind timing report and brought back in the old report as per Karen's request. 
-3. fixed the css so that the wind report new looks better in my weingart-dev 
+3. fixed the css so that the wind report new looks better in my weingart-dev
+
+**March 31, 2020** (8.5 hrs worked)
+
+1. meeting with Patrick - went over the failing WPS requests in the wind timing report - he sent out an email outlining some of the potential issues, etc that the logs are showing. 
+2. cleaned up the code - got rid of a lot of the old commented out code, etc. 
+3. reworked a few of the functions so i could hopefully have a better chance of getting successful responses and be able to test and debug some of the code
