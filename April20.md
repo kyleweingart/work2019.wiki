@@ -2,7 +2,14 @@
 
 1. continued working on the wind timing report.  I have a list of bugs and or fixes i'm attempting to work through.  Today I fixed the updatetoptext function to work on the correct active tab and add the correct selected include items.  I then fixed an issue where the active tab was not getting its data removed and or added correctly - the other tab was getting added etc. 
 
-**April 1, 2020** 9 hours worked
+**April 2, 2020** 9 hours worked
 
 1. more work on wind timing - went thru some bugs and fixed them. - error handling on failed request, error when you grabbed reports before having an active advisory, update button disable and enable, etc. 
 2. spent a bit of time trying to figure out how to add a unique store instance for each view - eventually scrapped this as i was using an array created in the controller to create a cache for already requested data and started adding a advId field, etc and filtering through these instead.  Just had a thought - might be able to push the empty cache arrays to the view - and populate each cache in the view array? 
+
+**April 3, 2020** 7 hours worked
+
+1. wind timing - spent majority of the day refactoring the calculate button to use store filter methods rather than the empty arrays - still have some debugging and refactoring to do but i think this is going to be a better method using out of the box extjs tools - no issue with having different stores get loaded up with the wrong data - i do need to exert some control over what data gets stored where and make sure the advisory's match. 
+
+2. One thought i just had was that i can potentially check if the active tab id and the advisory id match up when you hit the update button - if they do not - clear the store and rerun the entire load.  
+3. Another idea is that the onCalculateClick event can have a bit more complexity - i should pass parameters, etc with this to get the active tab, adv id, etc. 
