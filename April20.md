@@ -9,7 +9,12 @@
 
 **April 3, 2020** 7 hours worked
 
-1. wind timing - spent majority of the day refactoring the calculate button to use store filter methods rather than the empty arrays - still have some debugging and refactoring to do but i think this is going to be a better method using out of the box extjs tools - no issue with having different stores get loaded up with the wrong data - i do need to exert some control over what data gets stored where and make sure the advisory's match. 
+1. wind timing - spent majority of the day refactoring the calculate button to use store filter methods rather than the empty arrays - still have some debugging and refactoring to do but i think this is going to be a better method using out of the box extjs tools - new issue with having different stores get loaded up with the wrong data - i do need to exert some control over what data gets stored where and make sure the advisory's match. 
 
 2. One thought i just had was that i can potentially check if the active tab id and the advisory id match up when you hit the update button - if they do not - clear the store and rerun the entire load.  
-3. Another idea is that the onCalculateClick event can have a bit more complexity - i should pass parameters, etc with this to get the active tab, adv id, etc. 
+3. Another idea is that the onCalculateClick event can have a bit more complexity - i should pass parameters, etc with this to get the active tab, adv id, etc.
+
+**April 6, 2020** 8 hours worked
+
+1. refactored and solved issue with different stores getting populated with the wrong data when the working advisory does not match the active tab. I now grab the advisory object when the view is initialized and then use the advisory object in the view to call wps requests , etc. 
+2. cleaned up code - got rid of some repeted logic, etc. 
