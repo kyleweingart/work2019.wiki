@@ -18,3 +18,9 @@
 
 1. refactored and solved issue with different stores getting populated with the wrong data when the working advisory does not match the active tab. I now grab the advisory object when the view is initialized and then use the advisory object in the view to call wps requests , etc. 
 2. cleaned up code - got rid of some repeted logic, etc. 
+
+**April 7, 2020** 7 hours worked
+
+1. completed the first iteration of the wind timing arrival report - cleaned up all the code and created new comments, etc. - also updated the view renderer for certain columns and updated the code to display no data when data was not available
+2. started looking into why some WPS requests do not work - i'd like to create a report with examples, etc. 
+3. emailed Karen, etc. 
