@@ -24,3 +24,11 @@
 1. completed the first iteration of the wind timing arrival report - cleaned up all the code and created new comments, etc. - also updated the view renderer for certain columns and updated the code to display no data when data was not available
 2. started looking into why some WPS requests do not work - i'd like to create a report with examples, etc. 
 3. emailed Karen, etc. 
+
+**April 8, 2020** 7.5 hours worked
+
+1. updated wind timing report based on Karens requests - title name, description, etc. 
+2. started investigating why WPS request for WSP probs is not working in dev. created new data 
+in my local geoserver and started experimenting with my local client side code implementation for the county wps layers that i had done previously. 
+3. meeting with Karen and Nathan - action item - write a new requirements document that outlines everything we need. 
+4. started looking into some gdal map algebra/bilinear interpolation methods. 
