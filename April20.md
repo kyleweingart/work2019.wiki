@@ -32,3 +32,9 @@
 in my local geoserver and started experimenting with my local client side code implementation for the county wps layers that i had done previously. 
 3. meeting with Karen and Nathan - action item - write a new requirements document that outlines everything we need. 
 4. started looking into some gdal map algebra/bilinear interpolation methods. 
+
+**April 9, 2020** 8 hours worked
+
+1. created WPS requirements report in GitHub to document list of current issues we are having with the WPS as well as a starting point for future requirments
+2. did some research on why wind prb graphic was not showing up properly in dev env - seems like someone changed the cql filter and database table structure in dev env causing the issue
+3. more research on WPS WSP not working - need to add results to issues tab
