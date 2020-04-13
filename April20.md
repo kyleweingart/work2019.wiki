@@ -38,3 +38,11 @@ in my local geoserver and started experimenting with my local client side code i
 1. created WPS requirements report in GitHub to document list of current issues we are having with the WPS as well as a starting point for future requirments
 2. did some research on why wind prb graphic was not showing up properly in dev env - seems like someone changed the cql filter and database table structure in dev env causing the issue
 3. more research on WPS WSP not working - need to add results to issues tab
+
+**April 13, 2020** 7 hours worked
+
+1. reviewed some js fundamentals from my university of richmond bootcamp course. started the vanilla js 30 lessons in 30 days again- good way to get my head back into things. 
+2. reviewed responses to our WPS issues from geosolutions - added links to documentation, etc. 
+    - idea about only grabbing the 120 hr message from the grib2 data (what message is that?)
+    - is there any reason to have dimensions in the TOA_TOD data - those gribs only return 4 messages for 1 time - why dont we just store each advisory as a custom dimension? 
+3. created method to grab 120 hour cumulative values from the wind probs in my local js repo
