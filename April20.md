@@ -46,3 +46,8 @@ in my local geoserver and started experimenting with my local client side code i
     - idea about only grabbing the 120 hr message from the grib2 data (what message is that?)
     - is there any reason to have dimensions in the TOA_TOD data - those gribs only return 4 messages for 1 time - why dont we just store each advisory as a custom dimension? 
 3. created method to grab 120 hour cumulative values from the wind probs in my local js repo
+
+**April 14, 2020** 7 hours worked
+
+1. reviewed some WPS ideas/etc from my geoserver books - followed along but has some issues using the subprocess in the demo builder, etc. 
+2. worked on getting filters to work so only certain counties and or states get returned as part of the request. 
