@@ -47,7 +47,14 @@ in my local geoserver and started experimenting with my local client side code i
     - is there any reason to have dimensions in the TOA_TOD data - those gribs only return 4 messages for 1 time - why dont we just store each advisory as a custom dimension? 
 3. created method to grab 120 hour cumulative values from the wind probs in my local js repo
 
-**April 14, 2020** 7 hours worked
+**April 14, 2020** 10 hours worked
 
 1. reviewed some WPS ideas/etc from my geoserver books - followed along but has some issues using the subprocess in the demo builder, etc. 
 2. worked on getting filters to work so only certain counties and or states get returned as part of the request. 
+3. worked more on WPS requests - went throgh advanced geoserver book and started playing with WPS Process Chaining using the Reference 
+
+**April 15, 2020** 7 hours worked
+
+1. brainstormed a few js projects i can work on to add some bells and whistles to HVX.  First I'd like to clip wind probs according to the continental united states.  also i'd like to add a slider to the meow explorer to show high to low surge. 
+2. Reviewed different ways to clip a WFS layer by another layer(states). best options seem to be open layers/ext-ol/WPS. So far i've created a new project in my open layers sandbox and have been trying to get the clip to work with OL.  Next I'd like to create a WPS that return the data clipped. also might be able to use the open layer extension to create a mask/crop. 
+3. I spent some time using npm to set up OL6 using modules, etc.  - ended up following the instructions found on the open layers site, etc. 
