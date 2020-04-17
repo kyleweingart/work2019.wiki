@@ -63,3 +63,7 @@ in my local geoserver and started experimenting with my local client side code i
 
 1. Got layer clipping to work using open layers - clips different layers including the base map , rainfall etc according to the clip layer.  I would like to extend this and try to work with WPS and the ol extension library as well - would also like to do some more prototype work to get this up and running with buttons and layers to turn on and off, etc. 
 2. Started playing with the WPS process building chains again - i'm having a hard time getting the example from the book to work properly (difference) - although i was able to run them all separately to get the results. Need to work on other examples, etc. 
+
+**April 17, 2020** 4 hours worked
+
+1. worked on more WPS processes - got several to work however i'm still having issues with clip. I'd like to find some additional examples of working WPS processes.  They seem to work pretty well when isolated but when trying to chain i'm having some issues. 
