@@ -67,3 +67,16 @@ in my local geoserver and started experimenting with my local client side code i
 **April 17, 2020** 4 hours worked
 
 1. worked on more WPS processes - got several to work however i'm still having issues with clip. I'd like to find some additional examples of working WPS processes.  They seem to work pretty well when isolated but when trying to chain i'm having some issues. 
+
+**April 21, 2020** 8 hours worked
+
+1. Meeting with geosolutions to go over WPS and our general geoserver config.  We went over the itemized list of issues i created last week and discussed each. Some of the action items that we need to do to lay the groundwork are 1. install vanilla geoserver, 2. response format 3. data pipeline changes - should we be storing the data in image mosaics?
+
+2. Worked with patrick to get some stack trace logs of non working WPS process for the wind probs in dev geoserver - bad gateway 504. 
+
+3. Worked with Nathan to finalize ideal data return format 
+
+4. Started looking into current dimension for our cumulative wind speed data - 
+WMS Get Capabilites Request: 
+
+`localhost:8080/geoserver/cite/wms?service=WMS&version=1.1.0&request=GetMap&layers=cite%3ADorian_cumulative_prblty_adv35_17p&TIME=2019-09-07T00:00:00.000Z&bbox=-180.25%2C0.75%2C180.25%2C60.25&width=768&height=330&srs=EPSG%3A4326&format=application/openlayers`
