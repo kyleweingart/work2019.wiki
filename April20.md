@@ -80,3 +80,9 @@ in my local geoserver and started experimenting with my local client side code i
 WMS Get Capabilites Request: 
 
 `localhost:8080/geoserver/cite/wms?service=WMS&version=1.1.0&request=GetMap&layers=cite%3ADorian_cumulative_prblty_adv35_17p&TIME=2019-09-07T00:00:00.000Z&bbox=-180.25%2C0.75%2C180.25%2C60.25&width=768&height=330&srs=EPSG%3A4326&format=application/openlayers`
+
+**April 22, 2020** 8.5 hours worked
+
+1. worked on getting WPS clip request to work - was able to eventually get it to work with the usa state boundary - but i keep getting ordinate index errors when i try to filter out a county - all these projects are in my open layers prototyping project
+
+2. added click event listeners to my vector clip project - started looking into using WFS spatial filters to only return data within boundary - need to look into this and WPS some more to get a better handle on working with inside and outside of open layers.
