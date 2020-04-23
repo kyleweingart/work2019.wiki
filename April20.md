@@ -86,3 +86,8 @@ WMS Get Capabilites Request:
 1. worked on getting WPS clip request to work - was able to eventually get it to work with the usa state boundary - but i keep getting ordinate index errors when i try to filter out a county - all these projects are in my open layers prototyping project
 
 2. added click event listeners to my vector clip project - started looking into using WFS spatial filters to only return data within boundary - need to look into this and WPS some more to get a better handle on working with inside and outside of open layers.
+
+**April 23, 2020** 8.5 hours worked
+
+1. worked with open layers and wfs filter requests - i have quite a few working examples in the open layers Filter project.  
+2. One request that proved difficult was using viewparams and a open layers filter together - i always got empty results when trying to include the view params from windprobs
