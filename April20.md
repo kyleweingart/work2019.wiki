@@ -92,7 +92,11 @@ WMS Get Capabilites Request:
 1. worked with open layers and wfs filter requests - i have quite a few working examples in the open layers Filter project.  
 2. One request that proved difficult was using viewparams and a open layers filter together - i always got empty results when trying to include the view params from windprobs
 
-**April 24, 2020** 6.5 hours worked
+**April 24, 2020** 8 hours worked
 
 1. meeting about Grib2 and WPS - i need to create specs for the TOA and wind probs data and maybe try to create my own mosaics locally
 2. worked on my open layers WPS clipping - got it to halfway work - still not sure how to take existing WFS results and feed it into the WPS process without getting errors/issues
+
+**April 27, 2020** 8.5 hours worked
+
+1. Geoserver Configuration of Grib2 data write up - investigating current TOA/TOD and WSP data pipeline and how its published in geoserver along with thinking about new ways to use custom dimensions within a flat file
