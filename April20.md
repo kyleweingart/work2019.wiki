@@ -100,3 +100,8 @@ WMS Get Capabilites Request:
 **April 27, 2020** 8.5 hours worked
 
 1. Geoserver Configuration of Grib2 data write up - investigating current TOA/TOD and WSP data pipeline and how its published in geoserver along with thinking about new ways to use custom dimensions within a flat file
+
+**April 28, 2020** 8.5 hours worked
+
+1. meeting with GeoSolutions regarding migration to vanilla geoserver and grib2 image mosaic geoserver config
+2. spent a lot of the day attempting to create a grib2 image mosaic in geoserver - not exactly sure how to create the indexer.xml file and other config files - need some straight forward examples 
