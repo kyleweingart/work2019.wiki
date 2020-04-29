@@ -105,3 +105,8 @@ WMS Get Capabilites Request:
 
 1. meeting with GeoSolutions regarding migration to vanilla geoserver and grib2 image mosaic geoserver config
 2. spent a lot of the day attempting to create a grib2 image mosaic in geoserver - not exactly sure how to create the indexer.xml file and other config files - need some straight forward examples 
+
+**April 29, 2020** 8.5 hours worked
+
+1. follow up with GeoSolution regarding creating the indexer.xml for the image mosaic Grib2 config - wrote up a ticket in the portal outlining that we need some assistance
+2. worked on WPS clip and cleaned up all the work i've been doing over the last few weeks. i think i'm ready to start implementing some of the code into HVX
