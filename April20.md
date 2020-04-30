@@ -110,3 +110,9 @@ WMS Get Capabilites Request:
 
 1. follow up with GeoSolution regarding creating the indexer.xml for the image mosaic Grib2 config - wrote up a ticket in the portal outlining that we need some assistance
 2. worked on WPS clip and cleaned up all the work i've been doing over the last few weeks. i think i'm ready to start implementing some of the code into HVX
+
+**April 29, 2020** 8.5 hours worked
+
+1. started trying to implement the open layers layer clip functionality into a button in iweb modules that is located in the main toolbar. 
+2. had some trouble linking the iweb modules to the new webpack dev server.  Spent quite a few hours trying to link the two. i created a document in the how to's outlining what i did. There is also a chat history in slack with adel. 
+3. created new clip layer button and a new event attached to it. need to do some work deciding layout/functionality of the new button and how i want it all to work. existing code is very confusing/disorganized at the moment.  
