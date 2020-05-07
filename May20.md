@@ -1,9 +1,33 @@
-**May 1, 2020**
+**May 1, 2020** 8.5 hrs
 
 1. Created ClipWindow View and ClipController Controller for the new Clip tool.  Initially has some trouble getting the view and controller paired together but I think this was because i was not defining the controller correctly in the view. 
 2. Added logic to add combobox/store/etc. to the window through the controller. Currently in process of grabbing layer names from the map and adding them dynamically to the clip layer dropdown list. Next I need to run the clip on that layer (hard coded) as a proof of concept - then continue with adding more logic to the clip layer window, etc. 
 
-**May 5, 2020**
+**May 5, 2020** 9 hrs
 
 1. worked on new Clip tool - added new combobox and hard coded values - spent a while getting everything to work - but eventually got things clipping by Virginia boundary. 
 2. took a look at Michaels work with the WGS10 - and looked at Andrea's suggestions - need to follow up in the morining. 
+
+**May 5, 2020** 9.5 hrs
+
+1. responded to Andrea regarding the viability of using geoTiffs vs Grib2 for the imageMosaics - he recommends geoTiff due to 'COGS' and overall speed.  This is all documented in the Sea Island portal and copied here: 
+
+        1. Faster to read (even if you compress it, suggest using DEFLATE compression)
+
+        2. Can have overviews (the COG standard suggests using overviews for anything that's larger or taller than 512 pixels, can be done using gdaladdo)
+
+        3. Paves the way for moving the storage from disk to S3 later down the way, thus reducing costs. If this is the long term direction, it would be beneficial to start creating the GeoTiffs as valid COGs right away, then all you have to do when the time comes, it's to move the files.
+
+Given the above, moving to GeoTiff would be beneficial for the processes performance wise, which is one of your pain points no?
+
+For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#HowtogenerateitwithGDAL but also https://gdal.org/drivers/raster/cog.html (only for newer versions of GDAL).
+
+2. Slacked with Michael about TOA/TOD data- we discussed the following: 
+
+    1. creating 4 layers for each TOA/TOD layer is optimal.
+    2. i like TOA227, TOA228, TOD229, TOD230 as naming convention
+    3. current postgres index tables - we need to purge some of these, etc. 
+    4. STORMID, ADV, and SPD custom dimensions - and TIME too since we already have it
+    5. index the fields on postgres tables for better performance - should also do this with our existing tables for better perormance
+
+3. worked on the CLIP tool - there is now 2 comboboxes with dynamically created stores - I can now clip multiple layers with different state boundaries and get good results the majority of the time.  There are still some issues with assertion layer errors and layers being in the stores multiple times. 
