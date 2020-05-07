@@ -8,7 +8,7 @@
 1. worked on new Clip tool - added new combobox and hard coded values - spent a while getting everything to work - but eventually got things clipping by Virginia boundary. 
 2. took a look at Michaels work with the WGS10 - and looked at Andrea's suggestions - need to follow up in the morining. 
 
-**May 5, 2020** 9.5 hrs
+**May 6, 2020** 9.5 hrs
 
 1. responded to Andrea regarding the viability of using geoTiffs vs Grib2 for the imageMosaics - he recommends geoTiff due to 'COGS' and overall speed.  This is all documented in the Sea Island portal and copied here: 
 
@@ -31,3 +31,8 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
     5. index the fields on postgres tables for better performance - should also do this with our existing tables for better perormance
 
 3. worked on the CLIP tool - there is now 2 comboboxes with dynamically created stores - I can now clip multiple layers with different state boundaries and get good results the majority of the time.  There are still some issues with assertion layer errors and layers being in the stores multiple times. 
+
+**May 7, 2020** 8 hrs
+
+1. worked on updating the new NF1 meow geoTiffs.  had an issue with the zip files which slowed me down - eventually unzipped locally and pushed to S3 and EFS.  
+2. have to restart tomcat when switching out/updating the API in core.properties - might need to do this on dev and prd for basin combobox store to update
