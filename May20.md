@@ -36,3 +36,10 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 
 1. worked on updating the new NF1 meow geoTiffs.  had an issue with the zip files which slowed me down - eventually unzipped locally and pushed to S3 and EFS.  
 2. have to restart tomcat when switching out/updating the API in core.properties - might need to do this on dev and prd for basin combobox store to update
+
+**May 8, 2020** 8 hrs
+
+1. Continued on getting the NF1 basins in the slosh explorer. updated webclient and server with new code and created pull requests. 
+2. updated locations table and basins_clipped and other necessary configs to get everything working correctly in dev
+3. fixed bug with Surge Flags Karen noticed when doing QC - redundant fire event found which had accidentally been uncommented 
+4. staged everything so that update in prd will be quick and easy (hopefully)
