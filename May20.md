@@ -43,3 +43,10 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 2. updated locations table and basins_clipped and other necessary configs to get everything working correctly in dev
 3. fixed bug with Surge Flags Karen noticed when doing QC - redundant fire event found which had accidentally been uncommented 
 4. staged everything so that update in prd will be quick and easy (hopefully)
+5. debugged PAR issue with update button on Surge Explorer
+
+**May 11, 2020** 8 hrs
+
+1. finished all NF1 slosh data related updates. 
+2. fixed bug with par button not enabling the update button on click 
+3. started working on CQL filter for WMS get info request - having issues creating the request -  not getting any data back. 
