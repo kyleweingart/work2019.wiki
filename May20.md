@@ -50,3 +50,9 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 1. finished all NF1 slosh data related updates. 
 2. fixed bug with par button not enabling the update button on click 
 3. started working on CQL filter for WMS get info request - having issues creating the request -  not getting any data back. 
+
+**May 11, 2020** 8 hrs
+
+1. spent a few hours in the morning looking over Bacon's TOA data that is published in dev geoserver.  created a new branch to use that data for the wind timing flags.  Gave Michael a few of my observations.  He is going to blow away the layers and data stores we have now and do a new round of layers with just Dorian and Florence- Fix the TOD name, get the NoData value right, no time dimension, and do the new projection 3857. 
+2. answered GeoSolutions questions regarding return format of WPS
+3. started working on clip layer tool again - added functions and spendt time trying to clear value in combobox
