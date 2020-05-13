@@ -51,8 +51,14 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 2. fixed bug with par button not enabling the update button on click 
 3. started working on CQL filter for WMS get info request - having issues creating the request -  not getting any data back. 
 
-**May 11, 2020** 8 hrs
+**May 12, 2020** 8 hrs
+
 
 1. spent a few hours in the morning looking over Bacon's TOA data that is published in dev geoserver.  created a new branch to use that data for the wind timing flags.  Gave Michael a few of my observations.  He is going to blow away the layers and data stores we have now and do a new round of layers with just Dorian and Florence- Fix the TOD name, get the NoData value right, no time dimension, and do the new projection 3857. 
 2. answered GeoSolutions questions regarding return format of WPS
 3. started working on clip layer tool again - added functions and spendt time trying to clear value in combobox
+
+**May 13, 2020** 8 hrs
+
+1. pushed my new clipbutton iweb modules changes to my dev environment following process outlined by Patrick in slack. 
+2. worked on clip button - updated when store is loaded - it is now loaded when the trigger button is clicked(downward button on combobox). This makes it harder to add the same layer multiple times- I also created logic to clear the default value from the box after it is selected and when the window is closed. These changes should make it much more difficult to run into the issues with multiple versions of the same layer being created. 
