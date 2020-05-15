@@ -60,7 +60,6 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 
 **May 13, 2020** 8 hrs
 
-
 1. pushed my new clipbutton iweb modules changes to my dev environment following process outlined by Patrick in slack. 
 2. worked on clip button - updated when store is loaded - it is now loaded when the trigger button is clicked(downward button on combobox). This makes it harder to add the same layer multiple times- I also created logic to clear the default value from the box after it is selected and when the window is closed. These changes should make it much more difficult to run into the issues with multiple versions of the same layer being created. 
 
@@ -68,3 +67,9 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 
 1. spent the morning taking care of all the issues that were assigned to me yesterday.  I changed the excessive rainfall colors, created a tooltip for the par button, and put the new slosh data in the library. 
 2. worked on clip layer tool - started adding a checkbox to use base layer location - but this might prove difficult as most of the code for that is in webclient.  Is it possible to move some logic to the webclient to get base location information?  I'm currently not 100% sure about this- need to discuss with another developer and/or explore webclient to see if anything similar has been attempted or done. 
+
+**May 15, 2020** 8 hrs
+
+1. worked on the timing report at single location
+2. refactored the code to use WMS GetInfo Requests with the new data format instead of the WPS
+3. main concerns at this point are the Wind Probs - we need that data in the new format for me to test with. It might be possible to just return the highest time value possibly?
