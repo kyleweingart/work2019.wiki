@@ -73,3 +73,9 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 1. worked on the timing report at single location
 2. refactored the code to use WMS GetInfo Requests with the new data format instead of the WPS
 3. main concerns at this point are the Wind Probs - we need that data in the new format for me to test with. It might be possible to just return the highest time value possibly?
+
+**May 18, 2020** 10 hrs 
+
+1. meeting with GeoSolutions to go over WSP work, vanilla GeoServer build, etc. 
+2. reworked timing flags to use CQL_FILTER instead of Dimensions - redid attribute indexes, etc. 
+3. refactored Timing Report to work with the new data - added error handling, etc. 
