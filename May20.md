@@ -79,3 +79,8 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 1. meeting with GeoSolutions to go over WSP work, vanilla GeoServer build, etc. 
 2. reworked timing flags to use CQL_FILTER instead of Dimensions - redid attribute indexes, etc. 
 3. refactored Timing Report to work with the new data - added error handling, etc. 
+
+**May 19, 2020** 8 hrs 
+
+1. started exploring WMS Get Info requests with the wind speed probability data using cql filter to get time granules out at 120 hours, also figured out you could use the time dimension (if it is available) to get the largest value returned.  There are serveral out of the box options that do not require using the custom WPS processes. 
+2. pushed new build to my dev env with changes from timing flags and toa single locaiton report - the merge left a few relics which caused my build to fail - i had to manually click on each change and stage within visual studio code
