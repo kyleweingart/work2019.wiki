@@ -84,3 +84,9 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 
 1. started exploring WMS Get Info requests with the wind speed probability data using cql filter to get time granules out at 120 hours, also figured out you could use the time dimension (if it is available) to get the largest value returned.  There are serveral out of the box options that do not require using the custom WPS processes. 
 2. pushed new build to my dev env with changes from timing flags and toa single locaiton report - the merge left a few relics which caused my build to fail - i had to manually click on each change and stage within visual studio code
+
+**May 20, 2020** 8 hrs 
+
+1. answered a few questions regarding TOA and WSP image mosaic dimension, etc. 
+2. reordered toolbar and map tool buttons
+3. updated some of the logic in the text viewer - disabling buttons depending on storm, handling intermediate advisories, etc. 
