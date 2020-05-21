@@ -90,3 +90,10 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 1. answered a few questions regarding TOA and WSP image mosaic dimension, etc. 
 2. reordered toolbar and map tool buttons
 3. updated some of the logic in the text viewer - disabling buttons depending on storm, handling intermediate advisories, etc. 
+
+**May 21, 2020** 8 hrs 
+
+1. cleaned up desk, etc and wrote new status to do list on outstanding projects/tasks and where they stand. 
+2. chatted with Michael about WSP cum and incremental values and best way to create image mosaic dimensions
+3. finished text viewer and then worked on new task to update the forecast advisory template for a new dataset
+
