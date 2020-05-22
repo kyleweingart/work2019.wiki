@@ -97,3 +97,6 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 2. chatted with Michael about WSP cum and incremental values and best way to create image mosaic dimensions
 3. finished text viewer and then worked on new task to update the forecast advisory template for a new dataset
 
+**May 22, 2020** 6 hrs 
+
+1. Started/finished two issues that were assigned to me. First i finished the text viewer template issue.  I used a prexisting function to get the hour forecast and used that to control the logic. Then I worked on the intermediate advisories for the storm stats report. I just needed to add an if statement to handle intermediate advisories and update an existing function to handle the new hour offset. 
