@@ -100,3 +100,8 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 **May 22, 2020** 6 hrs 
 
 1. Started/finished two issues that were assigned to me. First i finished the text viewer template issue.  I used a prexisting function to get the hour forecast and used that to control the logic. Then I worked on the intermediate advisories for the storm stats report. I just needed to add an if statement to handle intermediate advisories and update an existing function to handle the new hour offset. 
+
+**May 26, 2020** 7 hrs 
+
+1. Answered some questions for Andrea @geosolutions regarding some test TOA/TOD requests and null data values, etc. 
+2. Worked on two additional issues that were assigned to me - reorder of buttons and storm stats reports. 
