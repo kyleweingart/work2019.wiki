@@ -107,8 +107,13 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 1. Answered some questions for Andrea @geosolutions regarding some test TOA/TOD requests and null data values, etc. 
 2. Worked on two additional issues that were assigned to me - reorder of buttons and storm stats reports. 
 
-**May 26, 2020** 9 hrs 
+**May 27, 2020** 9 hrs 
 
 1. Answered more questions from Andrea regarding current status of the work and reviewed some of what has been done so far regarding the new WPS requests
 2. Looked at Michaels new cumulative WSP layers in geoserver.
 3. Redid the wind timing report to use Michaels new data for the WSP. 
+
+**May 27, 2020** 7.5 hrs
+
+1. Built the new .jar files for the updated WPS processes and pushed them all to all our geoserver dev machines and rebooted tomcat.
+2. Started experimenting with the new WPS processes. Seems like there are going to be some issues. Returns are highly erratic and data seems to be missing sometimes.  
