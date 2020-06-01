@@ -113,7 +113,12 @@ For COG generation, see https://trac.osgeo.org/gdal/wiki/CloudOptimizedGeoTIFF#H
 2. Looked at Michaels new cumulative WSP layers in geoserver.
 3. Redid the wind timing report to use Michaels new data for the WSP. 
 
-**May 27, 2020** 7.5 hrs
+**May 28, 2020** 8.5 hrs
 
 1. Built the new .jar files for the updated WPS processes and pushed them all to all our geoserver dev machines and rebooted tomcat.
 2. Started experimenting with the new WPS processes. Seems like there are going to be some issues. Returns are highly erratic and data seems to be missing sometimes.  
+
+**May 29, 2020** 8 hrs
+
+1. meeting with Sea Island team to discuss work schedules, etc. 
+2. worked with Michael to import new TOA/TOD layers with new no data values - we ran into issues when trying to do this with the new WPS process jar. Once we backed out everything worked well again. 
