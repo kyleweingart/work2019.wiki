@@ -1,6 +1,12 @@
-**June 12, 2020**
+**June 1, 2020** 8hrs
 
 1. Created index for new TOA/TOD layers and WSP layers. 
 2. researched what jars we replaced with the wsp processes in october
 3. gave andrea our geoserver.war build - boundless version and all the prexisting jars we used as part of the wps build
 4. listened to webinar about the past, present and future of the hurrevac
+
+**June 3, 2020**
+
+1. worked with Patrick to remove grib2 extension - removed all affiliated jars from each geoserver instance- once doing this the geosolutions wps processes worked more or less as expected. 
+2. began refactoring the multiple location wind arrival report with the new WPS process
+3. updated Andrea about ongoing work status
