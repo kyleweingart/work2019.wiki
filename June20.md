@@ -10,3 +10,7 @@
 1. worked with Patrick to remove grib2 extension - removed all affiliated jars from each geoserver instance- once doing this the geosolutions wps processes worked more or less as expected. 
 2. began refactoring the multiple location wind arrival report with the new WPS process
 3. updated Andrea about ongoing work status
+
+**June 4, 2020**
+
+1. continued refactoring the multiple location wind arrival report.  This including updating county500k to include a title attribute, and updating the logic to use the new wps process and return data format. 
