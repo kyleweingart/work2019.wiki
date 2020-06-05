@@ -5,12 +5,16 @@
 3. gave andrea our geoserver.war build - boundless version and all the prexisting jars we used as part of the wps build
 4. listened to webinar about the past, present and future of the hurrevac
 
-**June 3, 2020**
+**June 3, 2020** 10hrs 
 
 1. worked with Patrick to remove grib2 extension - removed all affiliated jars from each geoserver instance- once doing this the geosolutions wps processes worked more or less as expected. 
 2. began refactoring the multiple location wind arrival report with the new WPS process
 3. updated Andrea about ongoing work status
 
-**June 4, 2020**
+**June 4, 2020** 8.5hrs
 
 1. continued refactoring the multiple location wind arrival report.  This including updating county500k to include a title attribute, and updating the logic to use the new wps process and return data format. 
+
+**June 5, 2020** 7hrs
+
+1. refactor multiple location wind arrival report - started working on POI - everything is working well.  There are still some bugs/logic fixes to do and some more testing.  Also some of the styling shows up on my local environment but not my dev environment. 
