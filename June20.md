@@ -18,3 +18,11 @@
 **June 5, 2020** 7hrs
 
 1. refactor multiple location wind arrival report - started working on POI - everything is working well.  There are still some bugs/logic fixes to do and some more testing.  Also some of the styling shows up on my local environment but not my dev environment. 
+
+
+**June 8, 2020** 8hrs
+
+1. submitted pull requests for both WMS Get Info examples of wind timing flags and single location reports using the new image mosaic toa/tod data. 
+2. had to pull/merge lastest master-Dev which caused some issues - had to restart my dev webserver webpack. 
+3. back and forth with Andrea about new WPS build, etc. 
+4. organize
