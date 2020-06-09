@@ -26,3 +26,10 @@
 2. had to pull/merge lastest master-Dev which caused some issues - had to restart my dev webserver webpack. 
 3. back and forth with Andrea about new WPS build, etc. 
 4. organize
+
+**June 9, 2020** 8hrs
+
+1. Reorg of remote branches, etc. 
+2. Started Refactoring Timing TOA/TOD report to use WPS 
+3. Created table of all the reports and where we are with them. 
+4. work with Andrea - deployed new WPS jar to DEV
