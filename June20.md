@@ -34,9 +34,14 @@
 3. Created table of all the reports and where we are with them. 
 4. work with Andrea - deployed new WPS jar to DEV
 
-**June 9, 2020** 8hrs
+**June 10, 2020** 9hrs
 
 1. Finished refactoring the Timing TOA/TOD report to use WPS.  Needed to use Object.keys.sort() to get keys in the order I needed for the correct insertion into the table. 
 2. Fixed some small issues with Timing Flag
 3. Troubleshooting - Prod geoserver was running slow because Michael was deleting stores 
 4. Created indexes on new tables TOA/TOD Michael harvested in PRD. 
+
+**June 11, 2020** 9hrs
+
+1. Refactoring the surge viewer - switched everything from callbacks to promises. 
+2. Updated error text when surge viewer is used on leveed area. 
