@@ -33,3 +33,10 @@
 2. Started Refactoring Timing TOA/TOD report to use WPS 
 3. Created table of all the reports and where we are with them. 
 4. work with Andrea - deployed new WPS jar to DEV
+
+**June 9, 2020** 8hrs
+
+1. Finished refactoring the Timing TOA/TOD report to use WPS.  Needed to use Object.keys.sort() to get keys in the order I needed for the correct insertion into the table. 
+2. Fixed some small issues with Timing Flag
+3. Troubleshooting - Prod geoserver was running slow because Michael was deleting stores 
+4. Created indexes on new tables TOA/TOD Michael harvested in PRD. 
