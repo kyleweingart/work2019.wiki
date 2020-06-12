@@ -45,3 +45,10 @@
 
 1. Refactoring the surge viewer - switched everything from callbacks to promises. 
 2. Updated error text when surge viewer is used on leveed area. 
+
+**June 12, 2020** 5hrs
+
+1. Finished surge viewer - updated levee error message. 
+2. Created 25 mile option for range markers.
+3. Closed some issues/organized.
+4. Net Ninja modern js class. 
