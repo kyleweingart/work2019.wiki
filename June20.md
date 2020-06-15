@@ -52,3 +52,9 @@
 2. Created 25 mile option for range markers.
 3. Closed some issues/organized.
 4. Net Ninja modern js class. 
+
+**June 15, 2020** 9 hrs
+
+1. Troubleshooting issue with surge viewer - ended up being an issue with the geoserver gluster mount on geo1 and geo2 in prd. Unmounting and mounting fixed the issue. 
+2. Got shapefiles for NC evaczone updates from NC state. 
+3. Started updating the nc evac zones. 
