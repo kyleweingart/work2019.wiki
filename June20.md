@@ -58,3 +58,9 @@
 1. Troubleshooting issue with surge viewer - ended up being an issue with the geoserver gluster mount on geo1 and geo2 in prd. Unmounting and mounting fixed the issue. 
 2. Got shapefiles for NC evaczone updates from NC state. 
 3. Started updating the nc evac zones. 
+
+**June 16, 2020** 9.5 hrs
+
+1. Finished pushing NC evaczones to dev and prd. 
+2. Build new jar for WPS - this one has the group by and some other enhancements
+3. Tested new jars - wrote back to Andrea, contacted Nathan,etc. - still some work to do here with different formats, etc.
