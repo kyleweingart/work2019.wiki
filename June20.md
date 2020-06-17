@@ -64,3 +64,9 @@
 1. Finished pushing NC evaczones to dev and prd. 
 2. Build new jar for WPS - this one has the group by and some other enhancements
 3. Tested new jars - wrote back to Andrea, contacted Nathan,etc. - still some work to do here with different formats, etc.
+
+**June 17, 2020** 8 hrs
+
+1. Experimented with new data format groups feature - created new requests with different group dimensions, etc. 
+2. Started implementing the new WPS into the Multiple Location Wind Arrival Report
+3. Geoserver Dev blew up - issue with having all the data on gluster file system
