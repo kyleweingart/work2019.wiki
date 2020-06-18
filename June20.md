@@ -70,3 +70,10 @@
 1. Experimented with new data format groups feature - created new requests with different group dimensions, etc. 
 2. Started implementing the new WPS into the Multiple Location Wind Arrival Report
 3. Geoserver Dev blew up - issue with having all the data on gluster file system
+
+**June 18, 2020** 8 hrs
+
+1. Finished (mostly) implementing the new WPS Wind Arrival Report - updated the requests for POI and  County. 
+2. Talked to Michael about the wind speed probs ref time issue - not in UTC. 
+3. pushed changes to my dev instance - still need to do some testing, etc. 
+
