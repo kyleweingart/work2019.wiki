@@ -77,3 +77,7 @@
 2. Talked to Michael about the wind speed probs ref time issue - not in UTC. 
 3. pushed changes to my dev instance - still need to do some testing, etc. 
 
+**June 19, 2020** 8 hrs
+
+1. Worked on debugging the POI in the multiple locaation wind probs report. 
+2. changed order of reports in report dropdown
