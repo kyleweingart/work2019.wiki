@@ -83,6 +83,12 @@
 2. changed order of reports in report dropdown
 3. refactored single location timing report to get rid of wind probs, fixed majority of POI issues, n/a, etc. 
 
-**June 20, 2020** 1.5 hrs
+**June 20, 2020** 3 hrs
 
 1. Resolve conflicts with Nathan's changes - lots of changes with different reports, etc. 
+
+**June 22, 2020** 8 hrs 
+
+1. Updated evac zone colors for Virginia. 
+2. Updated tab report names. 
+3. Watched webinar. 
