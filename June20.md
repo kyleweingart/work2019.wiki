@@ -98,3 +98,9 @@
 1. Built new WPS jar and tested in dev - works great, much faster reports. 
 2. Deleted some old branches and organized - what is the state of everything i have been working on, etc. 
 3. Webinar moderation
+
+**June 24, 2020** 6 hrs 
+
+1. Mutliple Layer WMS Get Info with OL - key is to add a feature count param.  Without this it will only return 1 feature.  
+2. issue with kml for dolly adv 7.
+3. webinar 
