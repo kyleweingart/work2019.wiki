@@ -92,3 +92,9 @@
 1. Updated evac zone colors for Virginia. 
 2. Updated tab report names. 
 3. Watched webinar. 
+
+**June 23, 2020** 8 hrs 
+
+1. Built new WPS jar and tested in dev - works great, much faster reports. 
+2. Deleted some old branches and organized - what is the state of everything i have been working on, etc. 
+3. Webinar moderation
