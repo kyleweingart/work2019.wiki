@@ -99,8 +99,22 @@
 2. Deleted some old branches and organized - what is the state of everything i have been working on, etc. 
 3. Webinar moderation
 
-**June 24, 2020** 6 hrs 
+**June 24, 2020** 8 hrs 
 
 1. Mutliple Layer WMS Get Info with OL - key is to add a feature count param.  Without this it will only return 1 feature.  
 2. issue with kml for dolly adv 7.
 3. webinar 
+4. fixed issue with surge viewer - constants directions got overwritten in a merge. 
+
+**June 25, 2020** 6 hrs 
+
+1. Made an open layers example with the multiple layer WMS GetInfo request
+2. Webinar monitor
+
+**June 26, 2020** 4 hrs 
+
+1. pushed all the wind speed prob data and cells back and pushed to my dev instance
+2. updated the time offset params
+3. made to do list, etc for Monday. 
+
+
