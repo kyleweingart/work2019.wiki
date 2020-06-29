@@ -113,8 +113,13 @@
 
 **June 26, 2020** 4 hrs 
 
+
 1. pushed all the wind speed prob data and cells back and pushed to my dev instance
 2. updated the time offset params
 3. made to do list, etc for Monday. 
 
+**June 29, 2020** 8 hrs 
+
+1. Researched vector tiles and the mapbox gl js library.  
+2. Updated reports to have filters for WPS values less than 5%. 
 
