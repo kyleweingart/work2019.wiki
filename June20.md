@@ -123,3 +123,9 @@
 1. Researched vector tiles and the mapbox gl js library.  
 2. Updated reports to have filters for WPS values less than 5%. 
 
+**June 30, 2020** 8 hrs 
+
+1. Went thru old issues and closed a few. 
+2. Pull request for all the WPS changes - readd of all the values, etc. 
+
+
