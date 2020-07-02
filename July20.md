@@ -1,5 +1,12 @@
-**July 1, 2020** 6.5 hrs 
+**July 1, 2020** 9 hrs 
 
 1. switched WMS in Resources tab to use geowebcache url. 
 2. meeting with Karen about upcoming work, state of the Geosolutions work, etc. 
-3. troubleshooting the timing grid
+3. troubleshooting the timing grid- might not make sense to have this anymore
+
+**July 2, 2020** 9 hrs 
+
+1. worked on QC for differences in the probabilistic timing report and the old report.  
+2. built out a function to test the number of results of each report for comparison
+3. added WMS get Map to see visualization of the underlying data
+4. still lots of investigating to do - but is seems the visualization and the getInfo results are slightly different. 
