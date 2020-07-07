@@ -13,4 +13,8 @@
 
 **July 6, 2020** 8.5 hrs 
 
-1. worked on new report for single location wind timing.  Created new view and controllers, click events, and event listeners. Spent most of the day getting click event on grid to fire the creation of a new report and handle the report configs(title, text, etc.).  
+1. worked on new report for single location wind timing.  Created new view and controllers, click events, and event listeners. Spent most of the day getting click event on grid to fire the creation of a new report and handle the report configs(title, text, etc.). 
+
+**July 6, 2020** 8.5 hrs 
+
+1. continued working on single location wind timing report.  Created new WPS request with county filter and worked on format for return data.  Still need to add POI and massage out the format. Also need to look at some of Nathan's work and get this flushed out more. 
