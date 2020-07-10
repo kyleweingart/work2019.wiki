@@ -19,8 +19,17 @@
 
 1. continued working on single location wind timing report.  Created new WPS request with county filter and worked on format for return data.  Still need to add POI and massage out the format. Also need to look at some of Nathan's work and get this flushed out more.
 
-**July 8, 2020** 8.5 hrs 
+**July 8, 2020** 8 hrs 
 
 1. hotfix for the wsp_cumulative_2019 issue i discovered in the wind arrival report. 
 
 2. single location wind timing report - added deterministic data request for counties, cleaned up the data format. 
+
+**July 9, 2020** 10 hrs 
+
+1. meeting with Sea Island to go over the processing of Nathans evac scenarios, etc. 
+2. Single Location Report - cleaned up code and made all the functions dynamic so they can handle both county and poi data. formatted the data so minimal changes need to be made to the report structure(reusing the same report as the toa single location report)
+
+**July 10, 2020** 5 hrs 
+
+1. Single Location Report - refactored dataFormat function to handle request results more efficiently and sort results so they would be ingested properly into the store for the report. This report is now working for both points and county - still needs some QC checking and a few code changes for increased performance and readability. 
