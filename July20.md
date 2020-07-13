@@ -33,3 +33,8 @@
 **July 10, 2020** 5 hrs 
 
 1. Single Location Report - refactored dataFormat function to handle request results more efficiently and sort results so they would be ingested properly into the store for the report. This report is now working for both points and county - still needs some QC checking and a few code changes for increased performance and readability. 
+
+**July 13, 2020** 8 hrs 
+
+1. Created Pull Request for Single Location Report - added tooltip and hyperlink to cell renderer. Also, fixed the issue with the filter returning no data when the Wind Speed Probablity data was not available
+2. Started looking into some potential data issues.  Seems like I am getting different values when running the probabilistic wind timing report vs the detailed report - this does not make sense.  I was hoping I might have mixed up some statistical min and max values but that does not seem to be the case.  I need to look into this more tomorrow and perhaps send GeoSolutions a note. 
