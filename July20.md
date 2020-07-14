@@ -37,4 +37,10 @@
 **July 13, 2020** 8 hrs 
 
 1. Created Pull Request for Single Location Report - added tooltip and hyperlink to cell renderer. Also, fixed the issue with the filter returning no data when the Wind Speed Probablity data was not available
-2. Started looking into some potential data issues.  Seems like I am getting different values when running the probabilistic wind timing report vs the detailed report - this does not make sense.  I was hoping I might have mixed up some statistical min and max values but that does not seem to be the case.  I need to look into this more tomorrow and perhaps send GeoSolutions a note. 
+2. Started looking into some potential data issues.  Seems like I am getting different values when running the probabilistic wind timing report vs the detailed report - this does not make sense.  I was hoping I might have mixed up some statistical min and max values but that does not seem to be the case.  I need to look into this more tomorrow and perhaps send GeoSolutions a note.
+
+**July 14, 2020** 8.5 hrs 
+
+1. Worked on issue with intermediate advisory for Fay - switched all determinisntic requests to use intermediate advisories
+2. Fixed dateTime for intermediate requests in Detailed Timing report.
+3. Started looking at the ST_ABBR + FIPS - made changes in databases and to geoservers - Va. Beach FIPS is not correct?
