@@ -41,6 +41,17 @@
 
 **July 14, 2020** 8.5 hrs 
 
-1. Worked on issue with intermediate advisory for Fay - switched all determinisntic requests to use intermediate advisories
+1. Worked on issue with intermediate advisory for Fay - switched all deterministic requests to use intermediate advisories
 2. Fixed dateTime for intermediate requests in Detailed Timing report.
 3. Started looking at the ST_ABBR + FIPS - made changes in databases and to geoservers - Va. Beach FIPS is not correct?
+
+**July 15, 2020** 8 hrs 
+
+1. Worked on changes to databases and investigated diffences between FIPS for Va municipalities stored in Hurrevac vs in our County_500k data.  FIPS codes
+in our county data should be the ones used.  
+2. Started updating Natan's UserEvacTimingScenarios report to use the new stcofips column instead of the location. 
+
+**July 15, 2020** 8 hrs 
+1. Updated all the CTZ files and the county_txt file to reflect changes to the FIPS codes in the Virginia municipalites. 
+2. Also updated NYC Metro so all boroughs have the same stcofips code. 
+3. Finished updating UserEvacTimingScenarios report to use updated stcofips col and handle NYC metro. Also did some debugging, etc. 
