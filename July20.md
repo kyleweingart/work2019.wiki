@@ -61,3 +61,8 @@ in our county data should be the ones used.
 1. Fixed title issue for POI in detailed timing report
 2. Created pull request for new user evac timing report that uses stcofips for WPS request
 3. Responded to GeoSolutions regarding data inconsisitency 
+
+**July 20, 2020** 8 hrs 
+
+1. Investigated to see if i could change other reports to use stcofips instead of title.  Unfortunatly the current logic in those reports needs the title return value to create the county name and state name columns in the report.  I would need to  have a lookup table with those stcofips codes mapped to the county and state or we would need to modify WPS to return more than just the the feature attribute that groups the values. (so i could still get title attribute) 
+2. Did some QC on the Probabilities Report vs the Wind Probs report.  The two reports both use different data sources(vector vs raster) that have been transformed from the grib2. Seems like this is the primary inconsistency between the reports. 
