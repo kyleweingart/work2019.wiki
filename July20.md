@@ -66,3 +66,9 @@ in our county data should be the ones used.
 
 1. Investigated to see if i could change other reports to use stcofips instead of title.  Unfortunatly the current logic in those reports needs the title return value to create the county name and state name columns in the report.  I would need to  have a lookup table with those stcofips codes mapped to the county and state or we would need to modify WPS to return more than just the the feature attribute that groups the values. (so i could still get title attribute) 
 2. Did some QC on the Probabilities Report vs the Wind Probs report.  The two reports both use different data sources(vector vs raster) that have been transformed from the grib2. Seems like this is the primary inconsistency between the reports. 
+
+**July 21, 2020** 9.5 hrs
+
+1. More QC on the Probs reports - assinged GeoSolutions with issue of when it seems like the counties are getting missed by the HVX WPS request. 
+2. Created new test project to compare different layers of the wind probs - i manually grabbed a layer from the nhc website for the wsp_probs for Dorian adv 32 - just grabbed the 120 hour message for 34kt windspeeds.  On first glance it seems that the two layers are slightly offset from one another.  
+3. Research on how to create a grid from the rasters using WCS or WPS, etc. 
