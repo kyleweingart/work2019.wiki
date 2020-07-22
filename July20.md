@@ -72,3 +72,9 @@ in our county data should be the ones used.
 1. More QC on the Probs reports - assinged GeoSolutions with issue of when it seems like the counties are getting missed by the HVX WPS request. 
 2. Created new test project to compare different layers of the wind probs - i manually grabbed a layer from the nhc website for the wsp_probs for Dorian adv 32 - just grabbed the 120 hour message for 34kt windspeeds.  On first glance it seems that the two layers are slightly offset from one another.  
 3. Research on how to create a grid from the rasters using WCS or WPS, etc. 
+
+**July 22, 2020** 7 hours
+
+1. Replaced and tested new jt-zonal-1.1.7.sis-fix.jar. This corrects the issue with filtered reports returning different results than unfiltered results. 
+2. Helped Michael run the toa and wsp scripts to get the latest and greatest advisories that were not getting downloaded properly. 
+3. More QC work - attempts to get new grid layer for newly warped geotiff files for wind timing. 
