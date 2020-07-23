@@ -78,3 +78,10 @@ in our county data should be the ones used.
 1. Replaced and tested new jt-zonal-1.1.7.sis-fix.jar. This corrects the issue with filtered reports returning different results than unfiltered results. 
 2. Helped Michael run the toa and wsp scripts to get the latest and greatest advisories that were not getting downloaded properly. 
 3. More QC work - attempts to get new grid layer for newly warped geotiff files for wind timing. 
+
+**July 23, 2020** 8 hours
+
+1. Replaced new hvx-wps jar in Dev.  This jar fixes the missing counties issue in the probabilities report (King William, VA King and Queen, VA)- need to push to PRD. 
+2. Quick fix to Make the Right Click context menu button for the Wind Timing Report always enabled.  
+3. Quick Fix the distance error created by the clearance times report for intermediate advisories. 
+4. Updated the wind timing report - created pull request with WMS call instead of WFS request - added new data to Dev Geoserver, etc.  I still need to push to PRD - requires a few config changes to data, etc. 
