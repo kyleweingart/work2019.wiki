@@ -85,3 +85,7 @@ in our county data should be the ones used.
 2. Quick fix to Make the Right Click context menu button for the Wind Timing Report always enabled.  
 3. Quick Fix the distance error created by the clearance times report for intermediate advisories. 
 4. Updated the wind timing report - created pull request with WMS call instead of WFS request - added new data to Dev Geoserver, etc.  I still need to push to PRD - requires a few config changes to data, etc. 
+
+**July 23, 2020** 6 hours
+
+1. Started the udemy python course - did a few modules, etc. 
