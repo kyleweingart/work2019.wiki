@@ -86,6 +86,11 @@ in our county data should be the ones used.
 3. Quick Fix the distance error created by the clearance times report for intermediate advisories. 
 4. Updated the wind timing report - created pull request with WMS call instead of WFS request - added new data to Dev Geoserver, etc.  I still need to push to PRD - requires a few config changes to data, etc. 
 
-**July 23, 2020** 6 hours
+**July 24, 2020** 6 hours
 
 1. Started the udemy python course - did a few modules, etc. 
+
+**July 26, 2020** 2 hours
+
+1. Started working on hotfix for hawaii international date line issue
+2. looked at emailed example of Wind Timing data results that seemed to be slightly incorrect
