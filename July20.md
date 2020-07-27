@@ -94,3 +94,9 @@ in our county data should be the ones used.
 
 1. Started working on hotfix for hawaii international date line issue
 2. looked at emailed example of Wind Timing data results that seemed to be slightly incorrect
+
+**July 27, 2020** 10 hours
+
+1. worked on fixes to zoom to function when a storm crosses the international date line
+2. issue with Douglas 22 after my initial fix - troubleshooting and trying to understand what the problem is
+3. issues with the new mapbox vector tiles - webGL was not enabled by default in chrome- this is also creating issues with other users 
