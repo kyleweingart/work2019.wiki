@@ -100,3 +100,9 @@ in our county data should be the ones used.
 1. worked on fixes to zoom to function when a storm crosses the international date line
 2. issue with Douglas 22 after my initial fix - troubleshooting and trying to understand what the problem is
 3. issues with the new mapbox vector tiles - webGL was not enabled by default in chrome- this is also creating issues with other users 
+
+**July 28, 2020** 8 hours
+
+1. 2 pull request to hotfix the issues with Douglas - zoom/pan when storm track crosses the international date line and fix toa/tod reports when range of click event coordinate is outside of -180 to 180 
+2. some QC work with the Timing Grids - noticing that the symbology,etc is not lining up with the returned values. 
+3. timing grids added to dev and prd. 
