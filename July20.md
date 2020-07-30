@@ -110,3 +110,10 @@ in our county data should be the ones used.
 **July 29, 2020** 6 hours
 
 1. Updated Virginia Evac Zones, etc. 
+
+**July 30, 2020** 8 hours
+
+1. Review of Robin's code to interpolate a line between forecast points
+2. Troubleshooting with Patrick to figure out why report requests were stalling in PRD. They eventually started working again but both probabilistic and timing reports were very tempermental.  
+3. Hotfix with spelling discrepancy for counties in CountyEdges.  Quick fix to stop report from failing if there was no county edge data returned. 
+4. Send message to GeoSolutions about the issue with WMS and WMSGetInfo not quite lining up as expected. 
