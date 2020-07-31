@@ -117,3 +117,10 @@ in our county data should be the ones used.
 2. Troubleshooting with Patrick to figure out why report requests were stalling in PRD. They eventually started working again but both probabilistic and timing reports were very tempermental.  
 3. Hotfix with spelling discrepancy for counties in CountyEdges.  Quick fix to stop report from failing if there was no county edge data returned. 
 4. Send message to GeoSolutions about the issue with WMS and WMSGetInfo not quite lining up as expected. 
+
+**July 31, 2020** 8 hours
+
+1. Hotfix for issue with context menu not showing when button is clicked (bug was introduced with update to code to fix toa/tod report for range outside of -180 to 180)
+2. Responds to emails regarding WSP data - Matthew Green.  Did some research regarding this and found some potential bugs. 
+3. Wrote to geosolutions regarding the bugs - seem WMS GetInfo and HvxValueAtPoint reports are returning different results when they should be the same. 
+4. General monitoring of reports, etc. as Tropical Storm Isaih is headed towards east coast. 
