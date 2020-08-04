@@ -38,3 +38,7 @@
 
 [June](https://github.com/kyleweingart/work2019/wiki/June20)
 
+[July](https://github.com/kyleweingart/work2019/wiki/July20)
+
+[August](https://github.com/kyleweingart/work2019/wiki/August20)
+
