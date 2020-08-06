@@ -8,3 +8,8 @@
 
 1. Fix to the tutorial - updated all references to clearance time button to evacuation scenarios, updated logic, text etc. 
 2. Started push of new wps.jar to DEV
+
+**August 5, 2020** 7 hours
+
+1. Fixed issue with the single wind prob report not getting exported correctly.  I needet to update the field store names to not start with a numeral.  For example '34kt' was updated to 'TS'.  
+2. Removed infrastructure folder from Conditions tab - also got rid of all layers that are no longer referenced in the TOC
