@@ -18,3 +18,7 @@
 
 1. Replaced new .jar provided from GeoSolutions to fix issue with WPS HvxMaxValueAtPoint and WMS GetInfo returning different results.  Both results are now the same as expected. 
 2. Did some research/wrote a doc/emailed Karen regarding the cumulative vs incremental vs individual WSP, the differences between each, and which ones should be used in different reports. 
+
+**August 7, 2020** 8 hours
+
+1. Spent majority of day attempting to refactor the click listener event for the layers in the resources tab (e.g. evacuation zones,etc.).  This was more difficult than anticipated.  Adding the interaction open layers event to the code in iweb modules did not work as expected.  I got a click event to work just fine...
