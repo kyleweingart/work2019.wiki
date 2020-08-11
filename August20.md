@@ -22,3 +22,13 @@
 **August 7, 2020** 8 hours
 
 1. Spent majority of day attempting to refactor the click listener event for the layers in the resources tab (e.g. evacuation zones,etc.).  This was more difficult than anticipated.  Adding the interaction open layers event to the code in iweb modules did not work as expected.  I got a click event to work just fine...
+
+**August 10, 2020** 8 hours
+
+1. Looked at new evac zones for the Houston/Galveston area.  
+2. Checked out tiff that was not loading properly in geotiff exporter. 
+
+**August 11, 2020** 9.5 hours
+
+1. Updating Evac Zones for Galveston and Houston Tx. Had some issues with the geometry and the fact that the data was not meant to be divided into counties.  Ended up having new layer be added to the checkbox for all the affected counties.  Spent end of day working on some PostGIS geomerty issues. Seems like the dimensions from the original shapefile are not playing nicely with some of the scripts.  ST_MakeValid function was initially not working - finally worked when i forced it to be 4D.  Still some work to do on this. 
+
