@@ -32,7 +32,12 @@
 
 1. Updating Evac Zones for Galveston and Houston Tx. Had some issues with the geometry and the fact that the data was not meant to be divided into counties.  Ended up having new layer be added to the checkbox for all the affected counties.  Spent end of day working on some PostGIS geomerty issues. Seems like the dimensions from the original shapefile are not playing nicely with some of the scripts.  ST_MakeValid function was initially not working - finally worked when i forced it to be 4D.  Still some work to do on this. 
 
-**August 12, 2020** 9.5 hours
+**August 12, 2020** 8 hours
 
 1. Finished loading the new evac zones for Greater Houston area. 
 2. Added new surge breakpoint layers - created SLDs with different symbology/labels for different zoom levels,etc. 
+
+**August 13, 2020** 8 hours
+
+1. hotfix to the Turf.js - change Turf.intersct to Turf.BooleanPointInPoly
+2. Started working on new remove flag logic/buttons
