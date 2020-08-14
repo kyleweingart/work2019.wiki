@@ -41,3 +41,8 @@
 
 1. hotfix to the Turf.js - change Turf.intersct to Turf.BooleanPointInPoly
 2. Started working on new remove flag logic/buttons
+
+**August 14, 2020** 8 hours
+
+1. worked on new remove single flag logic(still needs some work) - issue with the context menu hidemenu event firing before the button click event thus the click event does not get fired 
+2. need to get the logic to work on both versions on the context menu controller
