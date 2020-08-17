@@ -46,3 +46,8 @@
 
 1. worked on new remove single flag logic(still needs some work) - issue with the context menu hidemenu event firing before the button click event thus the click event does not get fired 
 2. need to get the logic to work on both versions on the context menu controller
+
+**August 17, 2020** 8 hours
+
+1. finished work on remove single flag logic.  Now works for both the timing flags and the surge flags from both the context menu right click and toolbar events. 
+2. this work required modifying the view to add new buttons for both the remove single flag and remove all flag events.  Also required modifying the event that was fired when clicking these buttons to either delete the closest flag or all flags - used getClosestFeatureToCoordinate() on the source of the flag layer to find the closest feature and then filter it out of the array. 
