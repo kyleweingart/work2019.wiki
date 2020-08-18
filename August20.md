@@ -51,3 +51,9 @@
 
 1. finished work on remove single flag logic.  Now works for both the timing flags and the surge flags from both the context menu right click and toolbar events. 
 2. this work required modifying the view to add new buttons for both the remove single flag and remove all flag events.  Also required modifying the event that was fired when clicking these buttons to either delete the closest flag or all flags - used getClosestFeatureToCoordinate() on the source of the flag layer to find the closest feature and then filter it out of the array. 
+
+**August 18, 2020** 8 hours
+
+1. Pull request for finished Remove Single Flag logic. 
+2. Updated wind worker in reports that were pulling deterministic data to clean coordinates and unkink polygons before running the Turf.intersect - bad geometries were often creating errors and causing the report to fail
+3. Investigated and discovered why WPS for text products was different than WPS for reports - seems it was pulling from the wrong advisory due to time zone differences, etc that were not considered. Updated to use appropriate advisory. 
