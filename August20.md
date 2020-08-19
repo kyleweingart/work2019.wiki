@@ -57,3 +57,7 @@
 1. Pull request for finished Remove Single Flag logic. 
 2. Updated wind worker in reports that were pulling deterministic data to clean coordinates and unkink polygons before running the Turf.intersect - bad geometries were often creating errors and causing the report to fail
 3. Investigated and discovered why WPS for text products was different than WPS for reports - seems it was pulling from the wrong advisory due to time zone differences, etc that were not considered. Updated to use appropriate advisory. 
+
+**August 18, 2020** 8 hours
+
+1. Fixed issue with previous days WPS time zone difference fix.  Reparsed the date object in javascript to use UTC time in order to grab the appropriate WPS data for each advisory. 
