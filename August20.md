@@ -58,6 +58,12 @@
 2. Updated wind worker in reports that were pulling deterministic data to clean coordinates and unkink polygons before running the Turf.intersect - bad geometries were often creating errors and causing the report to fail
 3. Investigated and discovered why WPS for text products was different than WPS for reports - seems it was pulling from the wrong advisory due to time zone differences, etc that were not considered. Updated to use appropriate advisory. 
 
-**August 18, 2020** 8 hours
+**August 19, 2020** 8 hours
 
 1. Fixed issue with previous days WPS time zone difference fix.  Reparsed the date object in javascript to use UTC time in order to grab the appropriate WPS data for each advisory. 
+
+
+**August 19, 2020** 8 hours
+
+1. Worked on new get forecast functionality.  Did some research on the NWC Weather API and started creating a right click tool that will allow users to see the upcoming forecast.  Currently i'm getting data back after an api call...but I'm having an issue getting my fire events to work because the new files I created are not getting picked up by webpack in my dev enviroment.  
+2. Did some research regarding layout in ExtJS - found some ideas involving the use of the Ext.template and a window panel that might be the best approach. 
