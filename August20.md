@@ -63,7 +63,11 @@
 1. Fixed issue with previous days WPS time zone difference fix.  Reparsed the date object in javascript to use UTC time in order to grab the appropriate WPS data for each advisory. 
 
 
-**August 19, 2020** 8 hours
+**August 20, 2020** 8 hours
 
 1. Worked on new get forecast functionality.  Did some research on the NWC Weather API and started creating a right click tool that will allow users to see the upcoming forecast.  Currently i'm getting data back after an api call...but I'm having an issue getting my fire events to work because the new files I created are not getting picked up by webpack in my dev enviroment.  
 2. Did some research regarding layout in ExtJS - found some ideas involving the use of the Ext.template and a window panel that might be the best approach. 
+
+**August 21, 2020** 8 hours
+
+1. Worked on hack for TOA Graphic Layers - trying to get TOA graphics for the 2 Tropical Storms that are currently active and hitting the coast at the same time to show at the same time.  This required changes to the update TOA layer - basic functionality works fine but there are some bugs when changing storms, etc. 
