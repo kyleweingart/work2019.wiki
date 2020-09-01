@@ -71,3 +71,9 @@
 **August 21, 2020** 8 hours
 
 1. Worked on hack for TOA Graphic Layers - trying to get TOA graphics for the 2 Tropical Storms that are currently active and hitting the coast at the same time to show at the same time.  This required changes to the update TOA layer - basic functionality works fine but there are some bugs when changing storms, etc. 
+
+**August 31, 2020** 8 hours
+
+1. Updated Evac Zones for Lee County, Florida
+2. Getting caught up with things I've missed, etc - sent email to Matthew Green as it looks like report wsp and text wsp are now more aligned after changing ref_time logic
+3. Seems to be a small issues with flags that i can't recreate - also having issues with rabbit mq exception publishing issues making it hard to debug. 
