@@ -10,6 +10,10 @@
 2. Figured out how to get modules to show up and get controller listener events to work. you need to load it in main.js if you have a load function for registering event listeners and that kind of stuff. I guess you need restart webpack whenever you move a file as well. 
 3. Worked on getting TOA time labels in sync with the users time zone - parsed KML to get timeZone attribute. 
 
-**September 2, 2020** 8 hours
+**September 3, 2020** 8 hours
 
 1. Worked on time zone labels - figured out how to get difference between userTime and toaTime zones and update the labels from toaTime to user Time based on the difference. 
+
+**September 4, 2020** 8 hours
+
+1. Finished TOA time zone labels - created function to take input and updated based on the offset between user system time zone and toa timezone.  Pushed changes to my dev site and created pull request. 
