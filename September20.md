@@ -17,3 +17,7 @@
 **September 4, 2020** 8 hours
 
 1. Finished TOA time zone labels - created function to take input and updated based on the offset between user system time zone and toa timezone.  Pushed changes to my dev site and created pull request. 
+
+**September 4, 2020** 8 hours
+
+1. Documented webpack issues i had with help from Adel.
