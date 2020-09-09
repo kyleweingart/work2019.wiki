@@ -18,6 +18,11 @@
 
 1. Finished TOA time zone labels - created function to take input and updated based on the offset between user system time zone and toa timezone.  Pushed changes to my dev site and created pull request. 
 
-**September 4, 2020** 8 hours
+**September 8, 2020** 8 hours
 
 1. Documented webpack issues i had with help from Adel.
+
+**September 8, 2020** 8 hours
+
+1. Reorg and creation of new ForecastModule and related View and Controller. 
+2. Used surge viewer as a template to create - issues with the load mask
