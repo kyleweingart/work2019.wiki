@@ -22,7 +22,13 @@
 
 1. Documented webpack issues i had with help from Adel.
 
-**September 8, 2020** 8 hours
+**September 9, 2020** 8 hours
 
 1. Reorg and creation of new ForecastModule and related View and Controller. 
 2. Used surge viewer as a template to create - issues with the load mask
+
+**September 10, 2020** 8 hours
+
+1. worked on forecast module - got Error Messaging and Ext.XTemplate working and rendering images in the Forecast Window with the response forecast data from a fetch request
+2. investigated why gage layers were not working properly - there were issues with NOAAs Server
+3. reviewed Adels code for TWO viewer
