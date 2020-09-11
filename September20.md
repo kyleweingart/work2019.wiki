@@ -32,3 +32,7 @@
 1. worked on forecast module - got Error Messaging and Ext.XTemplate working and rendering images in the Forecast Window with the response forecast data from a fetch request
 2. investigated why gage layers were not working properly - there were issues with NOAAs Server
 3. reviewed Adels code for TWO viewer
+
+**September 11, 2020** 8 hours
+
+1. worked on getting the styling for the forecast cards into the ext template - updated CSS, sizes, etc. added additioinal html to the template
