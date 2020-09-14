@@ -36,3 +36,7 @@
 **September 11, 2020** 8 hours
 
 1. worked on getting the styling for the forecast cards into the ext template - updated CSS, sizes, etc. added additioinal html to the template
+
+**September 14, 2020** 8 hours
+
+1. more work with ext template - created functions within the template to create dymanic values, worked with Css layout to make sure everything looks good
