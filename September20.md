@@ -40,3 +40,7 @@
 **September 14, 2020** 8 hours
 
 1. more work with ext template - created functions within the template to create dymanic values, worked with Css layout to make sure everything looks good
+
+**September 15, 2020** 8 hours
+
+1. added click listener to each forecast card, added update hour to title , added hi and lo text, added point to map layer, etc. 
