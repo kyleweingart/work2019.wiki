@@ -44,3 +44,8 @@
 **September 15, 2020** 8 hours
 
 1. added click listener to each forecast card, added update hour to title , added hi and lo text, added point to map layer, etc. 
+
+**September 16, 2020** 8 hours
+
+1. added date to title, worked on new back click event button, etc on forecast viewer
+2. issue with qfc precipitiation map services - emailed gis group, etc. 
