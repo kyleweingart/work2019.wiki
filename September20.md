@@ -49,3 +49,8 @@
 
 1. added date to title, worked on new back click event button, etc on forecast viewer
 2. issue with qfc precipitiation map services - emailed gis group, etc. 
+
+**September 17, 2020** 8 hours
+
+1. updated excessive rainfall legends and added stroke fill
+2. forecast viewer - created function to handle hiding/showing elements, moved tpl to view, changed position of window on initial show 
