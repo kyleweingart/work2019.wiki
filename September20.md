@@ -54,3 +54,9 @@
 
 1. updated excessive rainfall legends and added stroke fill
 2. forecast viewer - created function to handle hiding/showing elements, moved tpl to view, changed position of window on initial show 
+
+**September 18, 2020** 8 hours
+
+1. migrated inline css styles to css classes
+2. added some dynamic css in js to handle dynamic padding etc. 
+3. did some review of adels print function and label fix
