@@ -60,3 +60,8 @@
 1. migrated inline css styles to css classes
 2. added some dynamic css in js to handle dynamic padding etc. 
 3. did some review of adels print function and label fix
+
+**September 21, 2020** 8 hours
+
+1. submitted forecast to Karen - she wanted the layout horizontal with some other changes so i worked on that for a lot of the day 
+2. checked up on adels print function - still needs some checking. 
