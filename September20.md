@@ -65,3 +65,9 @@
 
 1. submitted forecast to Karen - she wanted the layout horizontal with some other changes so i worked on that for a lot of the day 
 2. checked up on adels print function - still needs some checking. 
+
+**September 22, 2020** 8 hours
+
+1. reviewed adels print function - still some issues
+2. submitted changes to Karen for horizontal layout
+3. worked on getting ol style popup display to work with the extjs forecast window. made some progress but still some issues.  need to get the ext window and the popup window to seamlessly work together. there are some issues with elements not drawing correctly, etc. 
