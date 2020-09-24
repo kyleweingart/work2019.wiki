@@ -72,7 +72,14 @@
 2. submitted changes to Karen for horizontal layout
 3. worked on getting ol style popup display to work with the extjs forecast window. made some progress but still some issues.  need to get the ext window and the popup window to seamlessly work together. there are some issues with elements not drawing correctly, etc. 
 
-**September 22, 2020** 8 hours
+**September 23, 2020** 8 hours
 
 1. Spent time getting forecast window to take up 80% of map and open without any cards split, etc. 
 2. more testing with popup and extjs and open layers
+
+**September 23, 2020** 8 hours
+
+1. Continued trying to integrate ol with extjs in the forecast window. I had the idea to use css to add a triangle to the window div- which kind of worked but it is very hard to control where the div will be placed and therefore where to put the triangle.  Also it only seemed to work when i used position:fixed - otherwise the triangle was inside the window instad of outside
+2. Also had the idea to use open layers symbol to create a triangle  using the style function where the user clicked. Once again this caused some other issues - 1. zindex was on map level so the window always draws on top and gives it a strange look. 2. where to put the window- resizing the window, window size all created issues. 
+3. seems i need to completely get rid of the the extjs window component and instead use open layers exclusively to get this to work with no issues. 
+
