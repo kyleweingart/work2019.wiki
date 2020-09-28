@@ -87,3 +87,7 @@
 
 1. Started rewriting the forecast contoller to use template literals and open layer popups instead of extjs windows. Got pretty far but having small issue with click on forecast cards being registered as a click event on the map.  
 2. Started looking at the new surge hindcasts products
+
+**September 28, 2020** 8 hours
+
+1. Continued working on new implementation of the forecast window using vanilla js and open layers.  Got the map click event to stop propogating and added button click event for forecast descripiton, etc. 
