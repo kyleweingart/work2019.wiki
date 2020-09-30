@@ -91,3 +91,14 @@
 **September 28, 2020** 8 hours
 
 1. Continued working on new implementation of the forecast window using vanilla js and open layers.  Got the map click event to stop propogating and added button click event for forecast descripiton, etc. 
+
+**September 29, 2020** 8 hours
+
+1.  Continued working on new implementation of the forecast window. Did some debugging and added new css etc to push the tool into vanilla js and ol. added load mask,etc.
+
+**September 30, 2020** 8 hours
+
+1.  Continued working on new implementation of the forecast window.  updated load mask and some css - spent a lot of time figuring out why the back button was not deleting the previous forecast descriptions. Tried about a million ideas but finally got it working when moving the popup div to a let variable and recreating everytime the create forecast button was clicked. 
+
+        To Do: toolbar button, add stuff IE, go thru exisiting code and refactor/simplify, window size depending on size of map container, etc. 
+
