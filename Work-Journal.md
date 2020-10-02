@@ -44,5 +44,7 @@
 
 [September](https://github.com/kyleweingart/work2019/wiki/September20)
 
+[October](https://github.com/kyleweingart/work2019/wiki/October20)
+
 
 
