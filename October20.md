@@ -1,0 +1,5 @@
+**October 1, 2020**
+
+1. More work on forecast window ol implementation - i'm still having some smallish issues trying to figure out how to resize the popup window - css resize does not work. Also there are some strange hover cards that show up when you click the buttons and cards - i spent some time trying to debug and figure out where they are getting added but withoug much luck - they seem to be extjs related maybe?
+
+2. worked on PR evaczones - initially i thought i would need to update the API/Database to treat PR as a state but that was not the case. PR was already in the database state table as needed so i just had to follow the usual proecess - although i had to add many new zones to the indexzone table and figure out how to type in Spanish. 
