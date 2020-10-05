@@ -8,3 +8,8 @@
 
 1. finished PR evaczones - data has been updated in both dev and prd
 2. started working on the changes Karen requested for the forecast window (for now i'm dumping the open layers popup approach and finishing up the initial extjs window approach).  Switched out the title and started working on changing the locaiton of the tool to the iweb modules weather tool. 
+
+**October 5, 2020**
+
+1. Finished forecast tool - created map interaction when user clicks on the 'weather' button. Submitted pull request on iweb modules and webclient. 
+2. Investigated issue with PR - some gaps in data due to invalid geometries.  San Juan and some other areas got thrown out. Started working on new approach to add all PR at once rather than slicing them into different admin zones/counties
