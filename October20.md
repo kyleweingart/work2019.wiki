@@ -13,3 +13,10 @@
 
 1. Finished forecast tool - created map interaction when user clicks on the 'weather' button. Submitted pull request on iweb modules and webclient. 
 2. Investigated issue with PR - some gaps in data due to invalid geometries.  San Juan and some other areas got thrown out. Started working on new approach to add all PR at once rather than slicing them into different admin zones/counties
+
+**October 6, 2020**
+1. Finished reloading the Puerto Rico evac zones - only 1 checkbox for all of PR now. 
+2. Started working hindcast
+
+**October 7, 2020**
+1. Hindcast work - got the basic application workflow done. Added some test data to my  local geoserver, etc and got everything working. Started working on a way to dynamically populate combo box stores with data from WMS Get Capabilities request. 
