@@ -20,3 +20,6 @@
 
 **October 7, 2020**
 1. Hindcast work - got the basic application workflow done. Added some test data to my  local geoserver, etc and got everything working. Started working on a way to dynamically populate combo box stores with data from WMS Get Capabilities request. 
+
+**October 8, 2020**
+1. More work on hindcasts functionality - added promises to get storms list from the API and the dimensions from the get capabilities.  Now I need to map the hindcast stormIds to the stormsList and pull all the data and then load the results into the combobox. 
