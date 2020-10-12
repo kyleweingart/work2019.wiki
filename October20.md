@@ -29,3 +29,8 @@
 **October 9, 2020**
 
 1. Finished a lot of the hindcast. Added init functin that maps the stormIds to the stomrms list and loads results to the combo box. Also added the sort order of the combo box and display with both name and year and started cleaning up. 
+
+**October 12, 2020**
+
+1. spent a lot of time trying to get the extent of the added hindcast layer granule so i could zoom to the layer after it is added.  unfortunately it seems that getting the extent of an image mosaic granule is not very easy.  i spent time with the tile url functions, after render events, canvas pixels and also using the advisory overland attribute to pan the view...but none of these options seemed to be the best fit.  i might be able to use the advisories and the united states layer to get an intersection and then zoom to the interesection. this might also be needed to add the levee layer as needed. 
+2. also spend time looking at the SLD and the different hindcast geotiffs. it seems there is a wide disparity between the no data values/etc. - which is causing issues when using the same SLD. 
