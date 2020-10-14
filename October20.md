@@ -34,3 +34,12 @@
 
 1. spent a lot of time trying to get the extent of the added hindcast layer granule so i could zoom to the layer after it is added.  unfortunately it seems that getting the extent of an image mosaic granule is not very easy.  i spent time with the tile url functions, after render events, canvas pixels and also using the advisory overland attribute to pan the view...but none of these options seemed to be the best fit.  i might be able to use the advisories and the united states layer to get an intersection and then zoom to the interesection. this might also be needed to add the levee layer as needed. 
 2. also spend time looking at the SLD and the different hindcast geotiffs. it seems there is a wide disparity between the no data values/etc. - which is causing issues when using the same SLD. 
+
+**October 13, 2020**
+
+1. Finished majority of hindcast toolbar and created pull request. Implmented changes to text and disabled zoom to functionality after adding hindcast layer according to Karen's requests. 
+2. Cleaned up old branches/etc. 
+
+**October 14, 2020**
+
+1. Started updating the wind timing reports to the new report design.  Transitioned to new fields and renderors, etc. 
