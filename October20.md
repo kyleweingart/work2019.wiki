@@ -43,3 +43,7 @@
 **October 14, 2020**
 
 1. Started updating the wind timing reports to the new report design.  Transitioned to new fields and renderors, etc. 
+
+**October 15, 2020**
+
+2. More wind time report work - added logic to get States for POI and worked on other issues with the POI object and showing/hiding the columns
