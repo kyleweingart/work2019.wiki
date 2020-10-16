@@ -46,4 +46,9 @@
 
 **October 15, 2020**
 
-2. More wind time report work - added logic to get States for POI and worked on other issues with the POI object and showing/hiding the columns
+1. More wind time report work - added logic to get States for POI and worked on other issues with the POI object and showing/hiding the columns
+
+**October 15, 2020**
+
+1. Spent time working throught hindcast dimension issue with Michael.  Main issue is that we might have multiple hindcast products for 1 storm id.  Thus we need to use a different dimension such as hindcast_id in order to make each value unique and thus grab all the available granules from a Get Capabilities request from the dimension. 
+2. Wind Report - added logic to get columns and text to show/hide. Added click event to fire off creation of another report, etc. 
