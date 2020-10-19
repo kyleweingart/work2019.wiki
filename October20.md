@@ -52,3 +52,8 @@
 
 1. Spent time working throught hindcast dimension issue with Michael.  Main issue is that we might have multiple hindcast products for 1 storm id.  Thus we need to use a different dimension such as hindcast_id in order to make each value unique and thus grab all the available granules from a Get Capabilities request from the dimension. 
 2. Wind Report - added logic to get columns and text to show/hide. Added click event to fire off creation of another report, etc. 
+
+**October 18, 2020**
+
+1. Finished up reworking report design.  Added wind history report to the new design. 
+2. Started investigating the logic behind the wind worker and trying to understand how it works and ways to make it more efficient and more clear. 
