@@ -62,3 +62,11 @@
 
 1. Submitted pull request for wind report redesign.  Spent some time figuring out if link in wind history report was necessary - it was not as the report would always come back null since the wind history counties have no present wind. 
 2. Started adding changes to hindcast panel.  Added publish date to dropdown combobox, added export button, and msg box disclaimer.  Did some research around exporting geotiff from geoserver, etc. 
+
+**October 21, 2020**
+
+1. More changes to the hindcast panel.  Started adding to the export button and more research on different ways I could download the geotiffs. It seems the best solution is to just download directly from the source files that are stored on hvx-docs-1 server.
+
+**October 22, 2020**
+
+1. Worked on function in hindcastController that fetches and parses html from the hindcast surge directory.  Spent a lot of time figuring out how to parse the returned html text to get the file names.  These names are then looped through to select which layer to download/export. 
