@@ -70,3 +70,12 @@
 **October 22, 2020**
 
 1. Worked on function in hindcastController that fetches and parses html from the hindcast surge directory.  Spent a lot of time figuring out how to parse the returned html text to get the file names.  These names are then looped through to select which layer to download/export. 
+
+**October 23, 2020**
+
+1. Created pull request for hindcastController - 
+2. Added filter box to probabilistic wind timing report. 
+
+**October 26, 2020**
+
+1. Disabled operational and training buttons  - this was needed because MIT is refactoring the training scenarios. 
