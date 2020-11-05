@@ -10,3 +10,12 @@
 **November 4, 2020**
 
 1. Worked on the user settings for basemap.  User can now change basemap in the user setting dialog combobox and the selected basemap will be shown and saved to the users profile- which means the user's preferred basemap will be the default when they login to HVX. 
+
+**November 5, 2020**
+
+1. Tested using fire events on the map module in iweb modules from webclient instead of doing a dom query selector to force a click event.  This worked and could be an option going forward but i stuck with the original logic as it was already working well. Submitted pull request. 
+
+2. Meeting with Karen to go over the map extents and other matters, etc. 
+
+3. Started working on adding user defined map extents to the map settings and the user profile. Similar logic to the the basemap - still some additional logic to work out and some design considerations for the view. 
+
