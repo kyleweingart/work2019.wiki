@@ -19,3 +19,6 @@
 
 3. Started working on adding user defined map extents to the map settings and the user profile. Similar logic to the the basemap - still some additional logic to work out and some design considerations for the view. 
 
+**November 6, 2020**
+
+1. Worked on the map extents.  Added more logic to comboboxes, etc.  Map extent can now be defined by the user.  Uses open layers to create a new view and add it to the map. The new view has the user defined extent.  There are still a few bugs/kinks to work out but we are well on the way. 
