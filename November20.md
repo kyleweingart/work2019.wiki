@@ -22,3 +22,14 @@
 **November 6, 2020**
 
 1. Worked on the map extents.  Added more logic to comboboxes, etc.  Map extent can now be defined by the user.  Uses open layers to create a new view and add it to the map. The new view has the user defined extent.  There are still a few bugs/kinks to work out but we are well on the way. 
+
+**November 9, 2020**
+
+1. Fixed issue with console warning that was showing up when user first logged in to the new basemap setting. issue was due to the config object for an old user already being created. now if the config.basemap is null it will default to 'Light Color Canvas'
+
+2. Worked out more with the user defined map extent. Added new buttons, changed around where in the view the dockedItems. 
+
+**November 10, 2020**
+
+1. played with different settings, css, etc to get the view the way I want 
+
