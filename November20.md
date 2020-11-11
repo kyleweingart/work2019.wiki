@@ -33,3 +33,6 @@
 
 1. played with different settings, css, etc to get the view the way I want 
 
+**November 11, 2020**
+
+1. added handler events to buttons, handling functions, etc.  Continued playing with look feel and UX of the new feature.
