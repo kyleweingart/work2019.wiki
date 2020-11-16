@@ -36,3 +36,8 @@
 **November 11, 2020**
 
 1. added handler events to buttons, handling functions, etc.  Continued playing with look feel and UX of the new feature.
+
+**November 16, 2020**
+
+1. quick fix to change the help document 
+2. more work on the map extent dialog - button behavior, and logic, along with where and when to save extent to user settings, etc. 
