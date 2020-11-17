@@ -41,3 +41,7 @@
 
 1. quick fix to change the help document 
 2. more work on the map extent dialog - button behavior, and logic, along with where and when to save extent to user settings, etc. 
+
+**November 17, 2020**
+
+1. Worked on logic of buttons and user profile save in the extent dialog - got everything working as expected - an else return statement threw me off but i figured out the bug. also worked on styles = extjs loves to add all kinds of nested components that create issues
