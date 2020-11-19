@@ -45,3 +45,12 @@
 **November 17, 2020**
 
 1. Worked on logic of buttons and user profile save in the extent dialog - got everything working as expected - an else return statement threw me off but i figured out the bug. also worked on styles = extjs loves to add all kinds of nested components that create issues
+
+**November 18, 2020**
+
+1. Finished with the styles - pushed everything up to my dev instance and had issues with the user profile getting saved, etc. 
+2. Started working on debugging issues. 
+
+**November 19, 2020**
+
+1. Finished debugging the issues.  Was kind of painful because i had to push everything to the dev instance to test.  Ultimately the issues were due to the fact that i was adding to the extent object before it had been initialized.  Thus changing config.extent.name = data.value.extent.name to config.extent = {name: data.value.extent.name} did the trick. Pushed everything to my dev instance and it all seems to be working good. 
