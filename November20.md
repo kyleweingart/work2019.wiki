@@ -54,3 +54,7 @@
 **November 19, 2020**
 
 1. Finished debugging the issues.  Was kind of painful because i had to push everything to the dev instance to test.  Ultimately the issues were due to the fact that i was adding to the extent object before it had been initialized.  Thus changing config.extent.name = data.value.extent.name to config.extent = {name: data.value.extent.name} did the trick. Pushed everything to my dev instance and it all seems to be working good. 
+
+**November 20, 2020**
+
+1. After pushing map extent changes Karen got back to me and i misinterpreted the requirements.  Thus i went back and started modifying what I had done to fit the actual requirements (which are easier than what I did). Namely I just needed to use the user defined map extent when the user uses the zoom to full map extent button rather than limiting their pan/zoom/etc. capabilities to within that extent. 
