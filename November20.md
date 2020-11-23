@@ -58,3 +58,8 @@
 **November 20, 2020**
 
 1. After pushing map extent changes Karen got back to me and i misinterpreted the requirements.  Thus i went back and started modifying what I had done to fit the actual requirements (which are easier than what I did). Namely I just needed to use the user defined map extent when the user uses the zoom to full map extent button rather than limiting their pan/zoom/etc. capabilities to within that extent. 
+
+**November 23, 2020**
+
+1. Double checked last weeks work with new map extent, built on my instance with iweb modules, submitted pull requests, looked at animation but decided it was not worth the trouble. 
+2. Started working on bug with reports - get errors when there is no active tab.  Also issues with the loadMask...
