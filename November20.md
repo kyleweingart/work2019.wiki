@@ -63,3 +63,7 @@
 
 1. Double checked last weeks work with new map extent, built on my instance with iweb modules, submitted pull requests, looked at animation but decided it was not worth the trouble. 
 2. Started working on bug with reports - get errors when there is no active tab.  Also issues with the loadMask...
+
+**November 24, 2020**
+
+1. Finished working on report bug and loading mask issues. Ultimately decided to remove the loadMask logic from the ReportsContoller and put it into the reports specific controller instead.  Cleaned up some linting, etc with the files. 
