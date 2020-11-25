@@ -67,3 +67,7 @@
 **November 24, 2020**
 
 1. Finished working on report bug and loading mask issues. Ultimately decided to remove the loadMask logic from the ReportsContoller and put it into the reports specific controller instead.  Cleaned up some linting, etc with the files. 
+
+**November 25, 2020**
+
+1. Implemented new recommendations to the map extent branch. Updated the text and the button control logic as per Karens suggestions. 
