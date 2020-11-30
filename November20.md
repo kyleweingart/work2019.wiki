@@ -71,3 +71,9 @@
 **November 25, 2020**
 
 1. Implemented new recommendations to the map extent branch. Updated the text and the button control logic as per Karens suggestions. 
+
+**November 30, 2020**
+
+1. There was an issue with the reports bug I fixed.  In my dev instance there were issues with the report tab layout - all the records were getting pushed down and creating a big gap (i have no idea why - it looked fine in my local dev instance but appeared in the my aws dev instance). 
+2. I reverted my map extent changes so they would no longer have the reports bug fix merge in them - this should be ready for review when Karen is ready. 
+3. Spend afternoon fixing and debuggin the  reports.  Reverted back to the commit without the load mask fixes.  Pushed all the loadMask logic back to the  reports controller and added a loaded property to the view object to test if load mask should be added or not (load mask was getting added after the report had already been generated - thus it was never getting hidden properly)
