@@ -46,5 +46,7 @@
 
 [October](https://github.com/kyleweingart/work2019/wiki/October20)
 
+[November](https://github.com/kyleweingart/work2019/wiki/November20)
 
+[December](https://github.com/kyleweingart/work2019/wiki/December20)
 

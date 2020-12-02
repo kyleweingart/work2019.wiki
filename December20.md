@@ -1,0 +1,3 @@
+**December 1, 2020**
+
+1. Fixed issues with reports bug - pushed new branch - and created a a pull request to merge the changes.  Unfortunately the build on AWS Dev did not take - there is still an issue with the rows drawing too far beneath the column headers.  This behaviour is only noticeable in the AWS dev instance - my dev instance in AWS looks as expected as does my local dev enviroment.  Not really sure why this would be happening. 
