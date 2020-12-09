@@ -12,3 +12,14 @@
 
 1. Did a code review of all of Adels time changes. Looked at the TOA wind timing graphics, etc. 
 
+**December 8, 2020**
+
+1. Research of all the Noaa web services we use - most are on the conditions tab in HVX 
+2. Webinar with NWS DCEP regarding the potential rate limit they are going to place on requests and how it could impact users. 
+3. Discussion with Karen and the team about the meeting and how we could potentially mitigate the issues. 
+
+**December 9, 2020**
+
+1. Reserached potential paid services that could replace some of the current WMS map services - found a few but need to see if I can get them to work using open layers, etc. 
+2. Looked at some of the rainfall datasets - 3 day outlook, qpf and the different data products they use.  Started thinking about ways we could ingest and host on geoserver so we could server our own layers if needed. 
+
