@@ -23,3 +23,8 @@
 1. Reserached potential paid services that could replace some of the current WMS map services - found a few but need to see if I can get them to work using open layers, etc. 
 2. Looked at some of the rainfall datasets - 3 day outlook, qpf and the different data products they use.  Started thinking about ways we could ingest and host on geoserver so we could server our own layers if needed. 
 
+**December 11, 2020**
+
+1. Added new project to openlayers_working - pulled latest QPF kml from NWS server and putt the static files in a new open layers project. 
+2. Eventually got the kml served using open layers - i think this is the way we should do this in HVX going forward - need to create an injest comsumer process to grab this data as it becomes available and do some processing and then make it available to data.hurrevac.com - i can then use open layers client to grab and display the data
+3. Need to get test data onto data.hurrevac.com and replace what is there now with this data in hvx
