@@ -28,3 +28,8 @@
 1. Added new project to openlayers_working - pulled latest QPF kml from NWS server and putt the static files in a new open layers project. 
 2. Eventually got the kml served using open layers - i think this is the way we should do this in HVX going forward - need to create an injest comsumer process to grab this data as it becomes available and do some processing and then make it available to data.hurrevac.com - i can then use open layers client to grab and display the data
 3. Need to get test data onto data.hurrevac.com and replace what is there now with this data in hvx
+
+**December 14, 2020**
+
+1. Used open layers to display all the QPF rainfall layers that exist in HVX.  This was all in KML and was relatively simple to get done. 
+2. Started researching the QPE rainfall layers.  Grib2 and GeoTiff data is available for these - might be nice to combine multiple granule layers using geoserver and the image mosaic tool, and raster data souce in open layers like the surge layers. I need to do some more researh with this and prototype it out and get my local geoserver instance populated with the data. 
