@@ -33,3 +33,13 @@
 
 1. Used open layers to display all the QPF rainfall layers that exist in HVX.  This was all in KML and was relatively simple to get done. 
 2. Started researching the QPE rainfall layers.  Grib2 and GeoTiff data is available for these - might be nice to combine multiple granule layers using geoserver and the image mosaic tool, and raster data souce in open layers like the surge layers. I need to do some more researh with this and prototype it out and get my local geoserver instance populated with the data. 
+
+**December 15, 2020**
+
+1. Added grib data (24, 48, 72hr) to the project.  Need to add as image mosaic with custom date dimension? and then use the raster source in open layers along with the color map to get multiple layers merged together to be symbolized correctly.  Need to build an SLD, etc. 
+
+**December 16, 2020**
+
+1. Reviewed creating the image mosaic and eventually created a new image mosaic store in my local geoserver using the grib data.  First I had to convert the grib2 to tiff using gdal_translate and then I had to update the coordinate system to 3857 using gdal warp. I also had to update the paths in the wgrib2 tool - previous path was pointing to version 9 and it was now version 10. To do this I had to follow the instructions on the following stack overflow: 
+
+https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-found
