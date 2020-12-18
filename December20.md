@@ -43,3 +43,8 @@
 1. Reviewed creating the image mosaic and eventually created a new image mosaic store in my local geoserver using the grib data.  First I had to convert the grib2 to tiff using gdal_translate and then I had to update the coordinate system to 3857 using gdal warp. I also had to update the paths in the wgrib2 tool - previous path was pointing to version 9 and it was now version 10. To do this I had to follow the instructions on the following stack overflow: 
 
 https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-found
+
+**December 18, 2020**
+
+1. More work with interval level mosaic instead of lists - still can't figure out correct wms request to get range of values
+2. worked on rendering for total rainfall with multiple sources using raster source - updated totalDepth function, etc. 
