@@ -48,3 +48,7 @@ https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-imag
 
 1. More work with interval level mosaic instead of lists - still can't figure out correct wms request to get range of values
 2. worked on rendering for total rainfall with multiple sources using raster source - updated totalDepth function, etc. 
+
+**December 20-31, 2020**
+
+1. Time off
