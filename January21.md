@@ -17,3 +17,18 @@
 **January 8**
 
 1. returned to the clip tool i was working on - looked into where i stopped and what work i need to finish to complete the new tool
+
+        For next week: 
+        1. What Layers should be clippable?
+        2. How to reset/restore layers if/when they have already been clipped?
+        3. Clipping multiple layers at once with different boundaries?
+        4. Using multiple boundaries at once - eg Florida and Georgia - Drop box needs to allow selection of multiple states/counties
+        5. Counties as a boundary?
+        6. Base location state/county as default boundary?
+        7. Rebuild on weingart-dev - There were a few issues with this build previously - clipping did not work as expected
+        8. Where should this button go?
+
+**January 11**
+
+1. worked on clip tool - got my iweb modules code conflicts fixed and rebuild everything on my dev instance
+2. emailed Karen about the tool - what layers to include, etc. 
