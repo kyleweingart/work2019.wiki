@@ -32,3 +32,8 @@
 
 1. worked on clip tool - got my iweb modules code conflicts fixed and rebuild everything on my dev instance
 2. emailed Karen about the tool - what layers to include, etc. 
+
+**January 12**
+
+1. got feedback from Karen and Matthew Green regarding the clip tool - started implementing some changes for the first version of the tool. 
+2. Mostly this was adding logic to enable/disable the button on the toolbar when specific layers are added and/or removed
