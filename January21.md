@@ -37,3 +37,9 @@
 
 1. got feedback from Karen and Matthew Green regarding the clip tool - started implementing some changes for the first version of the tool. 
 2. Mostly this was adding logic to enable/disable the button on the toolbar when specific layers are added and/or removed
+
+**January 13**
+
+1. Clip tool - reworked the filter layers function logic 
+2. created an clipLayersList object of all the layers that can be clipped 
+3. Continued working on logic for enabling the button, etc. 
