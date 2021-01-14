@@ -43,3 +43,8 @@
 1. Clip tool - reworked the filter layers function logic 
 2. created an clipLayersList object of all the layers that can be clipped 
 3. Continued working on logic for enabling the button, etc. 
+
+**January 14**
+1. Worked on debugging the clip tool - there was an issue with layernames getting added to combobox, etc due to undefined layers matching object.alias
+2. updated the clip window - got rid of base location, enlarged comboboxes, etc. 
+3. started thinking about best way to add USA as clip layer - should try to make this as dynmaic as possible in order to add additional countries, regions, etc. 
