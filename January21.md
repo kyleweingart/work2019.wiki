@@ -48,3 +48,17 @@
 1. Worked on debugging the clip tool - there was an issue with layernames getting added to combobox, etc due to undefined layers matching object.alias
 2. updated the clip window - got rid of base location, enlarged comboboxes, etc. 
 3. started thinking about best way to add USA as clip layer - should try to make this as dynmaic as possible in order to add additional countries, regions, etc. 
+
+**January 15**
+1. Started trying to get WFS request to return all states and renderer to clip entire USA.  I was able to do a WFS request to get all the state JSON data but there seems to be a bug/issue with the vector renderer when using more than one feature - the clip layer would not render 
+2. I tested this using differnt WFS requests - found/published test continents layer and it worked when only 1 North America feature was selected. 
+3. Tracked down a USA outline shapefile I had previously used that needs to be added to geoserver and used as the basis for a new overlay layer url
+
+To Do monday: 
+        shp2pgsql - import usa_outline.shp into postgres - EPSG:3857
+        publish the layer and update code logic to use this new outline when usa is selected 
+        debug extent issues???
+        push these changes up
+        
+        version2
+        add additional overlay layers/logic to clip tool - new dropdown where you select basin, state, country, continent, etc - then new dropdown pops up with all states, basins, regions, etc. 
