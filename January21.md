@@ -62,3 +62,11 @@ To Do monday:
         
         version2
         add additional overlay layers/logic to clip tool - new dropdown where you select basin, state, country, continent, etc - then new dropdown pops up with all states, basins, regions, etc. 
+
+**January 18**
+
+1. Published new usa_outline layer in both dev and prd geoserver. 
+2. wrote new code to grab unique url for the new layer
+3. added United States to the dropdown list
+4. Searched for new clip icon - scissors.svg
+5. Started working on debugging some of the issues i've found
