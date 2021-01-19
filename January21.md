@@ -70,3 +70,7 @@ To Do monday:
 3. added United States to the dropdown list
 4. Searched for new clip icon - scissors.svg
 5. Started working on debugging some of the issues i've found
+
+**January 19**
+1. More debugging - what happens if you clip multiple layers to different overlay layers - what should the default behavior be?
+2. Still issues with wind graphic not redrawing to full extent
