@@ -74,3 +74,8 @@ To Do monday:
 **January 19**
 1. More debugging - what happens if you clip multiple layers to different overlay layers - what should the default behavior be?
 2. Still issues with wind graphic not redrawing to full extent
+
+**January 20**
+
+1. Debug issue with graphical wind probs - after readding layer it was still only showing the clipped area.  Fixed the issue by adding a 'clipped' layer property and changing the logic based on the layer.clipped value. 
+2. Still some debuggin issues. (adding removing layers when tool is open, etc)
