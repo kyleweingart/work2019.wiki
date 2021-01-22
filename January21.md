@@ -79,3 +79,8 @@ To Do monday:
 
 1. Debug issue with graphical wind probs - after readding layer it was still only showing the clipped area.  Fixed the issue by adding a 'clipped' layer property and changing the logic based on the layer.clipped value. 
 2. Still some debuggin issues. (adding removing layers when tool is open, etc)
+
+**January 22**
+
+1. more debuggin of issues - moved logic from layer select into the clip button - working on getting layers behavior to only allow 1 clipped layer at a time 
+2. issues with different names across different controllers, comboboxes, etc. - this is creating some confusion
