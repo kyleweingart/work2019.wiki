@@ -84,3 +84,11 @@ To Do monday:
 
 1. more debuggin of issues - moved logic from layer select into the clip button - working on getting layers behavior to only allow 1 clipped layer at a time 
 2. issues with different names across different controllers, comboboxes, etc. - this is creating some confusion
+
+**January 25**
+
+1. Dug into the confusion mentioned above - added some more logic - fixed some things but im still sometimes seeing issue where a layer gets added multiple times and/or does not get removed properly.  Also sometimes seeing and issue where multiple layers are getting clipped instead of just one layer. 
+
+**January 25**
+
+1. More debugging - realized the clip layer needs to be removed and reset if the corresponding layer is turned off and on in the table of contents. Started working on a function that will perform this task. 
