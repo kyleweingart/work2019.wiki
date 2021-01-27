@@ -89,6 +89,11 @@ To Do monday:
 
 1. Dug into the confusion mentioned above - added some more logic - fixed some things but im still sometimes seeing issue where a layer gets added multiple times and/or does not get removed properly.  Also sometimes seeing and issue where multiple layers are getting clipped instead of just one layer. 
 
-**January 25**
+**January 26**
 
 1. More debugging - realized the clip layer needs to be removed and reset if the corresponding layer is turned off and on in the table of contents. Started working on a function that will perform this task. 
+
+**January 27**
+
+1. debuggin - fixed issue with clearing the clip layer is its layer is turned off in the TOC. Started debugging some other issues, etc. 
+2. Hindcast controller - export data - what is going on with this?
