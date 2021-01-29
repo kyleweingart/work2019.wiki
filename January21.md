@@ -97,3 +97,9 @@ To Do monday:
 
 1. debuggin - fixed issue with clearing the clip layer is its layer is turned off in the TOC. Started debugging some other issues, etc. 
 2. Hindcast controller - export data - what is going on with this?
+
+**January 28**
+
+1. Researched why hindcast export was not working - wrote Karen an email to document what I thought was going on. Sent an email to William Booth with the hindcast dowload page. 
+2. Built new version of the clip tool on my dev instance to share with Matthew Green. 
+2. Started working on getting the new america somoa slosh data created and published - ran into some issues with getting the data store to connect to the data - need to create a ticket with GeoSolutions to get their input
