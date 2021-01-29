@@ -103,3 +103,8 @@ To Do monday:
 1. Researched why hindcast export was not working - wrote Karen an email to document what I thought was going on. Sent an email to William Booth with the hindcast dowload page. 
 2. Built new version of the clip tool on my dev instance to share with Matthew Green. 
 2. Started working on getting the new america somoa slosh data created and published - ran into some issues with getting the data store to connect to the data - need to create a ticket with GeoSolutions to get their input
+
+**January 29**
+
+1. Created ticket with geosolutions to figure out issue with image mosaic store not publishing. 
+2. Updated dev and prd with new as1 moew table - also updated locations table and basins_clipped. 
