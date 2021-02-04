@@ -15,3 +15,8 @@
 2. Geoserver Webinar - state of Geoserver 2021 - new features, etc. 
 3. Got new .tiffs from William - configured and published in geoserver sucessfully. 
 4. Updated webclient and api with new American Samoa data 
+
+**Feb 4, 2021**
+
+1. Talked to nikhil about the dev enviroment. 
+2. worked on getting clip layer extent debugged
