@@ -20,3 +20,9 @@
 
 1. Talked to nikhil about the dev enviroment. 
 2. worked on getting clip layer extent debugged
+
+**Feb 5, 2021**
+
+1. more work on getting clip layer tool debugged and ready for pull request
+2. pull request for clip layer tool
+3. helped nikhil more with his dev build
