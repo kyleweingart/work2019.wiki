@@ -26,3 +26,9 @@
 1. more work on getting clip layer tool debugged and ready for pull request
 2. pull request for clip layer tool
 3. helped nikhil more with his dev build
+
+**Feb 8, 2021**
+
+1. helped nikhil more with his dev build
+2. made some changes to clip layer tool - got rid of symlinks, etc. 
+3. Hindcast Controller review - issues with authentication, data not being on server, different browsers, etc. 
