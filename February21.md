@@ -32,3 +32,7 @@
 1. helped nikhil more with his dev build
 2. made some changes to clip layer tool - got rid of symlinks, etc. 
 3. Hindcast Controller review - issues with authentication, data not being on server, different browsers, etc. 
+
+**Feb 8, 2021**
+1. Worked on hindcast controller - added credential to the fetch request which might have solved the issue (hopefully) - still need some cross browser testing, etc. 
+2. did some debugging of the two controller - text was not getting populated correctly
