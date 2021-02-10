@@ -33,6 +33,10 @@
 2. made some changes to clip layer tool - got rid of symlinks, etc. 
 3. Hindcast Controller review - issues with authentication, data not being on server, different browsers, etc. 
 
-**Feb 8, 2021**
+**Feb 9, 2021**
 1. Worked on hindcast controller - added credential to the fetch request which might have solved the issue (hopefully) - still need some cross browser testing, etc. 
 2. did some debugging of the two controller - text was not getting populated correctly
+
+**Feb 10, 2021**
+1. Hindcast controller - made some changes and made pull request - changes being built on dev for review
+2. started looking into the two dateline layer wrap issue
