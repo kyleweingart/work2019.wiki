@@ -40,3 +40,9 @@
 **Feb 10, 2021**
 1. Hindcast controller - made some changes and made pull request - changes being built on dev for review
 2. started looking into the two dateline layer wrap issue
+
+**Feb 11, 2021**
+1. Spent a lot of the day troubleshooting the hindcast issue. Got Patrick and Nikhil involved.  Ultimately it seems the issue is related to the keycloak congifuration - we should have a separate keycloak dev instance for dev authentication - so primarily the issue was a configuration issue not a code issue
+
+**Feb 12, 2021**
+1. Refactored the hindcast controller code so that fetch is no longer needed to get the file names. this required renaming all the files using a standardized file name convention and redoing the export click event logic. 
