@@ -46,3 +46,6 @@
 
 **Feb 12, 2021**
 1. Refactored the hindcast controller code so that fetch is no longer needed to get the file names. this required renaming all the files using a standardized file name convention and redoing the export click event logic. 
+
+**Feb 24, 2021**
+1. Looked into the issue with the TWO date line issue.  Ran into problems recreating the issue on dev - seems like dev geoserver is not returning results - i need to check the database and the datastore/layers in dev geoserver and figure out if the data is there and why it is not getting returned when requested thru WFS
