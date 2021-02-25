@@ -49,3 +49,6 @@
 
 **Feb 24, 2021**
 1. Looked into the issue with the TWO date line issue.  Ran into problems recreating the issue on dev - seems like dev geoserver is not returning results - i need to check the database and the datastore/layers in dev geoserver and figure out if the data is there and why it is not getting returned when requested thru WFS
+
+**Feb 25, 2021**
+1. Continued looking at the two - data is definitley not in dev databases.  Also comparing the two requests across dev and prd yields different timestamp params.  I need to look into how these timestamps get created and push the data from prd to dev to test. 
