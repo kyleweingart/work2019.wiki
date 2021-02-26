@@ -52,3 +52,6 @@
 
 **Feb 25, 2021**
 1. Continued looking at the two - data is definitley not in dev databases.  Also comparing the two requests across dev and prd yields different timestamp params.  I need to look into how these timestamps get created and push the data from prd to dev to test. 
+
+**Feb 26, 2021**
+1. More looking at this two data error. I pushed all the data to the dev databases- but i'm still not getting any results in dev from the wfs request.  I started looking at geoserver and it looks like the store is a jndi(postgis) which seems to be different than the other similar stores. For testing purposes I could try to create a new layer in dev geoserver and then recreate the problem with that layer?  Or I could just create a dummy shapefile in QGIS and use that...
