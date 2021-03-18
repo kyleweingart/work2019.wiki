@@ -20,3 +20,21 @@
 **March 12, 2021**
 
 1. Updated sources for new self hosted QPF kml data.  Created new function that parses XML to get the correct timeStamp for the Legend Display. Still need to update opacity and clean up. 
+
+**March 15, 2021**
+
+1. pushed all the QPF data to my dev instance, created pull request, etc
+
+**March 16, 2021**
+
+1. meeting with the team
+2. started working on issue with status bar showing standard time
+
+**March 17, 2021**
+
+1. Finished working on the standard time issue but ran into problems with the build - spent time troubleshooting build issues, etc. redid the work, created new branch, etc
+
+**March 18, 2021**
+
+1. Contintued to have jenkins issues - cleaned up my weingart-dev branch and started fresh and attempted to build - seemed to work 
+2. Work on issue with abbreviated custom time zone in user settings. 
