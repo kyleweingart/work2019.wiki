@@ -38,3 +38,6 @@
 
 1. Contintued to have jenkins issues - cleaned up my weingart-dev branch and started fresh and attempted to build - seemed to work 
 2. Work on issue with abbreviated custom time zone in user settings. 
+
+**March 19, 2021**
+1. Work on issue with abbreviated custom time zone in user settings. I'm spinning my wheels at this point. Attempted to do what I wanted using a filter on the data in a store...but this created odd behaviors in the combo boxes.  I also tried to just add and remove the data from the store but this is causing some issues as well.  
