@@ -41,3 +41,7 @@
 
 **March 19, 2021**
 1. Work on issue with abbreviated custom time zone in user settings. I'm spinning my wheels at this point. Attempted to do what I wanted using a filter on the data in a store...but this created odd behaviors in the combo boxes.  I also tried to just add and remove the data from the store but this is causing some issues as well.  
+
+**March 22, 2021**
+1. Took a look at the SLD for surge.  William Booth found some interesting behavior that i investigated.  I think the SLD needs to be updated to use interval instead of gradient - seems values are going into the wrong bin at times.
+2. Make getTimestamp request async. 
