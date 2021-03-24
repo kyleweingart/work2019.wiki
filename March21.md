@@ -45,3 +45,13 @@
 **March 22, 2021**
 1. Took a look at the SLD for surge.  William Booth found some interesting behavior that i investigated.  I think the SLD needs to be updated to use interval instead of gradient - seems values are going into the wrong bin at times.
 2. Make getTimestamp request async. 
+
+**March 23, 2021**
+
+1. Meeting with Karen and Nikhil
+2. Finished making getTimestamp request async and created pull request
+
+**March 24, 2021**
+
+1. Did some final investigations of the surge SLD.  Changed color ramp to interval and made some adjustments in the entries to force values into the correct bins. 
+2. Investigated issue with Wind Probs Report not working correctly with POIs.  Found that the API expects the data in 4326 and it was being given as 3857. 
