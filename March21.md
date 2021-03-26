@@ -61,3 +61,10 @@
 1. Cleaned up Wind Probs Poi issue and submitted pull request. 
 2. Went back to working on the user settings time zone label - think i solved the issue with the bug -  need to push to my dev env and test tomorrow. 
 3. More issues with MEOW explorer. 
+
+**March 26, 2021**
+
+1. Finished user settings time zone and submitted pull request - made some more updates after review. 
+2. Meow Explorer - created new branch and started investigating.  
+
+    To Do next week: Meow Explorer, new imagery sources and legends, other outstanding issues.  Write up for geoserver regarding meow blender and moving it to the back end. 
