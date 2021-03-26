@@ -55,3 +55,9 @@
 
 1. Did some final investigations of the surge SLD.  Changed color ramp to interval and made some adjustments in the entries to force values into the correct bins. 
 2. Investigated issue with Wind Probs Report not working correctly with POIs.  Found that the API expects the data in 4326 and it was being given as 3857. 
+
+**March 25, 2021**
+
+1. Cleaned up Wind Probs Poi issue and submitted pull request. 
+2. Went back to working on the user settings time zone label - think i solved the issue with the bug -  need to push to my dev env and test tomorrow. 
+3. More issues with MEOW explorer. 
