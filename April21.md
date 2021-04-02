@@ -1,0 +1,8 @@
+**April 1, 2021** 
+
+1. Worked on issue with 0-1 bins on the storm surge blender.  Updated Color Map and getDepth function to process new values made in the SLD. 
+
+**April 2, 2021** 
+
+1. Pull request/clean up for storm surge issue. 
+2. Started migrating conditions layer sources to new web paid web services. 

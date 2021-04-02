@@ -68,3 +68,9 @@
 2. Meow Explorer - created new branch and started investigating.  
 
     To Do next week: Meow Explorer, new imagery sources and legends, other outstanding issues.  Write up for geoserver regarding meow blender and moving it to the back end. 
+
+**March 29, 2021**
+
+1. Finished with time zone label bug - Added 'L' to default user profile. 
+
+
