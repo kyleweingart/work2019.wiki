@@ -6,3 +6,8 @@
 
 1. Pull request/clean up for storm surge issue. 
 2. Started migrating conditions layer sources to new web paid web services. 
+
+**April 7, 2021** 
+
+1. Meeting with Karen to go over new MOM data and ideas on how to integrate into MEOW explorer, etc. 
+2. More work on integrating the AERIS layers into the map - updated legends, etc. 
