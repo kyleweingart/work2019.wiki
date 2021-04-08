@@ -11,3 +11,8 @@
 
 1. Meeting with Karen to go over new MOM data and ideas on how to integrate into MEOW explorer, etc. 
 2. More work on integrating the AERIS layers into the map - updated legends, etc. 
+
+**April 8, 2021** 
+
+1. Finished work on migrating satellite and radar to the Aeris layers - updated attribution, renamed, etc. 
+2. Started updating SC evacuation zones
