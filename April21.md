@@ -16,3 +16,8 @@
 
 1. Finished work on migrating satellite and radar to the Aeris layers - updated attribution, renamed, etc. 
 2. Started updating SC evacuation zones
+
+**April 12, 2021** 
+
+1. Added new MOM Slosh to Geoserver - had some issues with regex so working on getting custom dim to work properly.  
+2. Finished up all the SC evaczones.
