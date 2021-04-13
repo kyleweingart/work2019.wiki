@@ -21,3 +21,8 @@
 
 1. Added new MOM Slosh to Geoserver - had some issues with regex so working on getting custom dim to work properly.  
 2. Finished up all the SC evaczones.
+
+**April 13, 2021** 
+1. reworked the regex and republished mom layers 
+2. added new legend entry and debugged. 
+3. still need to add additional layers - hispaniola, pr, guam, etc.
