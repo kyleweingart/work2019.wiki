@@ -26,3 +26,7 @@
 1. reworked the regex and republished mom layers 
 2. added new legend entry and debugged. 
 3. still need to add additional layers - hispaniola, pr, guam, etc.
+
+**April 15, 2021** 
+1. Worked on incorporating the mom layers into the meow surge explorer 
+2. Created new button, and modified legend, etc to work with moms
