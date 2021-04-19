@@ -30,3 +30,8 @@
 **April 15, 2021** 
 1. Worked on incorporating the mom layers into the meow surge explorer 
 2. Created new button, and modified legend, etc to work with moms
+
+**April 19, 2021** 
+
+1. more mom work. croped usa mom up into basins - pushed to Dev GEoserver, etc. 
+
