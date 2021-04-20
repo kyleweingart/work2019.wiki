@@ -33,5 +33,9 @@
 
 **April 19, 2021** 
 
-1. more mom work. croped usa mom up into basins - pushed to Dev GEoserver, etc. 
+1. more mom work. cropped usa mom up into basins - pushed to Dev GEoserver, etc. 
 
+**April 20, 2021** 
+
+1. MOM explorer work. Fixing issues with surge mom explorer - debug legend, different button actions, surge flags, etc. 
+2. Meeting with Karen
