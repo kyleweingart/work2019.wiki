@@ -39,3 +39,7 @@
 
 1. MOM explorer work. Fixing issues with surge mom explorer - debug legend, different button actions, surge flags, etc. 
 2. Meeting with Karen
+
+**April 21, 2021** 
+
+1. Finishing up work on the mom explorer.  Got surge flags to work with MOM layers, default categories for Moms for FL, etc are fixed. Export is working. 
