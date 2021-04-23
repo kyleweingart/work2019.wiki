@@ -44,8 +44,14 @@
 
 1. Finishing up work on the mom explorer.  Got surge flags to work with MOM layers, default categories for Moms for FL, etc are fixed. Export is working. 
 
-**April 21, 2021** 
+**April 22, 2021** 
 
 1. Finished work on Mom Explorer and submitted pull request - pushed all the data to PRD geoserver
 2. Enabled hindcast view in prd and submitted PR
 3. Fixed firefox bug from Aeris weather layers getTimeStamp.
+
+**April 23, 2021** 
+
+1. updated layers in resources tab with Karen's new changes.
+2. updated nf1 Slosh data in DEV and PRD geoserver
+3. started implementing additional requested changes in slosh explorer from Karen's emails.
