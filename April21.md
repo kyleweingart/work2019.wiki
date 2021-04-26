@@ -55,3 +55,8 @@
 1. updated layers in resources tab with Karen's new changes.
 2. updated nf1 Slosh data in DEV and PRD geoserver
 3. started implementing additional requested changes in slosh explorer from Karen's emails.
+
+**April 26, 2021** 
+
+1. Fixed issues with Hindcast Data in PRd - Michael had to rerun the script with updated changes in PRD
+2. pushed name changes in slosh explorer
