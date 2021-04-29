@@ -60,3 +60,8 @@
 
 1. Fixed issues with Hindcast Data in PRd - Michael had to rerun the script with updated changes in PRD
 2. pushed name changes in slosh explorer
+
+**April 28, 2021** 
+
+1. Started adding logic and radio buttons to the surge explorer. Spend some time trying to do it in d3 and extjs but ultimately dynamically injected using vanilla javascript. 
+2. looked at North Carolina evac zones and fixed bug introduced with addition of mom category to resource layer
