@@ -69,3 +69,7 @@
 **April 29, 2021** 
 
 1. More work with surge explorer and radio buttons - working out some bugs/issues with the radio buttons and logic
+
+**April 30, 2021** 
+
+1. More work with surge explorer and radio buttons - updated radio button not to change when updating basin, updated default behavior of the buttons created with d3 for color and text depending on which radio button is checked. On Monday need to clean up all the code and do some testing, then merge and do a pull request. 
