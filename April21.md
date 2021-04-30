@@ -65,3 +65,7 @@
 
 1. Started adding logic and radio buttons to the surge explorer. Spend some time trying to do it in d3 and extjs but ultimately dynamically injected using vanilla javascript. 
 2. looked at North Carolina evac zones and fixed bug introduced with addition of mom category to resource layer
+
+**April 29, 2021** 
+
+1. More work with surge explorer and radio buttons - working out some bugs/issues with the radio buttons and logic
