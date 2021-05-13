@@ -35,3 +35,10 @@
 2. Started adding new River Flood Outlook layer to code - updating location, etc. 
 3. When doing that code I noticed click events creating pop up windows - started investigating where this was happening. 
 
+**May 13, 2020**
+
+1. finished river flood outlook - pushed pull request
+2. looked into date line storm track issue that was troubling nikhil
+3. created issue and got Nikhil involved with pop up window layer click issue. 
+
+
