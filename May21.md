@@ -29,4 +29,9 @@
 1. Cleaned up base location issue that popped up with change to fema regions. Submitted pull request, etc. 
 2. Looked at issue with dates for ETA - need to change with Michael 
 
+**May 12, 2020**
+
+1. Reviewed Quick Layers code from Nathan
+2. Started adding new River Flood Outlook layer to code - updating location, etc. 
+3. When doing that code I noticed click events creating pop up windows - started investigating where this was happening. 
 
