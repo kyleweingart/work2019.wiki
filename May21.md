@@ -35,10 +35,24 @@
 2. Started adding new River Flood Outlook layer to code - updating location, etc. 
 3. When doing that code I noticed click events creating pop up windows - started investigating where this was happening. 
 
-**May 13, 2020**
+**May 13, 2021**
 
 1. finished river flood outlook - pushed pull request
 2. looked into date line storm track issue that was troubling nikhil
 3. created issue and got Nikhil involved with pop up window layer click issue. 
+
+**May 17, 2021**
+
+1. researched issue with wsp not returning correctly on reports - seems that different database tables had different time stamp data types.   We ended up resetting the geoserver time setting to GMT and this seemed to solve the issue. 
+
+**May 18, 2021**
+
+1. meeting with the team - we went over the move of all the wsp data and hindcast data from gluster to efs, hindcast surge, etc. 
+2. looked into the issue with select interactions - started filtering out layers that we did not want to be selectable - this could be done by adding an unmanaged layer to the map but this would have created some additional changed. 
+
+**May 20, 2021**
+
+1. Troubleshooting reports - WSP is in gluster on both DEV and PRD - TOA only on DEV - moving everything to EFS - permissions on .jars were different too. 
+2. Trobleshooting issue with gage layer - switching it back to a map service seemed to help. 
 
 
