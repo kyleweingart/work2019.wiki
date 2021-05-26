@@ -55,4 +55,8 @@
 1. Troubleshooting reports - WSP is in gluster on both DEV and PRD - TOA only on DEV - moving everything to EFS - permissions on .jars were different too. 
 2. Trobleshooting issue with gage layer - switching it back to a map service seemed to help. 
 
+**May 26, 2021**
+
+1. Fixed issue with print not working with storm info box and updated some of the labels for the base location UI. 
+2. monitored reports - everything was cut over from /gluster to /efs-geo - so far so good. 
 
