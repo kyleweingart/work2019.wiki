@@ -60,3 +60,8 @@
 1. Fixed issue with print not working with storm info box and updated some of the labels for the base location UI. 
 2. monitored reports - everything was cut over from /gluster to /efs-geo - so far so good. 
 
+**May 27, 2021**
+
+1. More updates to the labels in the base location UI. 
+2. Updated date in ETA hindcast. 
+3. Started working on Storm Summary Button. 
