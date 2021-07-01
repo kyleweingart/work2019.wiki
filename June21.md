@@ -15,3 +15,19 @@
 
 1. Made some quick updates to storm summary report - getting rid of column headers, changing button behavior , etc. 
 2. Started working on surge flags for hindcasts and operational surge. Need to clean up undefined data and test how removeing flags and updating flags works when layers are removed/updated. 
+
+**June 7, 2021**
+
+1. More work on surge flags. Created new surgeFlag = true parameter for all surge layers with surge flags. Updated names of the layers and updated the logic for creating and updating the flags. Working on creating subsets for the flags for each layer and debuggin some issues that have come up with all the changes. 
+
+**June 8, 2021**
+1. Finished the surge flag work. Debugged all found issues, etc.  Figured out flags for operational surge layers. 
+
+**June 9, 2021**
+
+1. Updated SLD for hindcasts. Made pull request for surge flag work. 
+2. Fixed bug with base location display
+3. Started working on bug to fix the issues I found in the clip layer tool. 
+
+
+BABY SAWYER!!!!
